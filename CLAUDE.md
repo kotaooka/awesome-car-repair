@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-自動車の修理に役立つサイト（修理書・取扱説明書・リコール・部品検索・部品販売・診断ツール・修理事例）のリンク集。対象はセミプロ。Issue フォームの投稿から GitHub Actions が PR を作る。使う人向けの説明は README.md、しくみは `docs/development.md`、仕様は SPEC.md。
+自動車の修理に役立つサイト（修理書・取扱説明書・部品検索・部品販売・診断ツール・修理事例・リコール）のリンク集。対象はセミプロ。Issue フォームの投稿から GitHub Actions が PR を作る。使う人向けの説明は README.md、しくみは `docs/development.md`、仕様は SPEC.md。
 
 ## 作業ルール
 - 作業の進め方・確かめ方・Issue・コミットの規則は app-dev-workflow スキルに従う。ここにはこのリポジトリ固有のことだけを書く。

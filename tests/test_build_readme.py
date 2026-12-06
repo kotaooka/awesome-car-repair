@@ -21,7 +21,7 @@ def test_sort_puts_domestic_first_then_name():
 
 def test_render_has_sections_in_fixed_order_and_escapes():
     text = render_list([C, A, B])
-    assert text.index("## 修理書") < text.index("## 取扱説明書") < text.index("## リコール") < text.index("## 部品検索") < text.index("## 部品販売")
+    assert text.index("## 修理書") < text.index("## 取扱説明書") < text.index("## 部品検索") < text.index("## 部品販売")
     assert r"| [Bサイト \[公式\]](https://b.example.com/) |" in text
     assert r"a\|b" in text
     assert text.index("Bサイト") < text.index("Zサイト")
@@ -70,8 +70,8 @@ def test_update_count_badge_rewrites_number():
     assert update_count_badge(out, 22) == out
 
 
-def test_repair_cases_section_comes_after_tools():
+def test_tools_cases_and_recall_come_last_in_order():
     tool = {**A, "name": "ツール", "url": "https://tool.example.com/", "category": "診断・ツール"}
     text = render_list([A, C, tool])
-    assert text.index("## 部品販売") < text.index("## 診断・ツール") < text.index("## 修理事例")
+    assert text.index("## 部品販売") < text.index("## 診断・ツール") < text.index("## 修理事例") < text.index("## リコール")
     assert "[ツール](https://tool.example.com/)" in text.split("## 診断・ツール")[1]

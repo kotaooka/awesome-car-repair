@@ -3,17 +3,17 @@
 <h1>awesome-car-repair</h1>
 
 <p><b>自動車の整備・修理をある程度自分でこなす、セミプロ向けのサイトの一覧です。</b><br>
-修理書・取扱説明書・リコール・部品検索・部品販売・診断ツール・修理事例に分けて載せています。Issue フォームから誰でも追加を提案できます。</p>
+修理書・取扱説明書・部品検索・部品販売・診断ツール・修理事例・リコールに分けて載せています。Issue フォームから誰でも追加を提案できます。</p>
 
 <p>
 <a href="https://github.com/kotaooka/awesome-car-repair/issues/new?template=add-site.yml"><b>サイトを追加する</b></a> ·
 <a href="#修理書"><b>修理書</b></a> ·
 <a href="#取扱説明書"><b>取扱説明書</b></a> ·
-<a href="#リコール"><b>リコール</b></a> ·
 <a href="#部品検索"><b>部品検索</b></a> ·
 <a href="#部品販売"><b>部品販売</b></a> ·
 <a href="#診断ツール"><b>診断・ツール</b></a> ·
-<a href="#修理事例"><b>修理事例</b></a>
+<a href="#修理事例"><b>修理事例</b></a> ·
+<a href="#リコール"><b>リコール</b></a>
 </p>
 
 <p>
@@ -26,11 +26,11 @@
 
 - **修理書**：整備マニュアル・整備情報
 - **取扱説明書**：メーカー公式の取扱説明書（オーナーズマニュアル）
-- **リコール**：リコール・改善対策・サービスキャンペーンの対象車両の検索
 - **部品検索**：部品番号・純正部品・適合の検索
 - **部品販売**：部品の通販
 - **診断・ツール**：OBD 診断・CAN 解析などのソフトウェアと資料
 - **修理事例**：実際の故障をどう診断して直したかの記録や、整備士による解説（動画・事例集）
+- **リコール**：リコール・改善対策・サービスキャンペーンの対象車両の検索
 
 料金は、サイトの閲覧・検索に料金がかかるかどうかです（通販は、買う前の閲覧が無料なら「無料」、ツールはオープンソースなど無料で使えるなら「無料」）。
 
@@ -58,25 +58,6 @@
 | [マツダ マニュアル・取扱説明書](https://www.mazda.co.jp/owner_support/manual/) | マツダ車の取扱説明書（電子版・PDF）を閲覧 | マツダ | 無料 | 国内 |
 | [メルセデス・ベンツ オーナーズマニュアル](https://www.mercedes-benz.co.jp/passengercars/services/manuals.html) | メルセデス・ベンツの取扱説明書をオンラインで閲覧、PDF でダウンロード | メルセデス・ベンツ | 無料 | 国内 |
 | [日産 取扱説明書／点検整備方式](https://www2.nissan.co.jp/OPTIONAL-PARTS/NAVIOM/) | モデル名と年式から、取扱説明書と点検整備方式を HTML・PDF・動画で閲覧 | 日産 | 無料 | 国内 |
-
-## リコール
-
-| サイト | 説明 | 対応メーカー | 料金 | 地域 |
-|---|---|---|---|---|
-| [BMW リコール情報](https://www.bmw.co.jp/ja/topics/service-and-accessory/service/recall-info/overview.html) | BMW ジャパンが届け出たリコール等の検索と一覧（MINI へのリンクも） | BMW・MINI | 無料 | 国内 |
-| [Honda リコール等情報](https://www.honda.co.jp/recall/) | 四輪・二輪・汎用製品のリコール等の一覧と、車台番号での対象車両検索 | ホンダ | 無料 | 国内 |
-| [LEXUS リコール等情報](https://lexus.jp/recall/) | レクサスのリコール・改善対策・サービスキャンペーンの一覧と対象車両検索 | レクサス | 無料 | 国内 |
-| [SUBARU リコール・改善対策・その他の情報](https://www.subaru.co.jp/recall/) | リコール・改善対策・サービスキャンペーンの一覧と、車台番号での対象車両検索 | スバル | 無料 | 国内 |
-| [スズキ リコール等情報](https://www.suzuki.co.jp/recall/) | リコール・改善対策・サービスキャンペーンの一覧と、車台番号での対象車両検索 | スズキ | 無料 | 国内 |
-| [ダイハツ リコール等情報](https://www.daihatsu.co.jp/info/recall/) | リコール・改善対策・サービスキャンペーンの一覧と対象車両検索 | ダイハツ | 無料 | 国内 |
-| [トヨタ リコール等情報](https://toyota.jp/recall/) | リコール・改善対策・サービスキャンペーンの一覧と、車台番号での対象車両検索 | トヨタ | 無料 | 国内 |
-| [マツダ リコール・サービスキャンペーン等情報](https://www2.mazda.co.jp/service/recall/) | リコール・改善対策・サービスキャンペーンの一覧と、車台番号での対象車両検索 | マツダ | 無料 | 国内 |
-| [メルセデス・ベンツ リコール関連情報](https://www.mercedes-benz.co.jp/passengercars/services/recall.html) | 日本で販売されたメルセデス・ベンツのリコール検索とリコール等の一覧 | メルセデス・ベンツ | 無料 | 国内 |
-| [三菱自動車 リコール情報](https://www.mitsubishi-motors.co.jp/support/recall/) | リコール・改善対策・サービスキャンペーンの一覧と対象車両検索 | 三菱 | 無料 | 国内 |
-| [日産 リコール情報](https://www.nissan.co.jp/RECALL/) | リコール・改善対策・サービスキャンペーンの一覧と、車台番号での対象車両検索 | 日産 | 無料 | 国内 |
-| [自動車のリコール・不具合情報（国土交通省）](https://renrakuda.mlit.go.jp/renrakuda/top.html) | 全メーカーのリコール届出をメーカー・車名・型式・届出日で検索。不具合情報の検索・報告も | 全メーカー | 無料 | 国内 |
-| [Check vehicle recalls \(GOV.UK\)](https://www.check-vehicle-recalls.service.gov.uk/) | 英国政府（DVSA）の車両リコール検索。1992 年以降の全リコールの CSV も配布 | 全メーカー（英国仕様） | 無料 | 海外 |
-| [NHTSA Check for Recalls](https://www.nhtsa.gov/recalls) | 米国運輸省の道路交通安全局。VIN や年式・車名で米国仕様車のリコールを検索 | 全メーカー（米国仕様） | 無料 | 海外 |
 
 ## 部品検索
 
@@ -146,6 +127,25 @@
 | [South Main Auto](https://www.youtube.com/@SouthMainAuto) | 米国の小さな整備工場の店主が、持ち込まれた車の故障診断から修理までを記録した動画 | 全メーカー | 無料 | 海外 |
 | [The Car Care Nut](https://www.youtube.com/@TheCarCareNut) | トヨタ・レクサスのマスター技術者が、故障しやすい箇所や整備のやり方・考え方を解説する動画 | トヨタ・レクサス | 無料 | 海外 |
 | [WeberAuto](https://www.youtube.com/@WeberAuto) | 米国ウェーバー州立大学の自動車科の講義。エンジン・変速機・電動化の仕組みを詳しく解説 | 全メーカー | 無料 | 海外 |
+
+## リコール
+
+| サイト | 説明 | 対応メーカー | 料金 | 地域 |
+|---|---|---|---|---|
+| [BMW リコール情報](https://www.bmw.co.jp/ja/topics/service-and-accessory/service/recall-info/overview.html) | BMW ジャパンが届け出たリコール等の検索と一覧（MINI へのリンクも） | BMW・MINI | 無料 | 国内 |
+| [Honda リコール等情報](https://www.honda.co.jp/recall/) | 四輪・二輪・汎用製品のリコール等の一覧と、車台番号での対象車両検索 | ホンダ | 無料 | 国内 |
+| [LEXUS リコール等情報](https://lexus.jp/recall/) | レクサスのリコール・改善対策・サービスキャンペーンの一覧と対象車両検索 | レクサス | 無料 | 国内 |
+| [SUBARU リコール・改善対策・その他の情報](https://www.subaru.co.jp/recall/) | リコール・改善対策・サービスキャンペーンの一覧と、車台番号での対象車両検索 | スバル | 無料 | 国内 |
+| [スズキ リコール等情報](https://www.suzuki.co.jp/recall/) | リコール・改善対策・サービスキャンペーンの一覧と、車台番号での対象車両検索 | スズキ | 無料 | 国内 |
+| [ダイハツ リコール等情報](https://www.daihatsu.co.jp/info/recall/) | リコール・改善対策・サービスキャンペーンの一覧と対象車両検索 | ダイハツ | 無料 | 国内 |
+| [トヨタ リコール等情報](https://toyota.jp/recall/) | リコール・改善対策・サービスキャンペーンの一覧と、車台番号での対象車両検索 | トヨタ | 無料 | 国内 |
+| [マツダ リコール・サービスキャンペーン等情報](https://www2.mazda.co.jp/service/recall/) | リコール・改善対策・サービスキャンペーンの一覧と、車台番号での対象車両検索 | マツダ | 無料 | 国内 |
+| [メルセデス・ベンツ リコール関連情報](https://www.mercedes-benz.co.jp/passengercars/services/recall.html) | 日本で販売されたメルセデス・ベンツのリコール検索とリコール等の一覧 | メルセデス・ベンツ | 無料 | 国内 |
+| [三菱自動車 リコール情報](https://www.mitsubishi-motors.co.jp/support/recall/) | リコール・改善対策・サービスキャンペーンの一覧と対象車両検索 | 三菱 | 無料 | 国内 |
+| [日産 リコール情報](https://www.nissan.co.jp/RECALL/) | リコール・改善対策・サービスキャンペーンの一覧と、車台番号での対象車両検索 | 日産 | 無料 | 国内 |
+| [自動車のリコール・不具合情報（国土交通省）](https://renrakuda.mlit.go.jp/renrakuda/top.html) | 全メーカーのリコール届出をメーカー・車名・型式・届出日で検索。不具合情報の検索・報告も | 全メーカー | 無料 | 国内 |
+| [Check vehicle recalls \(GOV.UK\)](https://www.check-vehicle-recalls.service.gov.uk/) | 英国政府（DVSA）の車両リコール検索。1992 年以降の全リコールの CSV も配布 | 全メーカー（英国仕様） | 無料 | 海外 |
+| [NHTSA Check for Recalls](https://www.nhtsa.gov/recalls) | 米国運輸省の道路交通安全局。VIN や年式・車名で米国仕様車のリコールを検索 | 全メーカー（米国仕様） | 無料 | 海外 |
 <!-- LIST:END -->
 
 ## 追加のしかた
