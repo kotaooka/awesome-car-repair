@@ -18,7 +18,7 @@
 
 <p>
 <a href="https://github.com/kotaooka/awesome-car-repair/actions/workflows/ci.yml"><img src="https://github.com/kotaooka/awesome-car-repair/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-<img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89-61_%E4%BB%B6-b5472b?style=flat" alt="掲載 61 件">
+<img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89-64_%E4%BB%B6-b5472b?style=flat" alt="掲載 64 件">
 <a href="LICENSE"><img src="https://img.shields.io/github/license/kotaooka/awesome-car-repair?style=flat&color=b5472b" alt="License"></a>
 </p>
 
@@ -120,6 +120,9 @@
 
 | サイト | 説明 | 対応メーカー | 料金 | 地域 |
 |---|---|---|---|---|
+| [WIT（ワールドインポートツールズ）](https://www.worldimporttools.co.jp/) | 輸入工具の専門店。クニペックス・スタビレー・HAZET など海外ブランドの工具を通販と店舗で販売 | 全メーカー | 無料 | 国内 |
+| [アストロプロダクツ](https://www.astro-p.co.jp/) | 工具・整備用品の専門通販。自社ブランドの工具が中心で、全国に店舗もある | 全メーカー | 無料 | 国内 |
+| [エヒメマシン](https://ems-tools.jp/) | KTC・Wera など国内外のブランドのハンドツールや電動工具を、ブランド別・種類別に探せる通販 | 全メーカー | 無料 | 国内 |
 | [ストレート](https://www.straight.co.jp/) | 工具メーカーが運営する整備工具の通販。世界中の工具や専用工具を扱う | 全メーカー | 無料 | 国内 |
 | [AST（Assenmacher Specialty Tools）](https://www.asttool.com/) | VW・メルセデス・BMW・ボルボなど、欧州車を中心にした専用工具を車種別に探して買える | 輸入車全般（欧州車） | 無料 | 海外 |
 
