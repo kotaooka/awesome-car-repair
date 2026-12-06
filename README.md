@@ -2,17 +2,17 @@
 
 <h1>awesome-car-repair</h1>
 
-<p><b>自動車の整備・修理をある程度自分でこなす、セミプロ向けのサイトの一覧です。</b><br>
-修理書・取扱説明書・部品検索・部品販売・診断ツール・修理事例・リコールに分けて載せています。Issue フォームから誰でも追加を提案できます。</p>
+<p><b>自動車の整備・修理に役立つサイトの一覧です。</b><br>
+診断ツール・修理事例・修理書・部品検索・部品販売・取扱説明書・リコールに分けて載せています。Issue フォームから誰でも追加を提案できます。</p>
 
 <p>
 <a href="https://github.com/kotaooka/awesome-car-repair/issues/new?template=add-site.yml"><b>サイトを追加する</b></a> ·
-<a href="#修理書"><b>修理書</b></a> ·
-<a href="#取扱説明書"><b>取扱説明書</b></a> ·
-<a href="#部品検索"><b>部品検索</b></a> ·
-<a href="#部品販売"><b>部品販売</b></a> ·
 <a href="#診断ツール"><b>診断・ツール</b></a> ·
 <a href="#修理事例"><b>修理事例</b></a> ·
+<a href="#修理書"><b>修理書</b></a> ·
+<a href="#部品検索"><b>部品検索</b></a> ·
+<a href="#部品販売"><b>部品販売</b></a> ·
+<a href="#取扱説明書"><b>取扱説明書</b></a> ·
 <a href="#リコール"><b>リコール</b></a>
 </p>
 
@@ -24,17 +24,48 @@
 
 </div>
 
-- **修理書**：整備マニュアル・整備情報
-- **取扱説明書**：メーカー公式の取扱説明書（オーナーズマニュアル）
-- **部品検索**：部品番号・純正部品・適合の検索
-- **部品販売**：部品の通販
 - **診断・ツール**：OBD 診断・CAN 解析などのソフトウェアと資料
 - **修理事例**：実際の故障をどう診断して直したかの記録や、整備士による解説（動画・事例集）
+- **修理書**：整備マニュアル・整備情報
+- **部品検索**：部品番号・純正部品・適合の検索
+- **部品販売**：部品の通販
+- **取扱説明書**：メーカー公式の取扱説明書（オーナーズマニュアル）
 - **リコール**：リコール・改善対策・サービスキャンペーンの対象車両の検索
 
 料金は、サイトの閲覧・検索に料金がかかるかどうかです（通販は、買う前の閲覧が無料なら「無料」、ツールはオープンソースなど無料で使えるなら「無料」）。
 
 <!-- LIST:START -->
+## 診断・ツール
+
+| サイト | 説明 | 対応メーカー | 料金 | 地域 |
+|---|---|---|---|---|
+| [AndrOBD](https://github.com/fr3ts0n/AndrOBD) | Android と ELM327 アダプターで故障コードの読み取り・消去や、センサー値を表示できる OBD 診断アプリ | OBD-II 対応車全般 | 無料 | 海外 |
+| [awesome-automotive-can-id](https://github.com/iDoka/awesome-automotive-can-id) | メーカー・車種ごとの CAN ID とその中身（ペイロード）の解析資料をまとめたリンク集（英語） | 全メーカー | 無料 | 海外 |
+| [awesome-canbus](https://github.com/iDoka/awesome-canbus) | CAN バスのツール・ハードウェア・資料をまとめたリンク集（英語） | 全メーカー | 無料 | 海外 |
+| [awesome-vehicle-security](https://github.com/jaredthecoder/awesome-vehicle-security) | 車のセキュリティと解析（カーハッキング）の資料・ツールをまとめたリンク集（英語） | 全メーカー | 無料 | 海外 |
+| [CAN Commander](https://github.com/MatthewKuKanich/CAN_Commander) | ESP32 ボードを Flipper Zero や USB・Wi-Fi で操作し、CAN の読み取り・解析・送信ができるツールキット（ボードは自作か購入） | 全メーカー | 一部有料 | 海外 |
+| [cantools](https://github.com/cantools/cantools) | DBC などの CAN 定義ファイルを読み、CAN メッセージのデコード・エンコード・モニターができる Python ツール | 全メーカー | 無料 | 海外 |
+| [FORScan](https://forscan.org/) | フォード・マツダ向けの診断ソフト。ELM327 で専用コードの読み消しや作業モード。設定変更は拡張ライセンス | フォード・マツダ・リンカーン | 一部有料 | 海外 |
+| [opendbc](https://github.com/commaai/opendbc) | 多くの車種の CAN メッセージ定義（DBC）と、車の状態の読み取り・操作ができる Python API | 対応車種のみ（トヨタ・ホンダ・ヒュンダイなど） | 無料 | 海外 |
+| [openpilot](https://github.com/commaai/openpilot) | comma.ai のオープンソースの運転支援ソフト。対応車の運転支援を置き換える（修理用ではない） | 対応車種のみ（300 車種以上） | 無料 | 海外 |
+| [PicoScope ガイド付きテスト](https://www.picoauto.com/library/automotive-guided-tests) | センサーやアクチュエーターを検査する 160 以上の手順と、正常な波形・設定の例 | 全メーカー | 無料 | 海外 |
+| [Ross-Tech Wiki](https://wiki.ross-tech.com/) | VW・アウディ・セアト・シュコダの故障コードの意味や診断手順を、登録なしで閲覧できる資料集 | VW・アウディ・セアト・シュコダ | 無料 | 海外 |
+
+## 修理事例
+
+| サイト | 説明 | 対応メーカー | 料金 | 地域 |
+|---|---|---|---|---|
+| [HumbleMechanic](https://www.youtube.com/@HumbleMechanic) | VW のマスター認定技術者（経験 20 年以上）が、VW・アウディの故障と整備を解説する動画 | VW・アウディ | 無料 | 海外 |
+| [Just Call Me Eddie](https://www.youtube.com/@justcallmeeddie1) | 壊れた車を引き取り、故障を突き止めて直し、また走れるようにするまでを記録した動画 | 全メーカー | 無料 | 海外 |
+| [Mechanic Mindset](https://www.youtube.com/@MechanicMindset) | 現役の整備士が、車の仕組みや故障の原因と整備の考え方を解説する動画 | 全メーカー | 無料 | 海外 |
+| [PicoScope 診断事例集](https://www.picoauto.com/library/case-studies) | オシロスコープで突き止めた故障の事例を、メーカー・燃料・症状で絞り込んで読める | 全メーカー | 無料 | 海外 |
+| [Pine Hollow Auto Diagnostics](https://www.youtube.com/@PineHollowAutoDiagnostics) | 米国の診断専門店が、理屈と計測で難しい故障を突き止める過程を解説する動画 | 全メーカー | 無料 | 海外 |
+| [Rainman Ray's Repairs](https://www.youtube.com/@rainmanraysrepairs) | 経験 20 年以上の整備士が、日々の仕事で出会った面白い故障の診断と修理を紹介する動画 | 全メーカー | 無料 | 海外 |
+| [ScannerDanner](https://www.youtube.com/@scannerdanner) | 18 年間エンジン制御の診断を教えた講師が、スキャンツールとオシロスコープで実車を診断する手順の動画 | 全メーカー | 無料 | 海外 |
+| [South Main Auto](https://www.youtube.com/@SouthMainAuto) | 米国の小さな整備工場の店主が、持ち込まれた車の故障診断から修理までを記録した動画 | 全メーカー | 無料 | 海外 |
+| [The Car Care Nut](https://www.youtube.com/@TheCarCareNut) | トヨタ・レクサスのマスター技術者が、故障しやすい箇所や整備のやり方・考え方を解説する動画 | トヨタ・レクサス | 無料 | 海外 |
+| [WeberAuto](https://www.youtube.com/@WeberAuto) | 米国ウェーバー州立大学の自動車科の講義。エンジン・変速機・電動化の仕組みを詳しく解説 | 全メーカー | 無料 | 海外 |
+
 ## 修理書
 
 | サイト | 説明 | 対応メーカー | 料金 | 地域 |
@@ -47,17 +78,6 @@
 | [OEM1Stop](https://oem1stop.com/) | 米国で各メーカーの公式整備情報サイトへの入口をまとめた案内。どこで修理書を買えるかが分かる | 全メーカー（米国仕様） | 無料 | 海外 |
 | [Subaru STIS](https://techinfo.subaru.com/) | 米国スバルの整備情報サイト。修理書・技術通報は契約制、純正用品の取付説明書は無料 | スバル（北米仕様） | 一部有料 | 海外 |
 | [Toyota TIS \(Technical Information System\)](https://techinfo.toyota.com/) | 北米仕様トヨタ車の修理書・配線図・技術情報を有料で閲覧 | トヨタ・レクサス・サイオン（北米仕様） | 有料 | 海外 |
-
-## 取扱説明書
-
-| サイト | 説明 | 対応メーカー | 料金 | 地域 |
-|---|---|---|---|---|
-| [BMW Driver's Guide](https://www.bmw.co.jp/ja/topics/service-and-accessory/owners-handbook/app.html) | 車台番号を入れると、自分の BMW の仕様に合わせた取扱説明書をアプリで閲覧 | BMW | 無料 | 国内 |
-| [Honda 取扱説明書ダウンロード（四輪）](https://www.honda.co.jp/manual/) | Honda 四輪の取扱説明書を車名や 50 音索引で探して HTML・PDF で閲覧 | ホンダ | 無料 | 国内 |
-| [トヨタ 取扱説明書](https://manual.toyota.jp/) | トヨタ車の取扱説明書を車種別に Web で閲覧 | トヨタ | 無料 | 国内 |
-| [マツダ マニュアル・取扱説明書](https://www.mazda.co.jp/owner_support/manual/) | マツダ車の取扱説明書（電子版・PDF）を閲覧 | マツダ | 無料 | 国内 |
-| [メルセデス・ベンツ オーナーズマニュアル](https://www.mercedes-benz.co.jp/passengercars/services/manuals.html) | メルセデス・ベンツの取扱説明書をオンラインで閲覧、PDF でダウンロード | メルセデス・ベンツ | 無料 | 国内 |
-| [日産 取扱説明書／点検整備方式](https://www2.nissan.co.jp/OPTIONAL-PARTS/NAVIOM/) | モデル名と年式から、取扱説明書と点検整備方式を HTML・PDF・動画で閲覧 | 日産 | 無料 | 国内 |
 
 ## 部品検索
 
@@ -97,36 +117,16 @@
 | [PartSouq](https://partsouq.com/) | 純正部品を部品番号や VIN・フレーム番号で探して買える通販（190 か国に発送） | 国産全般・一部輸入車 | 無料 | 海外 |
 | [RockAuto](https://www.rockauto.com/) | 年式・車種から補修部品を選んで買える米国の通販 | 全メーカー（主に北米仕様） | 無料 | 海外 |
 
-## 診断・ツール
+## 取扱説明書
 
 | サイト | 説明 | 対応メーカー | 料金 | 地域 |
 |---|---|---|---|---|
-| [AndrOBD](https://github.com/fr3ts0n/AndrOBD) | Android と ELM327 アダプターで故障コードの読み取り・消去や、センサー値を表示できる OBD 診断アプリ | OBD-II 対応車全般 | 無料 | 海外 |
-| [awesome-automotive-can-id](https://github.com/iDoka/awesome-automotive-can-id) | メーカー・車種ごとの CAN ID とその中身（ペイロード）の解析資料をまとめたリンク集（英語） | 全メーカー | 無料 | 海外 |
-| [awesome-canbus](https://github.com/iDoka/awesome-canbus) | CAN バスのツール・ハードウェア・資料をまとめたリンク集（英語） | 全メーカー | 無料 | 海外 |
-| [awesome-vehicle-security](https://github.com/jaredthecoder/awesome-vehicle-security) | 車のセキュリティと解析（カーハッキング）の資料・ツールをまとめたリンク集（英語） | 全メーカー | 無料 | 海外 |
-| [CAN Commander](https://github.com/MatthewKuKanich/CAN_Commander) | ESP32 ボードを Flipper Zero や USB・Wi-Fi で操作し、CAN の読み取り・解析・送信ができるツールキット（ボードは自作か購入） | 全メーカー | 一部有料 | 海外 |
-| [cantools](https://github.com/cantools/cantools) | DBC などの CAN 定義ファイルを読み、CAN メッセージのデコード・エンコード・モニターができる Python ツール | 全メーカー | 無料 | 海外 |
-| [FORScan](https://forscan.org/) | フォード・マツダ向けの診断ソフト。ELM327 で専用コードの読み消しや作業モード。設定変更は拡張ライセンス | フォード・マツダ・リンカーン | 一部有料 | 海外 |
-| [opendbc](https://github.com/commaai/opendbc) | 多くの車種の CAN メッセージ定義（DBC）と、車の状態の読み取り・操作ができる Python API | 対応車種のみ（トヨタ・ホンダ・ヒュンダイなど） | 無料 | 海外 |
-| [openpilot](https://github.com/commaai/openpilot) | comma.ai のオープンソースの運転支援ソフト。対応車の運転支援を置き換える（修理用ではない） | 対応車種のみ（300 車種以上） | 無料 | 海外 |
-| [PicoScope ガイド付きテスト](https://www.picoauto.com/library/automotive-guided-tests) | センサーやアクチュエーターを検査する 160 以上の手順と、正常な波形・設定の例 | 全メーカー | 無料 | 海外 |
-| [Ross-Tech Wiki](https://wiki.ross-tech.com/) | VW・アウディ・セアト・シュコダの故障コードの意味や診断手順を、登録なしで閲覧できる資料集 | VW・アウディ・セアト・シュコダ | 無料 | 海外 |
-
-## 修理事例
-
-| サイト | 説明 | 対応メーカー | 料金 | 地域 |
-|---|---|---|---|---|
-| [HumbleMechanic](https://www.youtube.com/@HumbleMechanic) | VW のマスター認定技術者（経験 20 年以上）が、VW・アウディの故障と整備を解説する動画 | VW・アウディ | 無料 | 海外 |
-| [Just Call Me Eddie](https://www.youtube.com/@justcallmeeddie1) | 壊れた車を引き取り、故障を突き止めて直し、また走れるようにするまでを記録した動画 | 全メーカー | 無料 | 海外 |
-| [Mechanic Mindset](https://www.youtube.com/@MechanicMindset) | 現役の整備士が、車の仕組みや故障の原因と整備の考え方を解説する動画 | 全メーカー | 無料 | 海外 |
-| [PicoScope 診断事例集](https://www.picoauto.com/library/case-studies) | オシロスコープで突き止めた故障の事例を、メーカー・燃料・症状で絞り込んで読める | 全メーカー | 無料 | 海外 |
-| [Pine Hollow Auto Diagnostics](https://www.youtube.com/@PineHollowAutoDiagnostics) | 米国の診断専門店が、理屈と計測で難しい故障を突き止める過程を解説する動画 | 全メーカー | 無料 | 海外 |
-| [Rainman Ray's Repairs](https://www.youtube.com/@rainmanraysrepairs) | 経験 20 年以上の整備士が、日々の仕事で出会った面白い故障の診断と修理を紹介する動画 | 全メーカー | 無料 | 海外 |
-| [ScannerDanner](https://www.youtube.com/@scannerdanner) | 18 年間エンジン制御の診断を教えた講師が、スキャンツールとオシロスコープで実車を診断する手順の動画 | 全メーカー | 無料 | 海外 |
-| [South Main Auto](https://www.youtube.com/@SouthMainAuto) | 米国の小さな整備工場の店主が、持ち込まれた車の故障診断から修理までを記録した動画 | 全メーカー | 無料 | 海外 |
-| [The Car Care Nut](https://www.youtube.com/@TheCarCareNut) | トヨタ・レクサスのマスター技術者が、故障しやすい箇所や整備のやり方・考え方を解説する動画 | トヨタ・レクサス | 無料 | 海外 |
-| [WeberAuto](https://www.youtube.com/@WeberAuto) | 米国ウェーバー州立大学の自動車科の講義。エンジン・変速機・電動化の仕組みを詳しく解説 | 全メーカー | 無料 | 海外 |
+| [BMW Driver's Guide](https://www.bmw.co.jp/ja/topics/service-and-accessory/owners-handbook/app.html) | 車台番号を入れると、自分の BMW の仕様に合わせた取扱説明書をアプリで閲覧 | BMW | 無料 | 国内 |
+| [Honda 取扱説明書ダウンロード（四輪）](https://www.honda.co.jp/manual/) | Honda 四輪の取扱説明書を車名や 50 音索引で探して HTML・PDF で閲覧 | ホンダ | 無料 | 国内 |
+| [トヨタ 取扱説明書](https://manual.toyota.jp/) | トヨタ車の取扱説明書を車種別に Web で閲覧 | トヨタ | 無料 | 国内 |
+| [マツダ マニュアル・取扱説明書](https://www.mazda.co.jp/owner_support/manual/) | マツダ車の取扱説明書（電子版・PDF）を閲覧 | マツダ | 無料 | 国内 |
+| [メルセデス・ベンツ オーナーズマニュアル](https://www.mercedes-benz.co.jp/passengercars/services/manuals.html) | メルセデス・ベンツの取扱説明書をオンラインで閲覧、PDF でダウンロード | メルセデス・ベンツ | 無料 | 国内 |
+| [日産 取扱説明書／点検整備方式](https://www2.nissan.co.jp/OPTIONAL-PARTS/NAVIOM/) | モデル名と年式から、取扱説明書と点検整備方式を HTML・PDF・動画で閲覧 | 日産 | 無料 | 国内 |
 
 ## リコール
 
