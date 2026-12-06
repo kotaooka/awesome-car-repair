@@ -17,7 +17,7 @@
 
 <p>
 <a href="https://github.com/kotaooka/awesome-car-repair/actions/workflows/ci.yml"><img src="https://github.com/kotaooka/awesome-car-repair/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-<img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89-72_%E4%BB%B6-b5472b?style=flat" alt="掲載 72 件">
+<img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89-73_%E4%BB%B6-b5472b?style=flat" alt="掲載 73 件">
 <a href="LICENSE"><img src="https://img.shields.io/github/license/kotaooka/awesome-car-repair?style=flat&color=b5472b" alt="License"></a>
 </p>
 
@@ -91,6 +91,7 @@
 | [BMW Group Classic Spare Parts](https://www.bmwgroup-classic.com/en/services/spare-parts/bmw.html) | E30・E3・Z1 など旧型 BMW の復刻純正部品を型式別に確認（購入は販売店経由） | BMW・MINI（クラシック） | 無料 | 海外 |
 | [Mercedes-Benz Classic 純正部品](https://www.mercedes-benz.com/en/vehicles/mercedes-benz-classic/classiccenter/classic-spare-parts/) | W123・W124・R107 などクラシックモデルの純正・復刻部品の案内と在庫検索 | メルセデス・ベンツ（クラシック） | 無料 | 海外 |
 | [PartSouq 純正部品カタログ](https://partsouq.com/en/catalog/genuine) | VIN・フレーム番号から純正部品カタログと部品番号を検索 | 国産全般・一部輸入車 | 無料 | 海外 |
+| [Tyre Reviews](https://www.tyrereviews.com/) | 英国のタイヤ比較サイト。自前の比較試験と、欧米の雑誌・試験機関の結果、オーナーのレビューをまとめて読める | 全メーカー | 無料 | 海外 |
 
 ## 部品販売
 
