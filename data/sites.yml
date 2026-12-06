@@ -148,20 +148,30 @@
   category: 修理書
   description: 整備要領書・配線図集・新型車解説書・サービスマニュアル DVD を日産販売店で注文する方法
   makers: 日産
+- name: Amayama
+  url: https://www.amayama.com/en
+  category: 部品検索
+  description: 日本車などの純正部品の図と品番を、カタログや VIN・フレーム番号で調べられる。そのまま購入も可（海外発送）
+  makers: 国産全般・一部輸入車
 - name: Brembo Parts ブレーキカタログ
   url: https://www.bremboparts.com/asiapacific/ja
   category: 部品検索
   description: 車両・部品番号・寸法から、ブレンボのブレーキディスク・パッドを検索。取扱店の検索も
   makers: 全メーカー
+- name: Megazip
+  url: https://www.megazip.net/
+  category: 部品検索
+  description: 日本車の純正部品の図と品番をカタログで調べられる。そのまま購入も可（日本から海外へ発送）
+  makers: 日本車・韓国車ほか（二輪も）
 - name: NGK 適応品番検索
   url: https://www.ngk-sparkplugs.jp/ngk/search/
   category: 部品検索
   description: 車種からスパークプラグ・イグニッションコイル・コードの適合品番を検索
   makers: 国産全般
-- name: PartSouq 純正部品カタログ
+- name: PartSouq
   url: https://partsouq.com/en/catalog/genuine
   category: 部品検索
-  description: VIN・フレーム番号から純正部品カタログと部品番号を検索
+  description: VIN・フレーム番号から純正部品の図と品番を調べられる。そのまま購入も可（190 か国に発送）
   makers: 国産全般・一部輸入車
 - name: Tyre Reviews
   url: https://www.tyrereviews.com/
@@ -183,11 +193,6 @@
   category: 部品販売
   description: 中国発の通販。カー用品・汎用部品が安い（品質は出品者によって差がある）
   makers: 全メーカー
-- name: Amayama
-  url: https://www.amayama.com/en
-  category: 部品販売
-  description: 日本車などの純正部品をカタログや VIN・フレーム番号で探して買える通販（海外発送）
-  makers: 国産全般・一部輸入車
 - name: eBay Motors
   url: https://www.ebay.com/b/Auto-Parts-and-Vehicles/6000/bn_1865334
   category: 部品販売
@@ -208,21 +213,11 @@
   category: 部品販売
   description: テスラ Model 3・Model Y の事故修理用部品の通販。純正品番との対照表つき（発送はカナダ国内のみ）
   makers: テスラ（Model 3・Model Y）
-- name: Megazip
-  url: https://www.megazip.net/
-  category: 部品販売
-  description: 日本車の純正部品を図つきのカタログで探して、日本から海外へ発送する通販
-  makers: 日本車・韓国車ほか（二輪も）
 - name: NENGUN
   url: https://www.nengun.com/
   category: 部品販売
   description: 福岡の店から海外向けに、HKS・Nismo・RAYS など日本のチューニングパーツを販売（英語のサイト）
   makers: 日本車
-- name: PartSouq
-  url: https://partsouq.com/
-  category: 部品販売
-  description: 純正部品を部品番号や VIN・フレーム番号で探して買える通販（190 か国に発送）
-  makers: 国産全般・一部輸入車
 - name: RockAuto
   url: https://www.rockauto.com/
   category: 部品販売
