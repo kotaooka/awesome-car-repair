@@ -1,5 +1,5 @@
 name: サイトを追加
-description: 自動車の修理に役立つサイトを一覧に追加する提案です。送信すると自動で PR が作られます。
+description: 自動車の修理に役立つサイトやツールを一覧に追加する提案です。送信すると自動で PR が作られます。
 title: "サイトを追加："
 labels: ["サイト追加"]
 body:
@@ -32,6 +32,7 @@ body:
         - 修理書
         - 部品検索
         - 部品販売
+        - 診断・ツール
     validations:
       required: true
   - type: input

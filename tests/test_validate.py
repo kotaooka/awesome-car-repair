@@ -72,3 +72,7 @@ def test_url_path_case_matters_but_host_case_does_not():
     assert validate_entries([GOOD, make(url="https://example.com/Manual")]) == []
     assert validate_entries([make(url="https://example.com/manual"), make(url="https://example.com/Manual")]) == []
     assert validate_entries([GOOD, make(url="HTTPS://Example.COM")])
+
+
+def test_accepts_diagnostic_tools_category():
+    assert validate_entries([make(category="診断・ツール")]) == []
