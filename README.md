@@ -15,7 +15,7 @@
 
 <p>
 <a href="https://github.com/kotaooka/awesome-car-repair/actions/workflows/ci.yml"><img src="https://github.com/kotaooka/awesome-car-repair/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-<img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89-43_%E4%BB%B6-b5472b?style=flat" alt="掲載 43 件">
+<img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89-45_%E4%BB%B6-b5472b?style=flat" alt="掲載 45 件">
 <a href="LICENSE"><img src="https://img.shields.io/github/license/kotaooka/awesome-car-repair?style=flat&color=b5472b" alt="License"></a>
 </p>
 
@@ -88,6 +88,8 @@
 | [AndrOBD](https://github.com/fr3ts0n/AndrOBD) | Android と ELM327 アダプターで故障コードの読み取り・消去や、センサー値を表示できる OBD 診断アプリ | OBD-II 対応車全般 | 無料 | 海外 |
 | [awesome-automotive-can-id](https://github.com/iDoka/awesome-automotive-can-id) | メーカー・車種ごとの CAN ID とその中身（ペイロード）の解析資料をまとめたリンク集（英語） | 全メーカー | 無料 | 海外 |
 | [awesome-canbus](https://github.com/iDoka/awesome-canbus) | CAN バスのツール・ハードウェア・資料をまとめたリンク集（英語） | 全メーカー | 無料 | 海外 |
+| [awesome-vehicle-security](https://github.com/jaredthecoder/awesome-vehicle-security) | 車のセキュリティと解析（カーハッキング）の資料・ツールをまとめたリンク集（英語） | 全メーカー | 無料 | 海外 |
+| [CAN Commander](https://github.com/MatthewKuKanich/CAN_Commander) | ESP32 ボードを Flipper Zero や USB・Wi-Fi で操作し、CAN の読み取り・解析・送信ができるツールキット（ボードは自作か購入） | 全メーカー | 一部有料 | 海外 |
 | [cantools](https://github.com/cantools/cantools) | DBC などの CAN 定義ファイルを読み、CAN メッセージのデコード・エンコード・モニターができる Python ツール | 全メーカー | 無料 | 海外 |
 | [opendbc](https://github.com/commaai/opendbc) | 多くの車種の CAN メッセージ定義（DBC）と、車の状態の読み取り・操作ができる Python API | 対応車種のみ（トヨタ・ホンダ・ヒュンダイなど） | 無料 | 海外 |
 | [openpilot](https://github.com/commaai/openpilot) | comma.ai のオープンソースの運転支援ソフト。対応車の運転支援を置き換える（修理用ではない） | 対応車種のみ（300 車種以上） | 無料 | 海外 |

@@ -278,6 +278,20 @@
   makers: 全メーカー
   price: 無料
   region: 海外
+- name: awesome-vehicle-security
+  url: https://github.com/jaredthecoder/awesome-vehicle-security
+  category: 診断・ツール
+  description: 車のセキュリティと解析（カーハッキング）の資料・ツールをまとめたリンク集（英語）
+  makers: 全メーカー
+  price: 無料
+  region: 海外
+- name: CAN Commander
+  url: https://github.com/MatthewKuKanich/CAN_Commander
+  category: 診断・ツール
+  description: ESP32 ボードを Flipper Zero や USB・Wi-Fi で操作し、CAN の読み取り・解析・送信ができるツールキット（ボードは自作か購入）
+  makers: 全メーカー
+  price: 一部有料
+  region: 海外
 - name: cantools
   url: https://github.com/cantools/cantools
   category: 診断・ツール
