@@ -17,7 +17,7 @@
 
 <p>
 <a href="https://github.com/kotaooka/awesome-car-repair/actions/workflows/ci.yml"><img src="https://github.com/kotaooka/awesome-car-repair/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-<img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89-57_%E4%BB%B6-b5472b?style=flat" alt="掲載 57 件">
+<img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89-64_%E4%BB%B6-b5472b?style=flat" alt="掲載 64 件">
 <a href="LICENSE"><img src="https://img.shields.io/github/license/kotaooka/awesome-car-repair?style=flat&color=b5472b" alt="License"></a>
 </p>
 
@@ -40,6 +40,10 @@
 | [TOYOTA Service Information](https://shop.gazoo.com/shop/g/gA630-toyota-service-info/) | トヨタ国内仕様車の修理書・配線図などを年単位のライセンスで閲覧（個人も購入可） | トヨタ | 有料 | 国内 |
 | [日産 サービス技術資料（整備要領書・配線図集）の購入案内](https://faq2.nissan.co.jp/faq/show/11265) | 整備要領書・配線図集・新型車解説書・サービスマニュアル DVD を日産販売店で注文する方法 | 日産 | 有料 | 国内 |
 | [Haynes Manuals](https://us.haynes.com/) | DIY 向け修理マニュアル（紙・デジタル）の販売 | 全メーカー（主に欧米流通車） | 有料 | 海外 |
+| [Honda Service Express](https://techinfo.honda.com/) | 米国ホンダの整備情報サイト。1990 年以降の Honda・Acura の修理書を個人も契約して閲覧 | ホンダ・アキュラ（米国仕様） | 有料 | 海外 |
+| [Nissan & INFINITI TechInfo](https://www.nissan-techinfo.com/) | 米国日産の整備情報サイト。修理書・技術通報は 1 日単位から契約、取扱説明書などは無料 | 日産・インフィニティ（米国仕様） | 一部有料 | 海外 |
+| [OEM1Stop](https://oem1stop.com/) | 米国で各メーカーの公式整備情報サイトへの入口をまとめた案内。どこで修理書を買えるかが分かる | 全メーカー（米国仕様） | 無料 | 海外 |
+| [Subaru STIS](https://techinfo.subaru.com/) | 米国スバルの整備情報サイト。修理書・技術通報は契約制、純正用品の取付説明書は無料 | スバル（北米仕様） | 一部有料 | 海外 |
 | [Toyota TIS \(Technical Information System\)](https://techinfo.toyota.com/) | 北米仕様トヨタ車の修理書・配線図・技術情報を有料で閲覧 | トヨタ・レクサス・サイオン（北米仕様） | 有料 | 海外 |
 
 ## 取扱説明書
@@ -104,6 +108,7 @@
 | [eBay Motors](https://www.ebay.com/b/Auto-Parts-and-Vehicles/6000/bn_1865334) | 世界中の出品者から新品・中古の部品を購入。My Garage に車種を登録すると適合品に絞り込める | 全メーカー | 無料 | 海外 |
 | [FCP Euro](https://www.fcpeuro.com/) | 欧州車の純正・OEM・社外部品の通販 | 輸入車全般（欧州車） | 無料 | 海外 |
 | [MapleV](https://maplev.ca/) | テスラ Model 3・Model Y の事故修理用部品の通販。純正品番との対照表つき（発送はカナダ国内のみ） | テスラ（Model 3・Model Y） | 無料 | 海外 |
+| [Megazip](https://www.megazip.net/) | 日本車の純正部品を図つきのカタログで探して、日本から海外へ発送する通販 | 日本車・韓国車ほか（二輪も） | 無料 | 海外 |
 | [PartSouq](https://partsouq.com/) | 純正部品を部品番号や VIN・フレーム番号で探して買える通販（190 か国に発送） | 国産全般・一部輸入車 | 無料 | 海外 |
 | [RockAuto](https://www.rockauto.com/) | 年式・車種から補修部品を選んで買える米国の通販 | 全メーカー（主に北米仕様） | 無料 | 海外 |
 
@@ -117,8 +122,10 @@
 | [awesome-vehicle-security](https://github.com/jaredthecoder/awesome-vehicle-security) | 車のセキュリティと解析（カーハッキング）の資料・ツールをまとめたリンク集（英語） | 全メーカー | 無料 | 海外 |
 | [CAN Commander](https://github.com/MatthewKuKanich/CAN_Commander) | ESP32 ボードを Flipper Zero や USB・Wi-Fi で操作し、CAN の読み取り・解析・送信ができるツールキット（ボードは自作か購入） | 全メーカー | 一部有料 | 海外 |
 | [cantools](https://github.com/cantools/cantools) | DBC などの CAN 定義ファイルを読み、CAN メッセージのデコード・エンコード・モニターができる Python ツール | 全メーカー | 無料 | 海外 |
+| [FORScan](https://forscan.org/) | フォード・マツダ向けの診断ソフト。ELM327 で専用コードの読み消しや作業モード。設定変更は拡張ライセンス | フォード・マツダ・リンカーン | 一部有料 | 海外 |
 | [opendbc](https://github.com/commaai/opendbc) | 多くの車種の CAN メッセージ定義（DBC）と、車の状態の読み取り・操作ができる Python API | 対応車種のみ（トヨタ・ホンダ・ヒュンダイなど） | 無料 | 海外 |
 | [openpilot](https://github.com/commaai/openpilot) | comma.ai のオープンソースの運転支援ソフト。対応車の運転支援を置き換える（修理用ではない） | 対応車種のみ（300 車種以上） | 無料 | 海外 |
+| [Ross-Tech Wiki](https://wiki.ross-tech.com/) | VW・アウディ・セアト・シュコダの故障コードの意味や診断手順を、登録なしで閲覧できる資料集 | VW・アウディ・セアト・シュコダ | 無料 | 海外 |
 <!-- LIST:END -->
 
 ## 追加のしかた

@@ -19,6 +19,34 @@
   makers: 全メーカー（主に欧米流通車）
   price: 有料
   region: 海外
+- name: Honda Service Express
+  url: https://techinfo.honda.com/
+  category: 修理書
+  description: 米国ホンダの整備情報サイト。1990 年以降の Honda・Acura の修理書を個人も契約して閲覧
+  makers: ホンダ・アキュラ（米国仕様）
+  price: 有料
+  region: 海外
+- name: Nissan & INFINITI TechInfo
+  url: https://www.nissan-techinfo.com/
+  category: 修理書
+  description: 米国日産の整備情報サイト。修理書・技術通報は 1 日単位から契約、取扱説明書などは無料
+  makers: 日産・インフィニティ（米国仕様）
+  price: 一部有料
+  region: 海外
+- name: OEM1Stop
+  url: https://oem1stop.com/
+  category: 修理書
+  description: 米国で各メーカーの公式整備情報サイトへの入口をまとめた案内。どこで修理書を買えるかが分かる
+  makers: 全メーカー（米国仕様）
+  price: 無料
+  region: 海外
+- name: Subaru STIS
+  url: https://techinfo.subaru.com/
+  category: 修理書
+  description: 米国スバルの整備情報サイト。修理書・技術通報は契約制、純正用品の取付説明書は無料
+  makers: スバル（北米仕様）
+  price: 一部有料
+  region: 海外
 - name: Toyota TIS (Technical Information System)
   url: https://techinfo.toyota.com/
   category: 修理書
@@ -327,6 +355,13 @@
   makers: テスラ（Model 3・Model Y）
   price: 無料
   region: 海外
+- name: Megazip
+  url: https://www.megazip.net/
+  category: 部品販売
+  description: 日本車の純正部品を図つきのカタログで探して、日本から海外へ発送する通販
+  makers: 日本車・韓国車ほか（二輪も）
+  price: 無料
+  region: 海外
 - name: PartSouq
   url: https://partsouq.com/
   category: 部品販売
@@ -383,6 +418,13 @@
   makers: 全メーカー
   price: 無料
   region: 海外
+- name: FORScan
+  url: https://forscan.org/
+  category: 診断・ツール
+  description: フォード・マツダ向けの診断ソフト。ELM327 で専用コードの読み消しや作業モード。設定変更は拡張ライセンス
+  makers: フォード・マツダ・リンカーン
+  price: 一部有料
+  region: 海外
 - name: opendbc
   url: https://github.com/commaai/opendbc
   category: 診断・ツール
@@ -395,5 +437,12 @@
   category: 診断・ツール
   description: comma.ai のオープンソースの運転支援ソフト。対応車の運転支援を置き換える（修理用ではない）
   makers: 対応車種のみ（300 車種以上）
+  price: 無料
+  region: 海外
+- name: Ross-Tech Wiki
+  url: https://wiki.ross-tech.com/
+  category: 診断・ツール
+  description: VW・アウディ・セアト・シュコダの故障コードの意味や診断手順を、登録なしで閲覧できる資料集
+  makers: VW・アウディ・セアト・シュコダ
   price: 無料
   region: 海外
