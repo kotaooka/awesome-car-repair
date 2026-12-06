@@ -100,7 +100,7 @@
 | [FCP Euro](https://www.fcpeuro.com/) | 欧州車の純正・OEM・社外部品の通販 | 輸入車全般（欧州車） |
 | [JDMuscle](https://jdmuscleusa.com/) | 米国の通販。WRX・GR86/BRZ・シビック タイプR・GT-R など日本のスポーツカー向けの社外パーツ | スバル・トヨタ・ホンダ・日産ほか |
 | [MapleV](https://maplev.ca/) | テスラ Model 3・Model Y の事故修理用部品の通販。純正品番との対照表つき（発送はカナダ国内のみ） | テスラ（Model 3・Model Y） |
-| [Navi Expert Store](https://navi-expert.com/) | ポルシェ、BMW、メルセデスベンツの地図データを販売しているサイト | 全メーカー |
+| [Navi Expert Store](https://navi-expert.com/) | ポルシェ・BMW・メルセデス・ベンツ向けのナビの地図データ（日本版もある）や、CarPlay・ステアリングのアダプターを販売 | ポルシェ・BMW・メルセデス・ベンツ |
 | [NENGUN](https://www.nengun.com/) | 福岡の店から海外向けに、HKS・Nismo・RAYS など日本のチューニングパーツを販売（英語のサイト） | 日本車 |
 | [RockAuto](https://www.rockauto.com/) | 年式・車種から補修部品を選んで買える米国の通販 | 全メーカー（主に北米仕様） |
 | [Tire Rack](https://www.tirerack.com/) | 米国のタイヤ・ホイール通販。自社のコースで行ったタイヤの比較試験の結果や技術記事が充実（海外発送は個別見積もり） | 全メーカー |

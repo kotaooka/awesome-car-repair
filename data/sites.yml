@@ -216,8 +216,8 @@
 - name: Navi Expert Store
   url: https://navi-expert.com/
   category: 部品販売
-  description: ポルシェ、BMW、メルセデスベンツの地図データを販売しているサイト
-  makers: 全メーカー
+  description: ポルシェ・BMW・メルセデス・ベンツ向けのナビの地図データ（日本版もある）や、CarPlay・ステアリングのアダプターを販売
+  makers: ポルシェ・BMW・メルセデス・ベンツ
 - name: NENGUN
   url: https://www.nengun.com/
   category: 部品販売
