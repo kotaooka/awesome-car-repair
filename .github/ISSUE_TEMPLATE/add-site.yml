@@ -35,6 +35,7 @@ body:
         - 部品検索
         - 部品販売
         - 診断・ツール
+        - 修理事例
     validations:
       required: true
   - type: input

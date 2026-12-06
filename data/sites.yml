@@ -453,10 +453,45 @@
   makers: 対応車種のみ（300 車種以上）
   price: 無料
   region: 海外
+- name: PicoScope ガイド付きテスト
+  url: https://www.picoauto.com/library/automotive-guided-tests
+  category: 診断・ツール
+  description: センサーやアクチュエーターを検査する 160 以上の手順と、正常な波形・設定の例
+  makers: 全メーカー
+  price: 無料
+  region: 海外
 - name: Ross-Tech Wiki
   url: https://wiki.ross-tech.com/
   category: 診断・ツール
   description: VW・アウディ・セアト・シュコダの故障コードの意味や診断手順を、登録なしで閲覧できる資料集
   makers: VW・アウディ・セアト・シュコダ
+  price: 無料
+  region: 海外
+- name: PicoScope 診断事例集
+  url: https://www.picoauto.com/library/case-studies
+  category: 修理事例
+  description: オシロスコープで突き止めた故障の事例を、メーカー・燃料・症状で絞り込んで読める
+  makers: 全メーカー
+  price: 無料
+  region: 海外
+- name: Pine Hollow Auto Diagnostics
+  url: https://www.youtube.com/@PineHollowAutoDiagnostics
+  category: 修理事例
+  description: 米国の診断専門店が、理屈と計測で難しい故障を突き止める過程を解説する動画
+  makers: 全メーカー
+  price: 無料
+  region: 海外
+- name: ScannerDanner
+  url: https://www.youtube.com/@scannerdanner
+  category: 修理事例
+  description: 18 年間エンジン制御の診断を教えた講師が、スキャンツールとオシロスコープで実車を診断する手順の動画
+  makers: 全メーカー
+  price: 無料
+  region: 海外
+- name: South Main Auto
+  url: https://www.youtube.com/@SouthMainAuto
+  category: 修理事例
+  description: 米国の小さな整備工場の店主が、持ち込まれた車の故障診断から修理までを記録した動画
+  makers: 全メーカー
   price: 無料
   region: 海外
