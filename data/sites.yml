@@ -467,6 +467,27 @@
   makers: VW・アウディ・セアト・シュコダ
   price: 無料
   region: 海外
+- name: HumbleMechanic
+  url: https://www.youtube.com/@HumbleMechanic
+  category: 修理事例
+  description: VW のマスター認定技術者（経験 20 年以上）が、VW・アウディの故障と整備を解説する動画
+  makers: VW・アウディ
+  price: 無料
+  region: 海外
+- name: Just Call Me Eddie
+  url: https://www.youtube.com/@justcallmeeddie1
+  category: 修理事例
+  description: 壊れた車を引き取り、故障を突き止めて直し、また走れるようにするまでを記録した動画
+  makers: 全メーカー
+  price: 無料
+  region: 海外
+- name: Mechanic Mindset
+  url: https://www.youtube.com/@MechanicMindset
+  category: 修理事例
+  description: 現役の整備士が、車の仕組みや故障の原因と整備の考え方を解説する動画
+  makers: 全メーカー
+  price: 無料
+  region: 海外
 - name: PicoScope 診断事例集
   url: https://www.picoauto.com/library/case-studies
   category: 修理事例
@@ -481,6 +502,13 @@
   makers: 全メーカー
   price: 無料
   region: 海外
+- name: Rainman Ray's Repairs
+  url: https://www.youtube.com/@rainmanraysrepairs
+  category: 修理事例
+  description: 経験 20 年以上の整備士が、日々の仕事で出会った面白い故障の診断と修理を紹介する動画
+  makers: 全メーカー
+  price: 無料
+  region: 海外
 - name: ScannerDanner
   url: https://www.youtube.com/@scannerdanner
   category: 修理事例
@@ -492,6 +520,20 @@
   url: https://www.youtube.com/@SouthMainAuto
   category: 修理事例
   description: 米国の小さな整備工場の店主が、持ち込まれた車の故障診断から修理までを記録した動画
+  makers: 全メーカー
+  price: 無料
+  region: 海外
+- name: The Car Care Nut
+  url: https://www.youtube.com/@TheCarCareNut
+  category: 修理事例
+  description: トヨタ・レクサスのマスター技術者が、故障しやすい箇所や整備のやり方・考え方を解説する動画
+  makers: トヨタ・レクサス
+  price: 無料
+  region: 海外
+- name: WeberAuto
+  url: https://www.youtube.com/@WeberAuto
+  category: 修理事例
+  description: 米国ウェーバー州立大学の自動車科の講義。エンジン・変速機・電動化の仕組みを詳しく解説
   makers: 全メーカー
   price: 無料
   region: 海外

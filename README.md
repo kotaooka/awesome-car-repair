@@ -18,7 +18,7 @@
 
 <p>
 <a href="https://github.com/kotaooka/awesome-car-repair/actions/workflows/ci.yml"><img src="https://github.com/kotaooka/awesome-car-repair/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-<img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89-71_%E4%BB%B6-b5472b?style=flat" alt="掲載 71 件">
+<img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89-77_%E4%BB%B6-b5472b?style=flat" alt="掲載 77 件">
 <a href="LICENSE"><img src="https://img.shields.io/github/license/kotaooka/awesome-car-repair?style=flat&color=b5472b" alt="License"></a>
 </p>
 
@@ -30,7 +30,7 @@
 - **部品検索**：部品番号・純正部品・適合の検索
 - **部品販売**：部品の通販
 - **診断・ツール**：OBD 診断・CAN 解析などのソフトウェアと資料
-- **修理事例**：実際の故障をどう診断して直したかの記録（動画・事例集）
+- **修理事例**：実際の故障をどう診断して直したかの記録や、整備士による解説（動画・事例集）
 
 料金は、サイトの閲覧・検索に料金がかかるかどうかです（通販は、買う前の閲覧が無料なら「無料」、ツールはオープンソースなど無料で使えるなら「無料」）。
 
@@ -136,10 +136,16 @@
 
 | サイト | 説明 | 対応メーカー | 料金 | 地域 |
 |---|---|---|---|---|
+| [HumbleMechanic](https://www.youtube.com/@HumbleMechanic) | VW のマスター認定技術者（経験 20 年以上）が、VW・アウディの故障と整備を解説する動画 | VW・アウディ | 無料 | 海外 |
+| [Just Call Me Eddie](https://www.youtube.com/@justcallmeeddie1) | 壊れた車を引き取り、故障を突き止めて直し、また走れるようにするまでを記録した動画 | 全メーカー | 無料 | 海外 |
+| [Mechanic Mindset](https://www.youtube.com/@MechanicMindset) | 現役の整備士が、車の仕組みや故障の原因と整備の考え方を解説する動画 | 全メーカー | 無料 | 海外 |
 | [PicoScope 診断事例集](https://www.picoauto.com/library/case-studies) | オシロスコープで突き止めた故障の事例を、メーカー・燃料・症状で絞り込んで読める | 全メーカー | 無料 | 海外 |
 | [Pine Hollow Auto Diagnostics](https://www.youtube.com/@PineHollowAutoDiagnostics) | 米国の診断専門店が、理屈と計測で難しい故障を突き止める過程を解説する動画 | 全メーカー | 無料 | 海外 |
+| [Rainman Ray's Repairs](https://www.youtube.com/@rainmanraysrepairs) | 経験 20 年以上の整備士が、日々の仕事で出会った面白い故障の診断と修理を紹介する動画 | 全メーカー | 無料 | 海外 |
 | [ScannerDanner](https://www.youtube.com/@scannerdanner) | 18 年間エンジン制御の診断を教えた講師が、スキャンツールとオシロスコープで実車を診断する手順の動画 | 全メーカー | 無料 | 海外 |
 | [South Main Auto](https://www.youtube.com/@SouthMainAuto) | 米国の小さな整備工場の店主が、持ち込まれた車の故障診断から修理までを記録した動画 | 全メーカー | 無料 | 海外 |
+| [The Car Care Nut](https://www.youtube.com/@TheCarCareNut) | トヨタ・レクサスのマスター技術者が、故障しやすい箇所や整備のやり方・考え方を解説する動画 | トヨタ・レクサス | 無料 | 海外 |
+| [WeberAuto](https://www.youtube.com/@WeberAuto) | 米国ウェーバー州立大学の自動車科の講義。エンジン・変速機・電動化の仕組みを詳しく解説 | 全メーカー | 無料 | 海外 |
 <!-- LIST:END -->
 
 ## 追加のしかた
