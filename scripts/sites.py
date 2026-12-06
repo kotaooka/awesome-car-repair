@@ -8,18 +8,15 @@ DATA = ROOT / "data" / "sites.yml"
 README = ROOT / "README.md"
 
 CATEGORIES = ["診断・ツール", "修理事例", "修理書", "部品検索", "部品販売", "工具", "リコール"]
-PRICES = ["無料", "一部有料", "有料"]
-REGIONS = ["国内", "海外"]
-KEYS = ["name", "url", "category", "description", "makers", "price", "region"]
+KEYS = ["name", "url", "category", "description", "makers"]
 LABELS = {
     "name": "サイト名",
     "url": "URL",
     "category": "カテゴリ",
     "description": "説明",
     "makers": "対応メーカー",
-    "price": "料金",
-    "region": "地域",
 }
+RETIRED_LABELS = ["料金", "地域"]
 
 
 def url_key(url):
@@ -32,7 +29,7 @@ def url_key(url):
 
 
 def sort_key(entry):
-    return (REGIONS.index(entry["region"]) if entry["region"] in REGIONS else 99, entry["name"].casefold())
+    return (entry["name"].casefold(),)
 
 
 def load(path=DATA):

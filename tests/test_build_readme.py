@@ -8,14 +8,12 @@ A = {
     "category": "修理書",
     "description": "a|b",
     "makers": "全メーカー",
-    "price": "無料",
-    "region": "海外",
 }
-B = {**A, "name": "Bサイト [公式]", "url": "https://b.example.com/", "region": "国内"}
+B = {**A, "name": "Bサイト [公式]", "url": "https://b.example.com/"}
 C = {**A, "name": "通販", "url": "https://c.example.com/", "category": "部品販売"}
 
 
-def test_sort_puts_domestic_first_then_name():
+def test_sort_by_name():
     assert [e["name"] for e in sort_entries([A, B])] == ["Bサイト [公式]", "Zサイト"]
 
 
@@ -24,6 +22,8 @@ def test_render_has_sections_in_fixed_order_and_escapes():
     assert text.index("## 診断・ツール") < text.index("## 修理事例") < text.index("## 修理書") < text.index("## 部品検索") < text.index("## 部品販売")
     assert r"| [Bサイト \[公式\]](https://b.example.com/) |" in text
     assert r"a\|b" in text
+    assert "| サイト | 説明 | 対応メーカー |\n|---|---|---|" in text
+    assert "料金" not in text and "地域" not in text
     assert text.index("Bサイト") < text.index("Zサイト")
 
 

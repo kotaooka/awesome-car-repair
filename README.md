@@ -26,113 +26,111 @@
 
 - **診断・ツール**：ELM327 などの安いアダプターで使う OBD 診断アプリ・CAN 解析などのソフトウェアと資料
 - **修理事例**：実際の故障をどう診断して直したかの記録や、整備士による解説（動画・事例集）
-- **修理書**：整備マニュアル・整備情報
+- **修理書**：整備マニュアル・整備情報（基本的に有料）
 - **部品検索**：部品番号・純正部品・適合の検索
 - **部品販売**：部品の通販
 - **工具**：専用工具（SST）や整備用の工具を、いろいろなブランドから探して買える通販
 - **リコール**：リコール・改善対策・サービスキャンペーンの対象車両の検索
 
-料金は、サイトの閲覧・検索に料金がかかるかどうかです（通販は、買う前の閲覧が無料なら「無料」、ツールはオープンソースなど無料で使えるなら「無料」）。
-
 <!-- LIST:START -->
 ## 診断・ツール
 
-| サイト | 説明 | 対応メーカー | 料金 | 地域 |
-|---|---|---|---|---|
-| [AndrOBD](https://github.com/fr3ts0n/AndrOBD) | Android と ELM327 アダプターで故障コードの読み取り・消去や、センサー値を表示できる OBD 診断アプリ | OBD-II 対応車全般 | 無料 | 海外 |
-| [awesome-automotive-can-id](https://github.com/iDoka/awesome-automotive-can-id) | メーカー・車種ごとの CAN ID とその中身（ペイロード）の解析資料をまとめたリンク集（英語） | 全メーカー | 無料 | 海外 |
-| [awesome-canbus](https://github.com/iDoka/awesome-canbus) | CAN バスのツール・ハードウェア・資料をまとめたリンク集（英語） | 全メーカー | 無料 | 海外 |
-| [awesome-vehicle-security](https://github.com/jaredthecoder/awesome-vehicle-security) | 車のセキュリティと解析（カーハッキング）の資料・ツールをまとめたリンク集（英語） | 全メーカー | 無料 | 海外 |
-| [CAN Commander](https://github.com/MatthewKuKanich/CAN_Commander) | ESP32 ボードを Flipper Zero や USB・Wi-Fi で操作し、CAN の読み取り・解析・送信ができるツールキット（ボードは自作か購入） | 全メーカー | 一部有料 | 海外 |
-| [cantools](https://github.com/cantools/cantools) | DBC などの CAN 定義ファイルを読み、CAN メッセージのデコード・エンコード・モニターができる Python ツール | 全メーカー | 無料 | 海外 |
-| [Car Scanner ELM OBD2](https://www.carscanner.info/) | ELM327 アダプターで使うスマホの診断アプリ。一部の車種のコーディングやサービス機能も | OBD-II 対応車全般 | 一部有料 | 海外 |
-| [FORScan](https://forscan.org/) | フォード・マツダ向けの診断ソフト。ELM327 で専用コードの読み消しや作業モード。設定変更は拡張ライセンス | フォード・マツダ・リンカーン | 一部有料 | 海外 |
-| [opendbc](https://github.com/commaai/opendbc) | 多くの車種の CAN メッセージ定義（DBC）と、車の状態の読み取り・操作ができる Python API | 対応車種のみ（トヨタ・ホンダ・ヒュンダイなど） | 無料 | 海外 |
-| [openpilot](https://github.com/commaai/openpilot) | comma.ai のオープンソースの運転支援ソフト。対応車の運転支援を置き換える（修理用ではない） | 対応車種のみ（300 車種以上） | 無料 | 海外 |
-| [PicoScope ガイド付きテスト](https://www.picoauto.com/library/automotive-guided-tests) | センサーやアクチュエーターを検査する 160 以上の手順と、正常な波形・設定の例 | 全メーカー | 無料 | 海外 |
-| [Ross-Tech Wiki](https://wiki.ross-tech.com/) | VW・アウディ・セアト・シュコダの故障コードの意味や診断手順を、登録なしで閲覧できる資料集 | VW・アウディ・セアト・シュコダ | 無料 | 海外 |
+| サイト | 説明 | 対応メーカー |
+|---|---|---|
+| [AndrOBD](https://github.com/fr3ts0n/AndrOBD) | Android と ELM327 アダプターで故障コードの読み取り・消去や、センサー値を表示できる OBD 診断アプリ | OBD-II 対応車全般 |
+| [awesome-automotive-can-id](https://github.com/iDoka/awesome-automotive-can-id) | メーカー・車種ごとの CAN ID とその中身（ペイロード）の解析資料をまとめたリンク集（英語） | 全メーカー |
+| [awesome-canbus](https://github.com/iDoka/awesome-canbus) | CAN バスのツール・ハードウェア・資料をまとめたリンク集（英語） | 全メーカー |
+| [awesome-vehicle-security](https://github.com/jaredthecoder/awesome-vehicle-security) | 車のセキュリティと解析（カーハッキング）の資料・ツールをまとめたリンク集（英語） | 全メーカー |
+| [CAN Commander](https://github.com/MatthewKuKanich/CAN_Commander) | ESP32 ボードを Flipper Zero や USB・Wi-Fi で操作し、CAN の読み取り・解析・送信ができるツールキット（ボードは自作か購入） | 全メーカー |
+| [cantools](https://github.com/cantools/cantools) | DBC などの CAN 定義ファイルを読み、CAN メッセージのデコード・エンコード・モニターができる Python ツール | 全メーカー |
+| [Car Scanner ELM OBD2](https://www.carscanner.info/) | ELM327 アダプターで使うスマホの診断アプリ。一部の車種のコーディングやサービス機能も | OBD-II 対応車全般 |
+| [FORScan](https://forscan.org/) | フォード・マツダ向けの診断ソフト。ELM327 で専用コードの読み消しや作業モード。設定変更は拡張ライセンス | フォード・マツダ・リンカーン |
+| [opendbc](https://github.com/commaai/opendbc) | 多くの車種の CAN メッセージ定義（DBC）と、車の状態の読み取り・操作ができる Python API | 対応車種のみ（トヨタ・ホンダ・ヒュンダイなど） |
+| [openpilot](https://github.com/commaai/openpilot) | comma.ai のオープンソースの運転支援ソフト。対応車の運転支援を置き換える（修理用ではない） | 対応車種のみ（300 車種以上） |
+| [PicoScope ガイド付きテスト](https://www.picoauto.com/library/automotive-guided-tests) | センサーやアクチュエーターを検査する 160 以上の手順と、正常な波形・設定の例 | 全メーカー |
+| [Ross-Tech Wiki](https://wiki.ross-tech.com/) | VW・アウディ・セアト・シュコダの故障コードの意味や診断手順を、登録なしで閲覧できる資料集 | VW・アウディ・セアト・シュコダ |
 
 ## 修理事例
 
-| サイト | 説明 | 対応メーカー | 料金 | 地域 |
-|---|---|---|---|---|
-| [HumbleMechanic](https://www.youtube.com/@HumbleMechanic) | VW のマスター認定技術者（経験 20 年以上）が、VW・アウディの故障と整備を解説する動画 | VW・アウディ | 無料 | 海外 |
-| [Just Call Me Eddie](https://www.youtube.com/@justcallmeeddie1) | 壊れた車を引き取り、故障を突き止めて直し、また走れるようにするまでを記録した動画 | 全メーカー | 無料 | 海外 |
-| [Mechanic Mindset](https://www.youtube.com/@MechanicMindset) | 現役の整備士が、車の仕組みや故障の原因と整備の考え方を解説する動画 | 全メーカー | 無料 | 海外 |
-| [PicoScope 診断事例集](https://www.picoauto.com/library/case-studies) | オシロスコープで突き止めた故障の事例を、メーカー・燃料・症状で絞り込んで読める | 全メーカー | 無料 | 海外 |
-| [Pine Hollow Auto Diagnostics](https://www.youtube.com/@PineHollowAutoDiagnostics) | 米国の診断専門店が、理屈と計測で難しい故障を突き止める過程を解説する動画 | 全メーカー | 無料 | 海外 |
-| [Rainman Ray's Repairs](https://www.youtube.com/@rainmanraysrepairs) | 経験 20 年以上の整備士が、日々の仕事で出会った面白い故障の診断と修理を紹介する動画 | 全メーカー | 無料 | 海外 |
-| [ScannerDanner](https://www.youtube.com/@scannerdanner) | 18 年間エンジン制御の診断を教えた講師が、スキャンツールとオシロスコープで実車を診断する手順の動画 | 全メーカー | 無料 | 海外 |
-| [South Main Auto](https://www.youtube.com/@SouthMainAuto) | 米国の小さな整備工場の店主が、持ち込まれた車の故障診断から修理までを記録した動画 | 全メーカー | 無料 | 海外 |
-| [The Car Care Nut](https://www.youtube.com/@TheCarCareNut) | トヨタ・レクサスのマスター技術者が、故障しやすい箇所や整備のやり方・考え方を解説する動画 | トヨタ・レクサス | 無料 | 海外 |
-| [WeberAuto](https://www.youtube.com/@WeberAuto) | 米国ウェーバー州立大学の自動車科の講義。エンジン・変速機・電動化の仕組みを詳しく解説 | 全メーカー | 無料 | 海外 |
+| サイト | 説明 | 対応メーカー |
+|---|---|---|
+| [HumbleMechanic](https://www.youtube.com/@HumbleMechanic) | VW のマスター認定技術者（経験 20 年以上）が、VW・アウディの故障と整備を解説する動画 | VW・アウディ |
+| [Just Call Me Eddie](https://www.youtube.com/@justcallmeeddie1) | 壊れた車を引き取り、故障を突き止めて直し、また走れるようにするまでを記録した動画 | 全メーカー |
+| [Mechanic Mindset](https://www.youtube.com/@MechanicMindset) | 現役の整備士が、車の仕組みや故障の原因と整備の考え方を解説する動画 | 全メーカー |
+| [PicoScope 診断事例集](https://www.picoauto.com/library/case-studies) | オシロスコープで突き止めた故障の事例を、メーカー・燃料・症状で絞り込んで読める | 全メーカー |
+| [Pine Hollow Auto Diagnostics](https://www.youtube.com/@PineHollowAutoDiagnostics) | 米国の診断専門店が、理屈と計測で難しい故障を突き止める過程を解説する動画 | 全メーカー |
+| [Rainman Ray's Repairs](https://www.youtube.com/@rainmanraysrepairs) | 経験 20 年以上の整備士が、日々の仕事で出会った面白い故障の診断と修理を紹介する動画 | 全メーカー |
+| [ScannerDanner](https://www.youtube.com/@scannerdanner) | 18 年間エンジン制御の診断を教えた講師が、スキャンツールとオシロスコープで実車を診断する手順の動画 | 全メーカー |
+| [South Main Auto](https://www.youtube.com/@SouthMainAuto) | 米国の小さな整備工場の店主が、持ち込まれた車の故障診断から修理までを記録した動画 | 全メーカー |
+| [The Car Care Nut](https://www.youtube.com/@TheCarCareNut) | トヨタ・レクサスのマスター技術者が、故障しやすい箇所や整備のやり方・考え方を解説する動画 | トヨタ・レクサス |
+| [WeberAuto](https://www.youtube.com/@WeberAuto) | 米国ウェーバー州立大学の自動車科の講義。エンジン・変速機・電動化の仕組みを詳しく解説 | 全メーカー |
 
 ## 修理書
 
-| サイト | 説明 | 対応メーカー | 料金 | 地域 |
-|---|---|---|---|---|
-| [TOYOTA Service Information](https://shop.gazoo.com/shop/g/gA630-toyota-service-info/) | トヨタ国内仕様車の修理書・配線図などを年単位のライセンスで閲覧（個人も購入可） | トヨタ | 有料 | 国内 |
-| [日産 サービス技術資料（整備要領書・配線図集）の購入案内](https://faq2.nissan.co.jp/faq/show/11265) | 整備要領書・配線図集・新型車解説書・サービスマニュアル DVD を日産販売店で注文する方法 | 日産 | 有料 | 国内 |
-| [Haynes Manuals](https://us.haynes.com/) | DIY 向け修理マニュアル（紙・デジタル）の販売 | 全メーカー（主に欧米流通車） | 有料 | 海外 |
-| [Honda Service Express](https://techinfo.honda.com/) | 米国ホンダの整備情報サイト。1990 年以降の Honda・Acura の修理書を個人も契約して閲覧 | ホンダ・アキュラ（米国仕様） | 有料 | 海外 |
-| [Nissan & INFINITI TechInfo](https://www.nissan-techinfo.com/) | 米国日産の整備情報サイト。修理書・技術通報は 1 日単位から契約、取扱説明書などは無料 | 日産・インフィニティ（米国仕様） | 一部有料 | 海外 |
-| [OEM1Stop](https://oem1stop.com/) | 米国で各メーカーの公式整備情報サイトへの入口をまとめた案内。どこで修理書を買えるかが分かる | 全メーカー（米国仕様） | 無料 | 海外 |
-| [Subaru STIS](https://techinfo.subaru.com/) | 米国スバルの整備情報サイト。修理書・技術通報は契約制、純正用品の取付説明書は無料 | スバル（北米仕様） | 一部有料 | 海外 |
-| [Toyota TIS \(Technical Information System\)](https://techinfo.toyota.com/) | 北米仕様トヨタ車の修理書・配線図・技術情報を有料で閲覧 | トヨタ・レクサス・サイオン（北米仕様） | 有料 | 海外 |
+| サイト | 説明 | 対応メーカー |
+|---|---|---|
+| [Haynes Manuals](https://us.haynes.com/) | DIY 向け修理マニュアル（紙・デジタル）の販売 | 全メーカー（主に欧米流通車） |
+| [Honda Service Express](https://techinfo.honda.com/) | 米国ホンダの整備情報サイト。1990 年以降の Honda・Acura の修理書を個人も契約して閲覧 | ホンダ・アキュラ（米国仕様） |
+| [Nissan & INFINITI TechInfo](https://www.nissan-techinfo.com/) | 米国日産の整備情報サイト。修理書・技術通報は 1 日単位から契約、取扱説明書などは無料 | 日産・インフィニティ（米国仕様） |
+| [OEM1Stop](https://oem1stop.com/) | 米国で各メーカーの公式整備情報サイトへの入口をまとめた案内。どこで修理書を買えるかが分かる | 全メーカー（米国仕様） |
+| [Subaru STIS](https://techinfo.subaru.com/) | 米国スバルの整備情報サイト。修理書・技術通報は契約制、純正用品の取付説明書は無料 | スバル（北米仕様） |
+| [TOYOTA Service Information](https://shop.gazoo.com/shop/g/gA630-toyota-service-info/) | トヨタ国内仕様車の修理書・配線図などを年単位のライセンスで閲覧（個人も購入可） | トヨタ |
+| [Toyota TIS \(Technical Information System\)](https://techinfo.toyota.com/) | 北米仕様トヨタ車の修理書・配線図・技術情報を有料で閲覧 | トヨタ・レクサス・サイオン（北米仕様） |
+| [日産 サービス技術資料（整備要領書・配線図集）の購入案内](https://faq2.nissan.co.jp/faq/show/11265) | 整備要領書・配線図集・新型車解説書・サービスマニュアル DVD を日産販売店で注文する方法 | 日産 |
 
 ## 部品検索
 
-| サイト | 説明 | 対応メーカー | 料金 | 地域 |
-|---|---|---|---|---|
-| [Brembo Parts ブレーキカタログ](https://www.bremboparts.com/asiapacific/ja) | 車両・部品番号・寸法から、ブレンボのブレーキディスク・パッドを検索。取扱店の検索も | 全メーカー | 無料 | 国内 |
-| [GR HERITAGE PARTS（トヨタ復刻部品）](https://toyotagazooracing.com/jp/gr/heritage/) | 2000GT・スープラ・AE86 などの復刻純正部品を車種別に検索 | トヨタ（対象車種のみ） | 無料 | 国内 |
-| [Honda ヘリテージワークス NSX パーツカタログ](https://www.honda.co.jp/heritage-works/parts/nsx/parts-catalog/) | NSX の供給中部品番号リストとパーツカタログを閲覧 | ホンダ（NSX のみ） | 無料 | 国内 |
-| [NGK 適応品番検索](https://www.ngk-sparkplugs.jp/ngk/search/) | 車種からスパークプラグ・イグニッションコイル・コードの適合品番を検索 | 国産全般 | 無料 | 国内 |
-| [NISMO Heritage Parts](https://www.nismo.co.jp/heritage_parts/) | R32・R33・R34 スカイライン GT-R の復刻純正部品を、品番と税込価格つきで検索 | 日産（第 2 世代 GT-R） | 無料 | 国内 |
-| [パナソニック カーバッテリー適合検索](https://panasonic.jp/car/battery/fitting/) | 車種・型式・年式から適合するバッテリーを検索 | 国産全般 | 無料 | 国内 |
-| [ボッシュ e-カタログ](https://ap-ecat.boschaftermarket.com/jp/search/cars) | メーカー・車種・型式から、バッテリーやワイパーなどボッシュ製品の適合品番を検索 | 国産・輸入車全般 | 無料 | 国内 |
-| [BMW Group Classic Spare Parts](https://www.bmwgroup-classic.com/en/services/spare-parts/bmw.html) | E30・E3・Z1 など旧型 BMW の復刻純正部品を型式別に確認（購入は販売店経由） | BMW・MINI（クラシック） | 無料 | 海外 |
-| [Mercedes-Benz Classic 純正部品](https://www.mercedes-benz.com/en/vehicles/mercedes-benz-classic/classiccenter/classic-spare-parts/) | W123・W124・R107 などクラシックモデルの純正・復刻部品の案内と在庫検索 | メルセデス・ベンツ（クラシック） | 無料 | 海外 |
-| [PartSouq 純正部品カタログ](https://partsouq.com/en/catalog/genuine) | VIN・フレーム番号から純正部品カタログと部品番号を検索 | 国産全般・一部輸入車 | 無料 | 海外 |
-| [Tyre Reviews](https://www.tyrereviews.com/) | 英国のタイヤ比較サイト。自前の比較試験と、欧米の雑誌・試験機関の結果、オーナーのレビューをまとめて読める | 全メーカー | 無料 | 海外 |
+| サイト | 説明 | 対応メーカー |
+|---|---|---|
+| [BMW Group Classic Spare Parts](https://www.bmwgroup-classic.com/en/services/spare-parts/bmw.html) | E30・E3・Z1 など旧型 BMW の復刻純正部品を型式別に確認（購入は販売店経由） | BMW・MINI（クラシック） |
+| [Brembo Parts ブレーキカタログ](https://www.bremboparts.com/asiapacific/ja) | 車両・部品番号・寸法から、ブレンボのブレーキディスク・パッドを検索。取扱店の検索も | 全メーカー |
+| [GR HERITAGE PARTS（トヨタ復刻部品）](https://toyotagazooracing.com/jp/gr/heritage/) | 2000GT・スープラ・AE86 などの復刻純正部品を車種別に検索 | トヨタ（対象車種のみ） |
+| [Honda ヘリテージワークス NSX パーツカタログ](https://www.honda.co.jp/heritage-works/parts/nsx/parts-catalog/) | NSX の供給中部品番号リストとパーツカタログを閲覧 | ホンダ（NSX のみ） |
+| [Mercedes-Benz Classic 純正部品](https://www.mercedes-benz.com/en/vehicles/mercedes-benz-classic/classiccenter/classic-spare-parts/) | W123・W124・R107 などクラシックモデルの純正・復刻部品の案内と在庫検索 | メルセデス・ベンツ（クラシック） |
+| [NGK 適応品番検索](https://www.ngk-sparkplugs.jp/ngk/search/) | 車種からスパークプラグ・イグニッションコイル・コードの適合品番を検索 | 国産全般 |
+| [NISMO Heritage Parts](https://www.nismo.co.jp/heritage_parts/) | R32・R33・R34 スカイライン GT-R の復刻純正部品を、品番と税込価格つきで検索 | 日産（第 2 世代 GT-R） |
+| [PartSouq 純正部品カタログ](https://partsouq.com/en/catalog/genuine) | VIN・フレーム番号から純正部品カタログと部品番号を検索 | 国産全般・一部輸入車 |
+| [Tyre Reviews](https://www.tyrereviews.com/) | 英国のタイヤ比較サイト。自前の比較試験と、欧米の雑誌・試験機関の結果、オーナーのレビューをまとめて読める | 全メーカー |
+| [パナソニック カーバッテリー適合検索](https://panasonic.jp/car/battery/fitting/) | 車種・型式・年式から適合するバッテリーを検索 | 国産全般 |
+| [ボッシュ e-カタログ](https://ap-ecat.boschaftermarket.com/jp/search/cars) | メーカー・車種・型式から、バッテリーやワイパーなどボッシュ製品の適合品番を検索 | 国産・輸入車全般 |
 
 ## 部品販売
 
-| サイト | 説明 | 対応メーカー | 料金 | 地域 |
-|---|---|---|---|---|
-| [パーツマーケット リビルト部品](https://www.car-parts-market.net/rebuilt.html) | 国産車用リビルトのドライブシャフト・オルタネーター・コンプレッサー・セルモーター。2 年保証、コア返却あり | 国産全般 | 無料 | 国内 |
-| [モノタロウ リビルト部品](https://www.monotaro.com/topic/rebuilt/) | AT・オルタネーターなどのリビルト部品を純正品番で注文。コア返却は 2 週間以内 | 国産全般 | 無料 | 国内 |
-| [モノタロウ 自動車純正部品](https://www.monotaro.com/s/c-108650/) | 国産 8 社の純正部品を品番指定で購入できる通販（一部は個人購入不可） | 国産全般 | 無料 | 国内 |
-| [太田美品通商（リビルト電装品）](https://www.oota-bihin.com/) | リビルトのオルタネーター・セルモーター・コンプレッサー・ターボを品番・車台番号で検索して購入。コア返却あり | 国産全般（トラック・建機を含む） | 無料 | 国内 |
-| [AliExpress 自動車・オートバイ](https://ja.aliexpress.com/category/34/automobiles-motorcycles.html) | 中国発の通販。カー用品・汎用部品が安い（品質は出品者によって差がある） | 全メーカー | 無料 | 海外 |
-| [Amayama](https://www.amayama.com/en) | 日本車などの純正部品をカタログや VIN・フレーム番号で探して買える通販（海外発送） | 国産全般・一部輸入車 | 無料 | 海外 |
-| [eBay Motors](https://www.ebay.com/b/Auto-Parts-and-Vehicles/6000/bn_1865334) | 世界中の出品者から新品・中古の部品を購入。My Garage に車種を登録すると適合品に絞り込める | 全メーカー | 無料 | 海外 |
-| [FCP Euro](https://www.fcpeuro.com/) | 欧州車の純正・OEM・社外部品の通販 | 輸入車全般（欧州車） | 無料 | 海外 |
-| [JDMuscle](https://jdmuscleusa.com/) | 米国の通販。WRX・GR86/BRZ・シビック タイプR・GT-R など日本のスポーツカー向けの社外パーツ | スバル・トヨタ・ホンダ・日産ほか | 無料 | 海外 |
-| [MapleV](https://maplev.ca/) | テスラ Model 3・Model Y の事故修理用部品の通販。純正品番との対照表つき（発送はカナダ国内のみ） | テスラ（Model 3・Model Y） | 無料 | 海外 |
-| [Megazip](https://www.megazip.net/) | 日本車の純正部品を図つきのカタログで探して、日本から海外へ発送する通販 | 日本車・韓国車ほか（二輪も） | 無料 | 海外 |
-| [NENGUN](https://www.nengun.com/) | 福岡の店から海外向けに、HKS・Nismo・RAYS など日本のチューニングパーツを販売（英語のサイト） | 日本車 | 無料 | 海外 |
-| [PartSouq](https://partsouq.com/) | 純正部品を部品番号や VIN・フレーム番号で探して買える通販（190 か国に発送） | 国産全般・一部輸入車 | 無料 | 海外 |
-| [RockAuto](https://www.rockauto.com/) | 年式・車種から補修部品を選んで買える米国の通販 | 全メーカー（主に北米仕様） | 無料 | 海外 |
-| [Tire Rack](https://www.tirerack.com/) | 米国のタイヤ・ホイール通販。自社のコースで行ったタイヤの比較試験の結果や技術記事が充実（海外発送は個別見積もり） | 全メーカー | 無料 | 海外 |
+| サイト | 説明 | 対応メーカー |
+|---|---|---|
+| [AliExpress 自動車・オートバイ](https://ja.aliexpress.com/category/34/automobiles-motorcycles.html) | 中国発の通販。カー用品・汎用部品が安い（品質は出品者によって差がある） | 全メーカー |
+| [Amayama](https://www.amayama.com/en) | 日本車などの純正部品をカタログや VIN・フレーム番号で探して買える通販（海外発送） | 国産全般・一部輸入車 |
+| [eBay Motors](https://www.ebay.com/b/Auto-Parts-and-Vehicles/6000/bn_1865334) | 世界中の出品者から新品・中古の部品を購入。My Garage に車種を登録すると適合品に絞り込める | 全メーカー |
+| [FCP Euro](https://www.fcpeuro.com/) | 欧州車の純正・OEM・社外部品の通販 | 輸入車全般（欧州車） |
+| [JDMuscle](https://jdmuscleusa.com/) | 米国の通販。WRX・GR86/BRZ・シビック タイプR・GT-R など日本のスポーツカー向けの社外パーツ | スバル・トヨタ・ホンダ・日産ほか |
+| [MapleV](https://maplev.ca/) | テスラ Model 3・Model Y の事故修理用部品の通販。純正品番との対照表つき（発送はカナダ国内のみ） | テスラ（Model 3・Model Y） |
+| [Megazip](https://www.megazip.net/) | 日本車の純正部品を図つきのカタログで探して、日本から海外へ発送する通販 | 日本車・韓国車ほか（二輪も） |
+| [NENGUN](https://www.nengun.com/) | 福岡の店から海外向けに、HKS・Nismo・RAYS など日本のチューニングパーツを販売（英語のサイト） | 日本車 |
+| [PartSouq](https://partsouq.com/) | 純正部品を部品番号や VIN・フレーム番号で探して買える通販（190 か国に発送） | 国産全般・一部輸入車 |
+| [RockAuto](https://www.rockauto.com/) | 年式・車種から補修部品を選んで買える米国の通販 | 全メーカー（主に北米仕様） |
+| [Tire Rack](https://www.tirerack.com/) | 米国のタイヤ・ホイール通販。自社のコースで行ったタイヤの比較試験の結果や技術記事が充実（海外発送は個別見積もり） | 全メーカー |
+| [パーツマーケット リビルト部品](https://www.car-parts-market.net/rebuilt.html) | 国産車用リビルトのドライブシャフト・オルタネーター・コンプレッサー・セルモーター。2 年保証、コア返却あり | 国産全般 |
+| [モノタロウ リビルト部品](https://www.monotaro.com/topic/rebuilt/) | AT・オルタネーターなどのリビルト部品を純正品番で注文。コア返却は 2 週間以内 | 国産全般 |
+| [モノタロウ 自動車純正部品](https://www.monotaro.com/s/c-108650/) | 国産 8 社の純正部品を品番指定で購入できる通販（一部は個人購入不可） | 国産全般 |
+| [太田美品通商（リビルト電装品）](https://www.oota-bihin.com/) | リビルトのオルタネーター・セルモーター・コンプレッサー・ターボを品番・車台番号で検索して購入。コア返却あり | 国産全般（トラック・建機を含む） |
 
 ## 工具
 
-| サイト | 説明 | 対応メーカー | 料金 | 地域 |
-|---|---|---|---|---|
-| [WIT（ワールドインポートツールズ）](https://www.worldimporttools.co.jp/) | 輸入工具の専門店。クニペックス・スタビレー・HAZET など海外ブランドの工具を通販と店舗で販売 | 全メーカー | 無料 | 国内 |
-| [アストロプロダクツ](https://www.astro-p.co.jp/) | 工具・整備用品の専門通販。自社ブランドの工具が中心で、全国に店舗もある | 全メーカー | 無料 | 国内 |
-| [エヒメマシン](https://ems-tools.jp/) | KTC・Wera など国内外のブランドのハンドツールや電動工具を、ブランド別・種類別に探せる通販 | 全メーカー | 無料 | 国内 |
-| [ストレート](https://www.straight.co.jp/) | 工具メーカーが運営する整備工具の通販。世界中の工具や専用工具を扱う | 全メーカー | 無料 | 国内 |
-| [AST（Assenmacher Specialty Tools）](https://www.asttool.com/) | VW・メルセデス・BMW・ボルボなど、欧州車を中心にした専用工具を車種別に探して買える | 輸入車全般（欧州車） | 無料 | 海外 |
+| サイト | 説明 | 対応メーカー |
+|---|---|---|
+| [AST（Assenmacher Specialty Tools）](https://www.asttool.com/) | VW・メルセデス・BMW・ボルボなど、欧州車を中心にした専用工具を車種別に探して買える | 輸入車全般（欧州車） |
+| [WIT（ワールドインポートツールズ）](https://www.worldimporttools.co.jp/) | 輸入工具の専門店。クニペックス・スタビレー・HAZET など海外ブランドの工具を通販と店舗で販売 | 全メーカー |
+| [アストロプロダクツ](https://www.astro-p.co.jp/) | 工具・整備用品の専門通販。自社ブランドの工具が中心で、全国に店舗もある | 全メーカー |
+| [エヒメマシン](https://ems-tools.jp/) | KTC・Wera など国内外のブランドのハンドツールや電動工具を、ブランド別・種類別に探せる通販 | 全メーカー |
+| [ストレート](https://www.straight.co.jp/) | 工具メーカーが運営する整備工具の通販。世界中の工具や専用工具を扱う | 全メーカー |
 
 ## リコール
 
-| サイト | 説明 | 対応メーカー | 料金 | 地域 |
-|---|---|---|---|---|
-| [自動車のリコール・不具合情報（国土交通省）](https://renrakuda.mlit.go.jp/renrakuda/top.html) | 全メーカーのリコール届出をメーカー・車名・型式・届出日で検索。不具合情報の検索・報告も | 全メーカー | 無料 | 国内 |
-| [Check vehicle recalls \(GOV.UK\)](https://www.check-vehicle-recalls.service.gov.uk/) | 英国政府（DVSA）の車両リコール検索。1992 年以降の全リコールの CSV も配布 | 全メーカー（英国仕様） | 無料 | 海外 |
-| [NHTSA Check for Recalls](https://www.nhtsa.gov/recalls) | 米国運輸省の道路交通安全局。VIN や年式・車名で米国仕様車のリコールを検索 | 全メーカー（米国仕様） | 無料 | 海外 |
+| サイト | 説明 | 対応メーカー |
+|---|---|---|
+| [Check vehicle recalls \(GOV.UK\)](https://www.check-vehicle-recalls.service.gov.uk/) | 英国政府（DVSA）の車両リコール検索。1992 年以降の全リコールの CSV も配布 | 全メーカー（英国仕様） |
+| [NHTSA Check for Recalls](https://www.nhtsa.gov/recalls) | 米国運輸省の道路交通安全局。VIN や年式・車名で米国仕様車のリコールを検索 | 全メーカー（米国仕様） |
+| [自動車のリコール・不具合情報（国土交通省）](https://renrakuda.mlit.go.jp/renrakuda/top.html) | 全メーカーのリコール届出をメーカー・車名・型式・届出日で検索。不具合情報の検索・報告も | 全メーカー |
 <!-- LIST:END -->
 
 ## 追加のしかた
@@ -147,7 +145,7 @@
 
 ## 制限
 
-- 載っている情報（料金・対応メーカーなど）は追加したときのものです。使う前に各サイトで確かめてください
+- 載っている情報（説明・対応メーカーなど）は追加したときのものです。使う前に各サイトで確かめてください
 - リンク切れを自動では確かめていません。見つけたら [修正・削除の依頼](https://github.com/kotaooka/awesome-car-repair/issues/new?template=fix-site.yml) で知らせてください
 - メーカーの修理書を無断で公開しているおそれのあるサイトは載せません
 

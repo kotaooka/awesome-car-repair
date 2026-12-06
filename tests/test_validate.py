@@ -6,8 +6,6 @@ GOOD = {
     "category": "修理書",
     "description": "説明",
     "makers": "全メーカー",
-    "price": "無料",
-    "region": "国内",
 }
 
 
@@ -21,10 +19,10 @@ def test_valid_entry_has_no_errors():
 
 def test_reports_each_bad_value():
     errors = validate_entries(
-        [make(category="雑談", price="タダ", region="宇宙", url="ftp://x")]
+        [make(category="雑談", url="ftp://x")]
     )
     text = "\n".join(errors)
-    for word in ["カテゴリ", "料金", "地域", "URL"]:
+    for word in ["カテゴリ", "URL"]:
         assert word in text
 
 
@@ -50,6 +48,7 @@ def test_rejects_missing_and_unknown_keys():
     del entry["makers"]
     assert validate_entries([entry])
     assert validate_entries([make(extra="x")])
+    assert validate_entries([make(price="無料", region="国内")])
 
 
 def test_rejects_url_with_markdown_breaking_chars():
@@ -63,7 +62,7 @@ def test_rejects_control_and_bidi_characters():
 
 
 def test_error_messages_do_not_echo_user_values():
-    errors = validate_entries([make(category="@someone", price="@someone", region="@someone")])
+    errors = validate_entries([make(category="@someone")])
     assert errors
     assert not any("@someone" in e for e in errors)
 
