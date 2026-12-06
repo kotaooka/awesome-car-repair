@@ -18,7 +18,7 @@
 
 <p>
 <a href="https://github.com/kotaooka/awesome-car-repair/actions/workflows/ci.yml"><img src="https://github.com/kotaooka/awesome-car-repair/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-<img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89-64_%E4%BB%B6-b5472b?style=flat" alt="掲載 64 件">
+<img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89-59_%E4%BB%B6-b5472b?style=flat" alt="掲載 59 件">
 <a href="LICENSE"><img src="https://img.shields.io/github/license/kotaooka/awesome-car-repair?style=flat&color=b5472b" alt="License"></a>
 </p>
 
@@ -82,13 +82,8 @@
 
 | サイト | 説明 | 対応メーカー |
 |---|---|---|
-| [BMW Group Classic Spare Parts](https://www.bmwgroup-classic.com/en/services/spare-parts/bmw.html) | E30・E3・Z1 など旧型 BMW の復刻純正部品を型式別に確認（購入は販売店経由） | BMW・MINI（クラシック） |
 | [Brembo Parts ブレーキカタログ](https://www.bremboparts.com/asiapacific/ja) | 車両・部品番号・寸法から、ブレンボのブレーキディスク・パッドを検索。取扱店の検索も | 全メーカー |
-| [GR HERITAGE PARTS（トヨタ復刻部品）](https://toyotagazooracing.com/jp/gr/heritage/) | 2000GT・スープラ・AE86 などの復刻純正部品を車種別に検索 | トヨタ（対象車種のみ） |
-| [Honda ヘリテージワークス NSX パーツカタログ](https://www.honda.co.jp/heritage-works/parts/nsx/parts-catalog/) | NSX の供給中部品番号リストとパーツカタログを閲覧 | ホンダ（NSX のみ） |
-| [Mercedes-Benz Classic 純正部品](https://www.mercedes-benz.com/en/vehicles/mercedes-benz-classic/classiccenter/classic-spare-parts/) | W123・W124・R107 などクラシックモデルの純正・復刻部品の案内と在庫検索 | メルセデス・ベンツ（クラシック） |
 | [NGK 適応品番検索](https://www.ngk-sparkplugs.jp/ngk/search/) | 車種からスパークプラグ・イグニッションコイル・コードの適合品番を検索 | 国産全般 |
-| [NISMO Heritage Parts](https://www.nismo.co.jp/heritage_parts/) | R32・R33・R34 スカイライン GT-R の復刻純正部品を、品番と税込価格つきで検索 | 日産（第 2 世代 GT-R） |
 | [PartSouq 純正部品カタログ](https://partsouq.com/en/catalog/genuine) | VIN・フレーム番号から純正部品カタログと部品番号を検索 | 国産全般・一部輸入車 |
 | [Tyre Reviews](https://www.tyrereviews.com/) | 英国のタイヤ比較サイト。自前の比較試験と、欧米の雑誌・試験機関の結果、オーナーのレビューをまとめて読める | 全メーカー |
 | [パナソニック カーバッテリー適合検索](https://panasonic.jp/car/battery/fitting/) | 車種・型式・年式から適合するバッテリーを検索 | 国産全般 |

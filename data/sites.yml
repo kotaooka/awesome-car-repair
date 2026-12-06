@@ -148,41 +148,16 @@
   category: 修理書
   description: 整備要領書・配線図集・新型車解説書・サービスマニュアル DVD を日産販売店で注文する方法
   makers: 日産
-- name: BMW Group Classic Spare Parts
-  url: https://www.bmwgroup-classic.com/en/services/spare-parts/bmw.html
-  category: 部品検索
-  description: E30・E3・Z1 など旧型 BMW の復刻純正部品を型式別に確認（購入は販売店経由）
-  makers: BMW・MINI（クラシック）
 - name: Brembo Parts ブレーキカタログ
   url: https://www.bremboparts.com/asiapacific/ja
   category: 部品検索
   description: 車両・部品番号・寸法から、ブレンボのブレーキディスク・パッドを検索。取扱店の検索も
   makers: 全メーカー
-- name: GR HERITAGE PARTS（トヨタ復刻部品）
-  url: https://toyotagazooracing.com/jp/gr/heritage/
-  category: 部品検索
-  description: 2000GT・スープラ・AE86 などの復刻純正部品を車種別に検索
-  makers: トヨタ（対象車種のみ）
-- name: Honda ヘリテージワークス NSX パーツカタログ
-  url: https://www.honda.co.jp/heritage-works/parts/nsx/parts-catalog/
-  category: 部品検索
-  description: NSX の供給中部品番号リストとパーツカタログを閲覧
-  makers: ホンダ（NSX のみ）
-- name: Mercedes-Benz Classic 純正部品
-  url: https://www.mercedes-benz.com/en/vehicles/mercedes-benz-classic/classiccenter/classic-spare-parts/
-  category: 部品検索
-  description: W123・W124・R107 などクラシックモデルの純正・復刻部品の案内と在庫検索
-  makers: メルセデス・ベンツ（クラシック）
 - name: NGK 適応品番検索
   url: https://www.ngk-sparkplugs.jp/ngk/search/
   category: 部品検索
   description: 車種からスパークプラグ・イグニッションコイル・コードの適合品番を検索
   makers: 国産全般
-- name: NISMO Heritage Parts
-  url: https://www.nismo.co.jp/heritage_parts/
-  category: 部品検索
-  description: R32・R33・R34 スカイライン GT-R の復刻純正部品を、品番と税込価格つきで検索
-  makers: 日産（第 2 世代 GT-R）
 - name: PartSouq 純正部品カタログ
   url: https://partsouq.com/en/catalog/genuine
   category: 部品検索
