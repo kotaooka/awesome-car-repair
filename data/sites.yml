@@ -12,20 +12,6 @@
   makers: 日産
   price: 有料
   region: 国内
-- name: 点検整備の種類（国土交通省）
-  url: https://www.mlit.go.jp/jidosha/jidosha/tenkenseibi/tenken/t1/t1-2/index.html
-  category: 修理書
-  description: 日常点検・定期点検の内容とやり方（点検表の PDF 付き）
-  makers: 全メーカー
-  price: 無料
-  region: 国内
-- name: 自動車の点検及び整備に関する情報の提供義務（国土交通省）
-  url: https://www.mlit.go.jp/jidosha/jidosha_fr9_000008.html
-  category: 修理書
-  description: 各メーカーの整備要領書・診断機の提供方法と窓口の一覧
-  makers: 全メーカー
-  price: 無料
-  region: 国内
 - name: Haynes Manuals
   url: https://us.haynes.com/
   category: 修理書
@@ -229,13 +215,6 @@
   makers: 国産・輸入車全般
   price: 無料
   region: 国内
-- name: 7zap
-  url: https://7zap.com/ja/catalog/cars/
-  category: 部品検索
-  description: VIN・車種から純正部品の分解図と部品番号を検索（VIN 検索は回数制限あり）
-  makers: 全メーカー
-  price: 一部有料
-  region: 海外
 - name: BMW Group Classic Spare Parts
   url: https://www.bmwgroup-classic.com/en/services/spare-parts/bmw.html
   category: 部品検索
