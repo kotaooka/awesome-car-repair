@@ -14,7 +14,7 @@
 
 <p>
 <a href="https://github.com/kotaooka/awesome-car-repair/actions/workflows/ci.yml"><img src="https://github.com/kotaooka/awesome-car-repair/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-<img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89-37_%E4%BB%B6-b5472b?style=flat" alt="掲載 37 件">
+<img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89-38_%E4%BB%B6-b5472b?style=flat" alt="掲載 38 件">
 <a href="LICENSE"><img src="https://img.shields.io/github/license/kotaooka/awesome-car-repair?style=flat&color=b5472b" alt="License"></a>
 </p>
 
@@ -70,6 +70,7 @@
 | [パーツマーケット リビルト部品](https://www.car-parts-market.net/rebuilt.html) | 国産車用リビルトのドライブシャフト・オルタネーター・コンプレッサー・セルモーター。2 年保証、コア返却あり | 国産全般 | 無料 | 国内 |
 | [モノタロウ リビルト部品](https://www.monotaro.com/topic/rebuilt/) | AT・オルタネーターなどのリビルト部品を純正品番で注文。コア返却は 2 週間以内 | 国産全般 | 無料 | 国内 |
 | [モノタロウ 自動車純正部品](https://www.monotaro.com/s/c-108650/) | 国産 8 社の純正部品を品番指定で購入できる通販（一部は個人購入不可） | 国産全般 | 無料 | 国内 |
+| [動作確認（失敗する投稿）](https://example.com/awesome-car-repair-test) | Issue からの追加の動作確認。編集で https に直したので PR が作られるはず | 全メーカー | 無料 | 国内 |
 | [太田美品通商（リビルト電装品）](https://www.oota-bihin.com/) | リビルトのオルタネーター・セルモーター・コンプレッサー・ターボを品番・車台番号で検索して購入。コア返却あり | 国産全般（トラック・建機を含む） | 無料 | 国内 |
 | [楽天市場 車用品・バイク用品](https://www.rakuten.co.jp/category/503190/) | 多数の店舗のカー用品・パーツを横断して購入 | 全メーカー | 無料 | 国内 |
 | [AliExpress 自動車・オートバイ](https://ja.aliexpress.com/category/34/automobiles-motorcycles.html) | 中国発の通販。カー用品・汎用部品が安い（品質は出品者によって差がある） | 全メーカー | 無料 | 海外 |

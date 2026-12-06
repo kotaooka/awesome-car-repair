@@ -201,6 +201,13 @@
   makers: 国産全般
   price: 無料
   region: 国内
+- name: 動作確認（失敗する投稿）
+  url: https://example.com/awesome-car-repair-test
+  category: 部品販売
+  description: Issue からの追加の動作確認。編集で https に直したので PR が作られるはず
+  makers: 全メーカー
+  price: 無料
+  region: 国内
 - name: 太田美品通商（リビルト電装品）
   url: https://www.oota-bihin.com/
   category: 部品販売
