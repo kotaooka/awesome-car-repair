@@ -21,7 +21,7 @@ def test_sort_puts_domestic_first_then_name():
 
 def test_render_has_sections_in_fixed_order_and_escapes():
     text = render_list([C, A, B])
-    assert text.index("## 修理書") < text.index("## 取扱説明書") < text.index("## 部品検索") < text.index("## 部品販売")
+    assert text.index("## 修理書") < text.index("## 取扱説明書") < text.index("## リコール") < text.index("## 部品検索") < text.index("## 部品販売")
     assert r"| [Bサイト \[公式\]](https://b.example.com/) |" in text
     assert r"a\|b" in text
     assert text.index("Bサイト") < text.index("Zサイト")
