@@ -278,27 +278,6 @@
   makers: 全メーカー
   price: 無料
   region: 海外
-- name: Amazon 車＆バイク
-  url: https://www.amazon.co.jp/b?node=2017304051
-  category: 部品販売
-  description: カー用品・パーツ・工具を幅広く購入
-  makers: 全メーカー
-  price: 無料
-  region: 国内
-- name: Yahoo!オークション 自動車、オートバイ
-  url: https://auctions.yahoo.co.jp/category/list/26318/
-  category: 部品販売
-  description: 中古・新品の車のパーツをオークション・定額で購入
-  makers: 全メーカー
-  price: 無料
-  region: 国内
-- name: アップガレージ
-  url: https://www.upgarage.com/
-  category: 部品販売
-  description: 中古のカー・バイク用品の買取・販売（通販・店舗）
-  makers: 全メーカー
-  price: 無料
-  region: 国内
 - name: パーツマーケット リビルト部品
   url: https://www.car-parts-market.net/rebuilt.html
   category: 部品販売
@@ -325,13 +304,6 @@
   category: 部品販売
   description: リビルトのオルタネーター・セルモーター・コンプレッサー・ターボを品番・車台番号で検索して購入。コア返却あり
   makers: 国産全般（トラック・建機を含む）
-  price: 無料
-  region: 国内
-- name: 楽天市場 車用品・バイク用品
-  url: https://www.rakuten.co.jp/category/503190/
-  category: 部品販売
-  description: 多数の店舗のカー用品・パーツを横断して購入
-  makers: 全メーカー
   price: 無料
   region: 国内
 - name: AliExpress 自動車・オートバイ
@@ -411,83 +383,6 @@
   makers: 全メーカー
   price: 無料
   region: 海外
-- name: BMW リコール情報
-  url: https://www.bmw.co.jp/ja/topics/service-and-accessory/service/recall-info/overview.html
-  category: リコール
-  description: BMW ジャパンが届け出たリコール等の検索と一覧（MINI へのリンクも）
-  makers: BMW・MINI
-  price: 無料
-  region: 国内
-- name: Honda リコール等情報
-  url: https://www.honda.co.jp/recall/
-  category: リコール
-  description: 四輪・二輪・汎用製品のリコール等の一覧と、車台番号での対象車両検索
-  makers: ホンダ
-  price: 無料
-  region: 国内
-- name: LEXUS リコール等情報
-  url: https://lexus.jp/recall/
-  category: リコール
-  description: レクサスのリコール・改善対策・サービスキャンペーンの一覧と対象車両検索
-  makers: レクサス
-  price: 無料
-  region: 国内
-- name: SUBARU リコール・改善対策・その他の情報
-  url: https://www.subaru.co.jp/recall/
-  category: リコール
-  description: リコール・改善対策・サービスキャンペーンの一覧と、車台番号での対象車両検索
-  makers: スバル
-  price: 無料
-  region: 国内
-- name: スズキ リコール等情報
-  url: https://www.suzuki.co.jp/recall/
-  category: リコール
-  description: リコール・改善対策・サービスキャンペーンの一覧と、車台番号での対象車両検索
-  makers: スズキ
-  price: 無料
-  region: 国内
-- name: ダイハツ リコール等情報
-  url: https://www.daihatsu.co.jp/info/recall/
-  category: リコール
-  description: リコール・改善対策・サービスキャンペーンの一覧と対象車両検索
-  makers: ダイハツ
-  price: 無料
-  region: 国内
-- name: トヨタ リコール等情報
-  url: https://toyota.jp/recall/
-  category: リコール
-  description: リコール・改善対策・サービスキャンペーンの一覧と、車台番号での対象車両検索
-  makers: トヨタ
-  price: 無料
-  region: 国内
-- name: マツダ リコール・サービスキャンペーン等情報
-  url: https://www2.mazda.co.jp/service/recall/
-  category: リコール
-  description: リコール・改善対策・サービスキャンペーンの一覧と、車台番号での対象車両検索
-  makers: マツダ
-  price: 無料
-  region: 国内
-- name: メルセデス・ベンツ リコール関連情報
-  url: https://www.mercedes-benz.co.jp/passengercars/services/recall.html
-  category: リコール
-  description: 日本で販売されたメルセデス・ベンツのリコール検索とリコール等の一覧
-  makers: メルセデス・ベンツ
-  price: 無料
-  region: 国内
-- name: 三菱自動車 リコール情報
-  url: https://www.mitsubishi-motors.co.jp/support/recall/
-  category: リコール
-  description: リコール・改善対策・サービスキャンペーンの一覧と対象車両検索
-  makers: 三菱
-  price: 無料
-  region: 国内
-- name: 日産 リコール情報
-  url: https://www.nissan.co.jp/RECALL/
-  category: リコール
-  description: リコール・改善対策・サービスキャンペーンの一覧と、車台番号での対象車両検索
-  makers: 日産
-  price: 無料
-  region: 国内
 - name: 自動車のリコール・不具合情報（国土交通省）
   url: https://renrakuda.mlit.go.jp/renrakuda/top.html
   category: リコール
