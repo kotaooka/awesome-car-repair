@@ -23,7 +23,10 @@ LABELS = {
 
 
 def url_key(url):
-    parts = urlsplit(url.strip())
+    try:
+        parts = urlsplit(url.strip())
+    except ValueError:
+        return url.strip().lower().rstrip("/")
     key = f"{parts.scheme.lower()}://{parts.netloc.lower()}{parts.path.rstrip('/')}"
     return f"{key}?{parts.query}" if parts.query else key
 
