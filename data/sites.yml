@@ -397,6 +397,13 @@
   makers: 全メーカー（主に北米仕様）
   price: 無料
   region: 海外
+- name: Tire Rack
+  url: https://www.tirerack.com/
+  category: 部品販売
+  description: 米国のタイヤ・ホイール通販。自社のコースで行ったタイヤの比較試験の結果や技術記事が充実（海外発送は個別見積もり）
+  makers: 全メーカー
+  price: 無料
+  region: 海外
 - name: BMW リコール情報
   url: https://www.bmw.co.jp/ja/topics/service-and-accessory/service/recall-info/overview.html
   category: リコール
