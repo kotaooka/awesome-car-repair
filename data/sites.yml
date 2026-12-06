@@ -271,6 +271,13 @@
   makers: 国産全般・一部輸入車
   price: 無料
   region: 海外
+- name: Tyre Reviews
+  url: https://www.tyrereviews.com/
+  category: 部品検索
+  description: 英国のタイヤ比較サイト。自前の比較試験と、欧米の雑誌・試験機関の結果、オーナーのレビューをまとめて読める
+  makers: 全メーカー
+  price: 無料
+  region: 海外
 - name: Amazon 車＆バイク
   url: https://www.amazon.co.jp/b?node=2017304051
   category: 部品販売
@@ -395,6 +402,13 @@
   category: 部品販売
   description: 年式・車種から補修部品を選んで買える米国の通販
   makers: 全メーカー（主に北米仕様）
+  price: 無料
+  region: 海外
+- name: Tire Rack
+  url: https://www.tirerack.com/
+  category: 部品販売
+  description: 米国のタイヤ・ホイール通販。自社のコースで行ったタイヤの比較試験の結果や技術記事が充実（海外発送は個別見積もり）
+  makers: 全メーカー
   price: 無料
   region: 海外
 - name: BMW リコール情報
