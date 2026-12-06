@@ -243,6 +243,13 @@
   makers: 輸入車全般（欧州車）
   price: 無料
   region: 海外
+- name: MapleV
+  url: https://maplev.ca/
+  category: 部品販売
+  description: テスラ Model 3・Model Y の事故修理用部品の通販。純正品番との対照表つき（発送はカナダ国内のみ）
+  makers: テスラ（Model 3・Model Y）
+  price: 無料
+  region: 海外
 - name: PartSouq
   url: https://partsouq.com/
   category: 部品販売
