@@ -17,7 +17,7 @@
 
 <p>
 <a href="https://github.com/kotaooka/awesome-car-repair/actions/workflows/ci.yml"><img src="https://github.com/kotaooka/awesome-car-repair/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-<img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89-70_%E4%BB%B6-b5472b?style=flat" alt="掲載 70 件">
+<img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89-58_%E4%BB%B6-b5472b?style=flat" alt="掲載 58 件">
 <a href="LICENSE"><img src="https://img.shields.io/github/license/kotaooka/awesome-car-repair?style=flat&color=b5472b" alt="License"></a>
 </p>
 
@@ -97,7 +97,6 @@
 
 | サイト | 説明 | 対応メーカー | 料金 | 地域 |
 |---|---|---|---|---|
-| [アップガレージ](https://www.upgarage.com/) | 中古のカー・バイク用品の買取・販売（通販・店舗） | 全メーカー | 無料 | 国内 |
 | [パーツマーケット リビルト部品](https://www.car-parts-market.net/rebuilt.html) | 国産車用リビルトのドライブシャフト・オルタネーター・コンプレッサー・セルモーター。2 年保証、コア返却あり | 国産全般 | 無料 | 国内 |
 | [モノタロウ リビルト部品](https://www.monotaro.com/topic/rebuilt/) | AT・オルタネーターなどのリビルト部品を純正品番で注文。コア返却は 2 週間以内 | 国産全般 | 無料 | 国内 |
 | [モノタロウ 自動車純正部品](https://www.monotaro.com/s/c-108650/) | 国産 8 社の純正部品を品番指定で購入できる通販（一部は個人購入不可） | 国産全般 | 無料 | 国内 |
@@ -118,17 +117,6 @@
 
 | サイト | 説明 | 対応メーカー | 料金 | 地域 |
 |---|---|---|---|---|
-| [BMW リコール情報](https://www.bmw.co.jp/ja/topics/service-and-accessory/service/recall-info/overview.html) | BMW ジャパンが届け出たリコール等の検索と一覧（MINI へのリンクも） | BMW・MINI | 無料 | 国内 |
-| [Honda リコール等情報](https://www.honda.co.jp/recall/) | 四輪・二輪・汎用製品のリコール等の一覧と、車台番号での対象車両検索 | ホンダ | 無料 | 国内 |
-| [LEXUS リコール等情報](https://lexus.jp/recall/) | レクサスのリコール・改善対策・サービスキャンペーンの一覧と対象車両検索 | レクサス | 無料 | 国内 |
-| [SUBARU リコール・改善対策・その他の情報](https://www.subaru.co.jp/recall/) | リコール・改善対策・サービスキャンペーンの一覧と、車台番号での対象車両検索 | スバル | 無料 | 国内 |
-| [スズキ リコール等情報](https://www.suzuki.co.jp/recall/) | リコール・改善対策・サービスキャンペーンの一覧と、車台番号での対象車両検索 | スズキ | 無料 | 国内 |
-| [ダイハツ リコール等情報](https://www.daihatsu.co.jp/info/recall/) | リコール・改善対策・サービスキャンペーンの一覧と対象車両検索 | ダイハツ | 無料 | 国内 |
-| [トヨタ リコール等情報](https://toyota.jp/recall/) | リコール・改善対策・サービスキャンペーンの一覧と、車台番号での対象車両検索 | トヨタ | 無料 | 国内 |
-| [マツダ リコール・サービスキャンペーン等情報](https://www2.mazda.co.jp/service/recall/) | リコール・改善対策・サービスキャンペーンの一覧と、車台番号での対象車両検索 | マツダ | 無料 | 国内 |
-| [メルセデス・ベンツ リコール関連情報](https://www.mercedes-benz.co.jp/passengercars/services/recall.html) | 日本で販売されたメルセデス・ベンツのリコール検索とリコール等の一覧 | メルセデス・ベンツ | 無料 | 国内 |
-| [三菱自動車 リコール情報](https://www.mitsubishi-motors.co.jp/support/recall/) | リコール・改善対策・サービスキャンペーンの一覧と対象車両検索 | 三菱 | 無料 | 国内 |
-| [日産 リコール情報](https://www.nissan.co.jp/RECALL/) | リコール・改善対策・サービスキャンペーンの一覧と、車台番号での対象車両検索 | 日産 | 無料 | 国内 |
 | [自動車のリコール・不具合情報（国土交通省）](https://renrakuda.mlit.go.jp/renrakuda/top.html) | 全メーカーのリコール届出をメーカー・車名・型式・届出日で検索。不具合情報の検索・報告も | 全メーカー | 無料 | 国内 |
 | [Check vehicle recalls \(GOV.UK\)](https://www.check-vehicle-recalls.service.gov.uk/) | 英国政府（DVSA）の車両リコール検索。1992 年以降の全リコールの CSV も配布 | 全メーカー（英国仕様） | 無料 | 海外 |
 | [NHTSA Check for Recalls](https://www.nhtsa.gov/recalls) | 米国運輸省の道路交通安全局。VIN や年式・車名で米国仕様車のリコールを検索 | 全メーカー（米国仕様） | 無料 | 海外 |
