@@ -348,6 +348,13 @@
   makers: 輸入車全般（欧州車）
   price: 無料
   region: 海外
+- name: JDMuscle
+  url: https://jdmuscleusa.com/
+  category: 部品販売
+  description: 米国の通販。WRX・GR86/BRZ・シビック タイプR・GT-R など日本のスポーツカー向けの社外パーツ
+  makers: スバル・トヨタ・ホンダ・日産ほか
+  price: 無料
+  region: 海外
 - name: MapleV
   url: https://maplev.ca/
   category: 部品販売
@@ -360,6 +367,13 @@
   category: 部品販売
   description: 日本車の純正部品を図つきのカタログで探して、日本から海外へ発送する通販
   makers: 日本車・韓国車ほか（二輪も）
+  price: 無料
+  region: 海外
+- name: NENGUN
+  url: https://www.nengun.com/
+  category: 部品販売
+  description: 福岡の店から海外向けに、HKS・Nismo・RAYS など日本のチューニングパーツを販売（英語のサイト）
+  makers: 日本車
   price: 無料
   region: 海外
 - name: PartSouq

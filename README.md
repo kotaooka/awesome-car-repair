@@ -17,7 +17,7 @@
 
 <p>
 <a href="https://github.com/kotaooka/awesome-car-repair/actions/workflows/ci.yml"><img src="https://github.com/kotaooka/awesome-car-repair/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-<img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89-64_%E4%BB%B6-b5472b?style=flat" alt="掲載 64 件">
+<img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89-66_%E4%BB%B6-b5472b?style=flat" alt="掲載 66 件">
 <a href="LICENSE"><img src="https://img.shields.io/github/license/kotaooka/awesome-car-repair?style=flat&color=b5472b" alt="License"></a>
 </p>
 
@@ -107,8 +107,10 @@
 | [Amayama](https://www.amayama.com/en) | 日本車などの純正部品をカタログや VIN・フレーム番号で探して買える通販（海外発送） | 国産全般・一部輸入車 | 無料 | 海外 |
 | [eBay Motors](https://www.ebay.com/b/Auto-Parts-and-Vehicles/6000/bn_1865334) | 世界中の出品者から新品・中古の部品を購入。My Garage に車種を登録すると適合品に絞り込める | 全メーカー | 無料 | 海外 |
 | [FCP Euro](https://www.fcpeuro.com/) | 欧州車の純正・OEM・社外部品の通販 | 輸入車全般（欧州車） | 無料 | 海外 |
+| [JDMuscle](https://jdmuscleusa.com/) | 米国の通販。WRX・GR86/BRZ・シビック タイプR・GT-R など日本のスポーツカー向けの社外パーツ | スバル・トヨタ・ホンダ・日産ほか | 無料 | 海外 |
 | [MapleV](https://maplev.ca/) | テスラ Model 3・Model Y の事故修理用部品の通販。純正品番との対照表つき（発送はカナダ国内のみ） | テスラ（Model 3・Model Y） | 無料 | 海外 |
 | [Megazip](https://www.megazip.net/) | 日本車の純正部品を図つきのカタログで探して、日本から海外へ発送する通販 | 日本車・韓国車ほか（二輪も） | 無料 | 海外 |
+| [NENGUN](https://www.nengun.com/) | 福岡の店から海外向けに、HKS・Nismo・RAYS など日本のチューニングパーツを販売（英語のサイト） | 日本車 | 無料 | 海外 |
 | [PartSouq](https://partsouq.com/) | 純正部品を部品番号や VIN・フレーム番号で探して買える通販（190 か国に発送） | 国産全般・一部輸入車 | 無料 | 海外 |
 | [RockAuto](https://www.rockauto.com/) | 年式・車種から補修部品を選んで買える米国の通販 | 全メーカー（主に北米仕様） | 無料 | 海外 |
 
