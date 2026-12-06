@@ -22,7 +22,9 @@ https://example.com/parts/
 ### 対応メーカー
 
 国産全般
+"""
 
+OLD_FORM_BODY = BODY + """
 ### 料金
 
 無料
@@ -39,8 +41,6 @@ EXISTING = [
         "category": "修理書",
         "description": "既存",
         "makers": "全メーカー",
-        "price": "有料",
-        "region": "国内",
     }
 ]
 
@@ -59,7 +59,7 @@ def test_parse_issue_body_treats_no_response_as_empty():
 
 def test_parse_issue_body_handles_crlf():
     fields = parse_issue_body(BODY.replace("\n", "\r\n"))
-    assert fields["地域"] == "国内"
+    assert fields["対応メーカー"] == "国産全般"
 
 
 def test_entry_from_issue_maps_fields_and_flattens_newlines():
@@ -70,9 +70,11 @@ def test_entry_from_issue_maps_fields_and_flattens_newlines():
         "category": "部品販売",
         "description": "国産車の消耗品を 扱う通販",
         "makers": "国産全般",
-        "price": "無料",
-        "region": "国内",
     }
+
+
+def test_old_form_price_and_region_are_ignored():
+    assert entry_from_issue(OLD_FORM_BODY) == entry_from_issue(BODY)
 
 
 def test_add_entry_appends_valid_entry():

@@ -33,13 +33,13 @@ def render_list(entries):
             parts.append("まだありません。[追加の提案](#追加のしかた)をお待ちしています。\n")
             continue
         rows = [
-            "| サイト | 説明 | 対応メーカー | 料金 | 地域 |",
-            "|---|---|---|---|---|",
+            "| サイト | 説明 | 対応メーカー |",
+            "|---|---|---|",
         ]
         for e in items:
             rows.append(
                 f"| [{link_text(e['name'])}]({e['url']}) | {cell(e['description'])} | "
-                f"{cell(e['makers'])} | {cell(e['price'])} | {cell(e['region'])} |"
+                f"{cell(e['makers'])} |"
             )
         parts.append("\n".join(rows) + "\n")
     return "\n".join(parts)

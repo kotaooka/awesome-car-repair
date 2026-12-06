@@ -2,7 +2,7 @@ import sys
 import unicodedata
 from urllib.parse import urlsplit
 
-from sites import CATEGORIES, KEYS, LABELS, PRICES, README, REGIONS, load, url_key
+from sites import CATEGORIES, KEYS, LABELS, README, load, url_key
 
 MAX_LEN = {"name": 60, "description": 80}
 BAD_URL_CHARS = set(" \t\r\n<>\"'`()[]\\")
@@ -32,9 +32,8 @@ def validate_entry(entry):
     for key, limit in MAX_LEN.items():
         if len(entry[key]) > limit:
             errors.append(f"{LABELS[key]} は {limit} 字以内にしてください（今は {len(entry[key])} 字）")
-    for key, allowed in [("category", CATEGORIES), ("price", PRICES), ("region", REGIONS)]:
-        if entry[key] not in allowed:
-            errors.append(f"{LABELS[key]} は {'／'.join(allowed)} のどれかにしてください")
+    if entry["category"] not in CATEGORIES:
+        errors.append(f"{LABELS['category']} は {'／'.join(CATEGORIES)} のどれかにしてください")
     url_error = check_url(entry["url"])
     if url_error:
         errors.append(url_error)

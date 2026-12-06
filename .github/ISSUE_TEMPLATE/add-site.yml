@@ -53,23 +53,3 @@ body:
       placeholder: 例）トヨタ・レクサス／国産全般／輸入車全般／全メーカー
     validations:
       required: true
-  - type: dropdown
-    id: price
-    attributes:
-      label: 料金
-      description: 閲覧・検索に料金がかかるか（通販は、買う前の閲覧が無料なら「無料」）
-      options:
-        - 無料
-        - 一部有料
-        - 有料
-    validations:
-      required: true
-  - type: dropdown
-    id: region
-    attributes:
-      label: 地域
-      options:
-        - 国内
-        - 海外
-    validations:
-      required: true

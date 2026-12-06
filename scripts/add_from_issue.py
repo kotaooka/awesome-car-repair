@@ -3,7 +3,7 @@ import re
 import sys
 from pathlib import Path
 
-from sites import KEYS, LABELS, load, save, url_key
+from sites import KEYS, LABELS, RETIRED_LABELS, load, save, url_key
 from validate import validate_entry
 
 def heading(label):
@@ -14,7 +14,7 @@ def parse_issue_body(body):
     body = body.replace("\r\n", "\n")
     found = []
     pos = 0
-    for label in LABELS.values():
+    for label in [*LABELS.values(), *RETIRED_LABELS]:
         m = heading(label).search(body, pos)
         if m:
             found.append((label, m))
@@ -24,7 +24,7 @@ def parse_issue_body(body):
         end = found[i + 1][1].start() if i + 1 < len(found) else len(body)
         value = body[m.end():end].strip()
         fields[label] = "" if value == "_No response_" else value
-    return fields
+    return {k: v for k, v in fields.items() if k not in RETIRED_LABELS}
 
 
 def entry_from_issue(body):
