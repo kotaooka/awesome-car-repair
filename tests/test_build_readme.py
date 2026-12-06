@@ -70,8 +70,8 @@ def test_update_count_badge_rewrites_number():
     assert update_count_badge(out, 22) == out
 
 
-def test_diagnostic_tools_section_comes_last():
+def test_repair_cases_section_comes_after_tools():
     tool = {**A, "name": "ツール", "url": "https://tool.example.com/", "category": "診断・ツール"}
     text = render_list([A, C, tool])
-    assert text.index("## 部品販売") < text.index("## 診断・ツール")
+    assert text.index("## 部品販売") < text.index("## 診断・ツール") < text.index("## 修理事例")
     assert "[ツール](https://tool.example.com/)" in text.split("## 診断・ツール")[1]

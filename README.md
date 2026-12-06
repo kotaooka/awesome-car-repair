@@ -2,8 +2,8 @@
 
 <h1>awesome-car-repair</h1>
 
-<p><b>自動車を自分で整備・修理するときに役立つサイトの一覧です。</b><br>
-修理書・取扱説明書・リコール・部品検索・部品販売・診断ツールに分けて載せています。Issue フォームから誰でも追加を提案できます。</p>
+<p><b>自動車の整備・修理をある程度自分でこなす、セミプロ向けのサイトの一覧です。</b><br>
+修理書・取扱説明書・リコール・部品検索・部品販売・診断ツール・修理事例に分けて載せています。Issue フォームから誰でも追加を提案できます。</p>
 
 <p>
 <a href="https://github.com/kotaooka/awesome-car-repair/issues/new?template=add-site.yml"><b>サイトを追加する</b></a> ·
@@ -12,12 +12,13 @@
 <a href="#リコール"><b>リコール</b></a> ·
 <a href="#部品検索"><b>部品検索</b></a> ·
 <a href="#部品販売"><b>部品販売</b></a> ·
-<a href="#診断ツール"><b>診断・ツール</b></a>
+<a href="#診断ツール"><b>診断・ツール</b></a> ·
+<a href="#修理事例"><b>修理事例</b></a>
 </p>
 
 <p>
 <a href="https://github.com/kotaooka/awesome-car-repair/actions/workflows/ci.yml"><img src="https://github.com/kotaooka/awesome-car-repair/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-<img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89-66_%E4%BB%B6-b5472b?style=flat" alt="掲載 66 件">
+<img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89-71_%E4%BB%B6-b5472b?style=flat" alt="掲載 71 件">
 <a href="LICENSE"><img src="https://img.shields.io/github/license/kotaooka/awesome-car-repair?style=flat&color=b5472b" alt="License"></a>
 </p>
 
@@ -29,6 +30,7 @@
 - **部品検索**：部品番号・純正部品・適合の検索
 - **部品販売**：部品の通販
 - **診断・ツール**：OBD 診断・CAN 解析などのソフトウェアと資料
+- **修理事例**：実際の故障をどう診断して直したかの記録（動画・事例集）
 
 料金は、サイトの閲覧・検索に料金がかかるかどうかです（通販は、買う前の閲覧が無料なら「無料」、ツールはオープンソースなど無料で使えるなら「無料」）。
 
@@ -127,7 +129,17 @@
 | [FORScan](https://forscan.org/) | フォード・マツダ向けの診断ソフト。ELM327 で専用コードの読み消しや作業モード。設定変更は拡張ライセンス | フォード・マツダ・リンカーン | 一部有料 | 海外 |
 | [opendbc](https://github.com/commaai/opendbc) | 多くの車種の CAN メッセージ定義（DBC）と、車の状態の読み取り・操作ができる Python API | 対応車種のみ（トヨタ・ホンダ・ヒュンダイなど） | 無料 | 海外 |
 | [openpilot](https://github.com/commaai/openpilot) | comma.ai のオープンソースの運転支援ソフト。対応車の運転支援を置き換える（修理用ではない） | 対応車種のみ（300 車種以上） | 無料 | 海外 |
+| [PicoScope ガイド付きテスト](https://www.picoauto.com/library/automotive-guided-tests) | センサーやアクチュエーターを検査する 160 以上の手順と、正常な波形・設定の例 | 全メーカー | 無料 | 海外 |
 | [Ross-Tech Wiki](https://wiki.ross-tech.com/) | VW・アウディ・セアト・シュコダの故障コードの意味や診断手順を、登録なしで閲覧できる資料集 | VW・アウディ・セアト・シュコダ | 無料 | 海外 |
+
+## 修理事例
+
+| サイト | 説明 | 対応メーカー | 料金 | 地域 |
+|---|---|---|---|---|
+| [PicoScope 診断事例集](https://www.picoauto.com/library/case-studies) | オシロスコープで突き止めた故障の事例を、メーカー・燃料・症状で絞り込んで読める | 全メーカー | 無料 | 海外 |
+| [Pine Hollow Auto Diagnostics](https://www.youtube.com/@PineHollowAutoDiagnostics) | 米国の診断専門店が、理屈と計測で難しい故障を突き止める過程を解説する動画 | 全メーカー | 無料 | 海外 |
+| [ScannerDanner](https://www.youtube.com/@scannerdanner) | 18 年間エンジン制御の診断を教えた講師が、スキャンツールとオシロスコープで実車を診断する手順の動画 | 全メーカー | 無料 | 海外 |
+| [South Main Auto](https://www.youtube.com/@SouthMainAuto) | 米国の小さな整備工場の店主が、持ち込まれた車の故障診断から修理までを記録した動画 | 全メーカー | 無料 | 海外 |
 <!-- LIST:END -->
 
 ## 追加のしかた
