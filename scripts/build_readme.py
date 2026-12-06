@@ -1,3 +1,4 @@
+import re
 import sys
 
 from sites import CATEGORIES, README, load, sort_key
@@ -52,8 +53,19 @@ def replace_list(readme, body):
     return f"{head}{START}\n{body}\n{END}{tail}"
 
 
+COUNT_BADGE = re.compile(r"%E6%8E%B2%E8%BC%89-\d+_%E4%BB%B6-")
+COUNT_ALT = re.compile(r'alt="掲載 \d+ 件"')
+
+
+def update_count_badge(text, count):
+    text = COUNT_BADGE.sub(f"%E6%8E%B2%E8%BC%89-{count}_%E4%BB%B6-", text)
+    return COUNT_ALT.sub(f'alt="掲載 {count} 件"', text)
+
+
 def build(entries):
-    return replace_list(README.read_text(encoding="utf-8"), render_list(entries).rstrip("\n"))
+    text = replace_list(README.read_text(encoding="utf-8"), render_list(entries).rstrip("\n"))
+    head, rest = text.split(START, 1)
+    return update_count_badge(head, len(entries)) + START + rest
 
 
 def main():

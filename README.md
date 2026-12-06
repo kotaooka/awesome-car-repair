@@ -1,12 +1,30 @@
-# awesome-car-repair
+<div align="center">
 
-自動車を自分で整備・修理するときに役立つサイトの一覧です。修理書・部品検索・部品販売の 3 つに分けて載せています。
+<h1>awesome-car-repair</h1>
 
-- [修理書](#修理書)：整備マニュアル・整備情報
-- [部品検索](#部品検索)：部品番号・純正部品・適合の検索
-- [部品販売](#部品販売)：部品の通販
+<p><b>自動車を自分で整備・修理するときに役立つサイトの一覧です。</b><br>
+修理書・部品検索・部品販売に分けて載せています。Issue フォームから誰でも追加を提案できます。</p>
 
-料金は、サイトの閲覧・検索に料金がかかるかどうかです（通販は、買う前の閲覧が無料なら「無料」）。載っている情報は追加したときのものです。使う前に各サイトで確かめてください。
+<p>
+<a href="https://github.com/kotaooka/awesome-car-repair/issues/new?template=add-site.yml"><b>サイトを追加する</b></a> ·
+<a href="#修理書"><b>修理書</b></a> ·
+<a href="#部品検索"><b>部品検索</b></a> ·
+<a href="#部品販売"><b>部品販売</b></a>
+</p>
+
+<p>
+<a href="https://github.com/kotaooka/awesome-car-repair/actions/workflows/ci.yml"><img src="https://github.com/kotaooka/awesome-car-repair/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+<img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89-22_%E4%BB%B6-b5472b?style=flat" alt="掲載 22 件">
+<a href="LICENSE"><img src="https://img.shields.io/github/license/kotaooka/awesome-car-repair?style=flat&color=b5472b" alt="License"></a>
+</p>
+
+</div>
+
+- **修理書**：整備マニュアル・整備情報・取扱説明書
+- **部品検索**：部品番号・純正部品・適合の検索
+- **部品販売**：部品の通販
+
+料金は、サイトの閲覧・検索に料金がかかるかどうかです（通販は、買う前の閲覧が無料なら「無料」）。
 
 <!-- LIST:START -->
 ## 修理書
@@ -52,22 +70,25 @@
 [Issue フォーム「サイトを追加」](https://github.com/kotaooka/awesome-car-repair/issues/new?template=add-site.yml)に記入して送信してください。GitHub Actions が内容を確かめて、一覧に追加する PR を自動で作ります。管理者が確かめてマージすると、この一覧に載ります。
 
 - 内容に問題（URL が `https://` で始まらない、すでに載っている など）があると、Issue に理由がコメントされます。Issue を編集して直すと、もう一度確かめます
+- PR ができたあとに Issue を編集しても反映されません。直したいときは PR にコメントしてください
 - 載っている情報の誤りやリンク切れは [修正・削除の依頼](https://github.com/kotaooka/awesome-car-repair/issues/new?template=fix-site.yml) で知らせてください
 
-くわしくは [CONTRIBUTING.md](CONTRIBUTING.md) を見てください。
+載せる基準と入力の決まりは [CONTRIBUTING.md](CONTRIBUTING.md) にあります。
 
-## しくみ
+## 制限
 
-| ファイル | 役割 |
-|---|---|
-| `data/sites.yml` | 一覧の元データ（ここだけを直す） |
-| `scripts/build_readme.py` | `data/sites.yml` から上の表を作る |
-| `scripts/add_from_issue.py` | Issue の本文を読み取り、確かめて `data/sites.yml` に追加する |
-| `scripts/validate.py` | 元データの決まりと、README が最新かを確かめる |
-| `.github/workflows/add-site.yml` | Issue の投稿から PR を作る |
+- 載っている情報（料金・対応メーカーなど）は追加したときのものです。使う前に各サイトで確かめてください
+- リンク切れを自動では確かめていません。見つけたら [修正・削除の依頼](https://github.com/kotaooka/awesome-car-repair/issues/new?template=fix-site.yml) で知らせてください
+- メーカーの修理書を無断で公開しているおそれのあるサイトは載せません
 
-GitHub Actions は Issue の本文を読み取るだけで、外部のサイトには接続しません。
+## 外部への送信
+
+GitHub Actions は Issue の本文を読み取って PR を作るだけで、外部のサイトには接続しません。
 
 ## ライセンス
 
 [MIT](LICENSE)
+
+## 開発者向け
+
+しくみ・確かめ方・手で直すときの手順は [docs/development.md](docs/development.md) にあります。

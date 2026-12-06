@@ -58,3 +58,13 @@ def test_end_marker_inside_cell_does_not_break_rebuild():
     once = replace_list(readme, render_list([evil]))
     twice = replace_list(once, render_list([evil]))
     assert once == twice
+
+
+def test_update_count_badge_rewrites_number():
+    from build_readme import update_count_badge
+
+    readme = '<img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89-3_%E4%BB%B6-b5472b?style=flat" alt="掲載 3 件">'
+    out = update_count_badge(readme, 22)
+    assert "%E6%8E%B2%E8%BC%89-22_%E4%BB%B6-b5472b" in out
+    assert 'alt="掲載 22 件"' in out
+    assert update_count_badge(out, 22) == out
