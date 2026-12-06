@@ -40,6 +40,13 @@
   makers: 全メーカー
   price: 無料
   region: 海外
+- name: Car Scanner ELM OBD2
+  url: https://www.carscanner.info/
+  category: 診断・ツール
+  description: ELM327 アダプターで使うスマホの診断アプリ。一部の車種のコーディングやサービス機能も
+  makers: OBD-II 対応車全般
+  price: 一部有料
+  region: 海外
 - name: FORScan
   url: https://forscan.org/
   category: 診断・ツール
@@ -381,6 +388,20 @@
   category: 部品販売
   description: 米国のタイヤ・ホイール通販。自社のコースで行ったタイヤの比較試験の結果や技術記事が充実（海外発送は個別見積もり）
   makers: 全メーカー
+  price: 無料
+  region: 海外
+- name: ストレート
+  url: https://www.straight.co.jp/
+  category: 工具
+  description: 工具メーカーが運営する整備工具の通販。世界中の工具や専用工具を扱う
+  makers: 全メーカー
+  price: 無料
+  region: 国内
+- name: AST（Assenmacher Specialty Tools）
+  url: https://www.asttool.com/
+  category: 工具
+  description: VW・メルセデス・BMW・ボルボなど、欧州車を中心にした専用工具を車種別に探して買える
+  makers: 輸入車全般（欧州車）
   price: 無料
   region: 海外
 - name: 自動車のリコール・不具合情報（国土交通省）

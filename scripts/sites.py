@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "sites.yml"
 README = ROOT / "README.md"
 
-CATEGORIES = ["診断・ツール", "修理事例", "修理書", "部品検索", "部品販売", "リコール"]
+CATEGORIES = ["診断・ツール", "修理事例", "修理書", "部品検索", "部品販売", "工具", "リコール"]
 PRICES = ["無料", "一部有料", "有料"]
 REGIONS = ["国内", "海外"]
 KEYS = ["name", "url", "category", "description", "makers", "price", "region"]
