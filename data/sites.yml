@@ -1,30 +1,9 @@
-- name: G-scan
-  url: https://g-scan.jp/
-  category: 診断・ツール
-  description: インターサポートの高機能スキャンツール。OBD 検査に対応し、整備の技術相談窓口もある
-  makers: 国産・輸入車全般
-  price: 有料
-  region: 国内
-- name: ツールプラネット
-  url: https://www.toolplanet.jp/
-  category: 診断・ツール
-  description: 国産のスキャンツールのメーカー。一体型・無線型の診断機と、対象車種の一覧
-  makers: 国産・輸入車全般
-  price: 有料
-  region: 国内
 - name: AndrOBD
   url: https://github.com/fr3ts0n/AndrOBD
   category: 診断・ツール
   description: Android と ELM327 アダプターで故障コードの読み取り・消去や、センサー値を表示できる OBD 診断アプリ
   makers: OBD-II 対応車全般
   price: 無料
-  region: 海外
-- name: Autel
-  url: https://www.autel.com/
-  category: 診断・ツール
-  description: プロ向けの診断機・ADAS キャリブレーション機器のメーカー
-  makers: 全メーカー
-  price: 有料
   region: 海外
 - name: awesome-automotive-can-id
   url: https://github.com/iDoka/awesome-automotive-can-id
@@ -75,20 +54,6 @@
   makers: フォード・マツダ・リンカーン
   price: 一部有料
   region: 海外
-- name: Launch Tech USA
-  url: https://launchtechusa.com/
-  category: 診断・ツール
-  description: プロ向けの診断機・ADAS キャリブレーション・TPMS 機器のメーカー（米国法人）
-  makers: 全メーカー
-  price: 有料
-  region: 海外
-- name: OBDeleven
-  url: https://obdeleven.com/
-  category: 診断・ツール
-  description: 小型アダプターとスマホで故障診断とコーディング。VW・BMW・トヨタ・フォード・メルセデスの公式ライセンス
-  makers: 全メーカー（コーディングは対応ブランドのみ）
-  price: 有料
-  region: 海外
 - name: opendbc
   url: https://github.com/commaai/opendbc
   category: 診断・ツール
@@ -116,13 +81,6 @@
   description: VW・アウディ・セアト・シュコダの故障コードの意味や診断手順を、登録なしで閲覧できる資料集
   makers: VW・アウディ・セアト・シュコダ
   price: 無料
-  region: 海外
-- name: VCDS（Ross-Tech）
-  url: https://www.ross-tech.com/
-  category: 診断・ツール
-  description: VW・アウディ系の診断ソフトとインターフェース。世界中へ発送（直販は英語版のみ）
-  makers: VW・アウディ・セアト・シュコダ
-  price: 有料
   region: 海外
 - name: HumbleMechanic
   url: https://www.youtube.com/@HumbleMechanic

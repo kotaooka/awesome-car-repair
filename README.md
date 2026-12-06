@@ -18,13 +18,13 @@
 
 <p>
 <a href="https://github.com/kotaooka/awesome-car-repair/actions/workflows/ci.yml"><img src="https://github.com/kotaooka/awesome-car-repair/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-<img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89-67_%E4%BB%B6-b5472b?style=flat" alt="掲載 67 件">
+<img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89-61_%E4%BB%B6-b5472b?style=flat" alt="掲載 61 件">
 <a href="LICENSE"><img src="https://img.shields.io/github/license/kotaooka/awesome-car-repair?style=flat&color=b5472b" alt="License"></a>
 </p>
 
 </div>
 
-- **診断・ツール**：診断機（スキャンツール）・OBD 診断・CAN 解析などのソフトウェアと資料
+- **診断・ツール**：ELM327 などの安いアダプターで使う OBD 診断アプリ・CAN 解析などのソフトウェアと資料
 - **修理事例**：実際の故障をどう診断して直したかの記録や、整備士による解説（動画・事例集）
 - **修理書**：整備マニュアル・整備情報
 - **部品検索**：部品番号・純正部品・適合の検索
@@ -39,10 +39,7 @@
 
 | サイト | 説明 | 対応メーカー | 料金 | 地域 |
 |---|---|---|---|---|
-| [G-scan](https://g-scan.jp/) | インターサポートの高機能スキャンツール。OBD 検査に対応し、整備の技術相談窓口もある | 国産・輸入車全般 | 有料 | 国内 |
-| [ツールプラネット](https://www.toolplanet.jp/) | 国産のスキャンツールのメーカー。一体型・無線型の診断機と、対象車種の一覧 | 国産・輸入車全般 | 有料 | 国内 |
 | [AndrOBD](https://github.com/fr3ts0n/AndrOBD) | Android と ELM327 アダプターで故障コードの読み取り・消去や、センサー値を表示できる OBD 診断アプリ | OBD-II 対応車全般 | 無料 | 海外 |
-| [Autel](https://www.autel.com/) | プロ向けの診断機・ADAS キャリブレーション機器のメーカー | 全メーカー | 有料 | 海外 |
 | [awesome-automotive-can-id](https://github.com/iDoka/awesome-automotive-can-id) | メーカー・車種ごとの CAN ID とその中身（ペイロード）の解析資料をまとめたリンク集（英語） | 全メーカー | 無料 | 海外 |
 | [awesome-canbus](https://github.com/iDoka/awesome-canbus) | CAN バスのツール・ハードウェア・資料をまとめたリンク集（英語） | 全メーカー | 無料 | 海外 |
 | [awesome-vehicle-security](https://github.com/jaredthecoder/awesome-vehicle-security) | 車のセキュリティと解析（カーハッキング）の資料・ツールをまとめたリンク集（英語） | 全メーカー | 無料 | 海外 |
@@ -50,13 +47,10 @@
 | [cantools](https://github.com/cantools/cantools) | DBC などの CAN 定義ファイルを読み、CAN メッセージのデコード・エンコード・モニターができる Python ツール | 全メーカー | 無料 | 海外 |
 | [Car Scanner ELM OBD2](https://www.carscanner.info/) | ELM327 アダプターで使うスマホの診断アプリ。一部の車種のコーディングやサービス機能も | OBD-II 対応車全般 | 一部有料 | 海外 |
 | [FORScan](https://forscan.org/) | フォード・マツダ向けの診断ソフト。ELM327 で専用コードの読み消しや作業モード。設定変更は拡張ライセンス | フォード・マツダ・リンカーン | 一部有料 | 海外 |
-| [Launch Tech USA](https://launchtechusa.com/) | プロ向けの診断機・ADAS キャリブレーション・TPMS 機器のメーカー（米国法人） | 全メーカー | 有料 | 海外 |
-| [OBDeleven](https://obdeleven.com/) | 小型アダプターとスマホで故障診断とコーディング。VW・BMW・トヨタ・フォード・メルセデスの公式ライセンス | 全メーカー（コーディングは対応ブランドのみ） | 有料 | 海外 |
 | [opendbc](https://github.com/commaai/opendbc) | 多くの車種の CAN メッセージ定義（DBC）と、車の状態の読み取り・操作ができる Python API | 対応車種のみ（トヨタ・ホンダ・ヒュンダイなど） | 無料 | 海外 |
 | [openpilot](https://github.com/commaai/openpilot) | comma.ai のオープンソースの運転支援ソフト。対応車の運転支援を置き換える（修理用ではない） | 対応車種のみ（300 車種以上） | 無料 | 海外 |
 | [PicoScope ガイド付きテスト](https://www.picoauto.com/library/automotive-guided-tests) | センサーやアクチュエーターを検査する 160 以上の手順と、正常な波形・設定の例 | 全メーカー | 無料 | 海外 |
 | [Ross-Tech Wiki](https://wiki.ross-tech.com/) | VW・アウディ・セアト・シュコダの故障コードの意味や診断手順を、登録なしで閲覧できる資料集 | VW・アウディ・セアト・シュコダ | 無料 | 海外 |
-| [VCDS（Ross-Tech）](https://www.ross-tech.com/) | VW・アウディ系の診断ソフトとインターフェース。世界中へ発送（直販は英語版のみ） | VW・アウディ・セアト・シュコダ | 有料 | 海外 |
 
 ## 修理事例
 
