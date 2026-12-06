@@ -18,7 +18,7 @@
 
 <p>
 <a href="https://github.com/kotaooka/awesome-car-repair/actions/workflows/ci.yml"><img src="https://github.com/kotaooka/awesome-car-repair/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-<img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89-74_%E4%BB%B6-b5472b?style=flat" alt="掲載 74 件">
+<img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89-67_%E4%BB%B6-b5472b?style=flat" alt="掲載 67 件">
 <a href="LICENSE"><img src="https://img.shields.io/github/license/kotaooka/awesome-car-repair?style=flat&color=b5472b" alt="License"></a>
 </p>
 
@@ -29,7 +29,7 @@
 - **修理書**：整備マニュアル・整備情報
 - **部品検索**：部品番号・純正部品・適合の検索
 - **部品販売**：部品の通販
-- **工具**：専用工具（SST）や整備用の工具のメーカーと通販
+- **工具**：専用工具（SST）や整備用の工具を、いろいろなブランドから探して買える通販
 - **リコール**：リコール・改善対策・サービスキャンペーンの対象車両の検索
 
 料金は、サイトの閲覧・検索に料金がかかるかどうかです（通販は、買う前の閲覧が無料なら「無料」、ツールはオープンソースなど無料で使えるなら「無料」）。
@@ -126,15 +126,8 @@
 
 | サイト | 説明 | 対応メーカー | 料金 | 地域 |
 |---|---|---|---|---|
-| [KTC 京都機械工具](https://ktc.jp/) | 国産の工具メーカー。自動車整備向けの工具の製品情報を検索できる | 全メーカー | 無料 | 国内 |
-| [TONE](https://www.tonetool.co.jp/) | ボルト締結・トルク管理機器の工具メーカー。Web カタログと販売店の一覧 | 全メーカー | 無料 | 国内 |
-| [アストロプロダクツ](https://www.astro-p.co.jp/) | 工具・整備用品の専門通販。全国に店舗もある | 全メーカー | 無料 | 国内 |
 | [ストレート](https://www.straight.co.jp/) | 工具メーカーが運営する整備工具の通販。世界中の工具や専用工具を扱う | 全メーカー | 無料 | 国内 |
-| [スナップオン・ツールズ](https://www.snapon.co.jp/) | 米国スナップオンの日本法人。製品情報とカタログ。購入は加盟店（移動販売）を通す | 全メーカー | 無料 | 国内 |
 | [AST（Assenmacher Specialty Tools）](https://www.asttool.com/) | VW・メルセデス・BMW・ボルボなど、欧州車を中心にした専用工具を車種別に探して買える | 輸入車全般（欧州車） | 無料 | 海外 |
-| [HAZET](https://www.hazet.de/en/) | ドイツの工具メーカー。製品カタログと販売店の検索 | 全メーカー | 無料 | 海外 |
-| [Lisle](https://www.lislecorp.com/) | 1903 年創業の米国の特殊工具メーカー。整備で使う専用工具を幅広く作る | 全メーカー | 無料 | 海外 |
-| [OTC Tools](https://www.otctools.com/) | 米国の整備用の特殊工具と工場設備（ミッションジャッキ・プレスなど）のメーカー | 全メーカー | 無料 | 海外 |
 
 ## リコール
 

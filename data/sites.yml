@@ -432,38 +432,10 @@
   makers: 全メーカー
   price: 無料
   region: 海外
-- name: KTC 京都機械工具
-  url: https://ktc.jp/
-  category: 工具
-  description: 国産の工具メーカー。自動車整備向けの工具の製品情報を検索できる
-  makers: 全メーカー
-  price: 無料
-  region: 国内
-- name: TONE
-  url: https://www.tonetool.co.jp/
-  category: 工具
-  description: ボルト締結・トルク管理機器の工具メーカー。Web カタログと販売店の一覧
-  makers: 全メーカー
-  price: 無料
-  region: 国内
-- name: アストロプロダクツ
-  url: https://www.astro-p.co.jp/
-  category: 工具
-  description: 工具・整備用品の専門通販。全国に店舗もある
-  makers: 全メーカー
-  price: 無料
-  region: 国内
 - name: ストレート
   url: https://www.straight.co.jp/
   category: 工具
   description: 工具メーカーが運営する整備工具の通販。世界中の工具や専用工具を扱う
-  makers: 全メーカー
-  price: 無料
-  region: 国内
-- name: スナップオン・ツールズ
-  url: https://www.snapon.co.jp/
-  category: 工具
-  description: 米国スナップオンの日本法人。製品情報とカタログ。購入は加盟店（移動販売）を通す
   makers: 全メーカー
   price: 無料
   region: 国内
@@ -472,27 +444,6 @@
   category: 工具
   description: VW・メルセデス・BMW・ボルボなど、欧州車を中心にした専用工具を車種別に探して買える
   makers: 輸入車全般（欧州車）
-  price: 無料
-  region: 海外
-- name: HAZET
-  url: https://www.hazet.de/en/
-  category: 工具
-  description: ドイツの工具メーカー。製品カタログと販売店の検索
-  makers: 全メーカー
-  price: 無料
-  region: 海外
-- name: Lisle
-  url: https://www.lislecorp.com/
-  category: 工具
-  description: 1903 年創業の米国の特殊工具メーカー。整備で使う専用工具を幅広く作る
-  makers: 全メーカー
-  price: 無料
-  region: 海外
-- name: OTC Tools
-  url: https://www.otctools.com/
-  category: 工具
-  description: 米国の整備用の特殊工具と工場設備（ミッションジャッキ・プレスなど）のメーカー
-  makers: 全メーカー
   price: 無料
   region: 海外
 - name: 自動車のリコール・不具合情報（国土交通省）
