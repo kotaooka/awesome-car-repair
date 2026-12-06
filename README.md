@@ -3,11 +3,12 @@
 <h1>awesome-car-repair</h1>
 
 <p><b>自動車を自分で整備・修理するときに役立つサイトの一覧です。</b><br>
-修理書・部品検索・部品販売・診断ツールに分けて載せています。Issue フォームから誰でも追加を提案できます。</p>
+修理書・取扱説明書・部品検索・部品販売・診断ツールに分けて載せています。Issue フォームから誰でも追加を提案できます。</p>
 
 <p>
 <a href="https://github.com/kotaooka/awesome-car-repair/issues/new?template=add-site.yml"><b>サイトを追加する</b></a> ·
 <a href="#修理書"><b>修理書</b></a> ·
+<a href="#取扱説明書"><b>取扱説明書</b></a> ·
 <a href="#部品検索"><b>部品検索</b></a> ·
 <a href="#部品販売"><b>部品販売</b></a> ·
 <a href="#診断ツール"><b>診断・ツール</b></a>
@@ -21,7 +22,8 @@
 
 </div>
 
-- **修理書**：整備マニュアル・整備情報・取扱説明書
+- **修理書**：整備マニュアル・整備情報
+- **取扱説明書**：メーカー公式の取扱説明書（オーナーズマニュアル）
 - **部品検索**：部品番号・純正部品・適合の検索
 - **部品販売**：部品の通販
 - **診断・ツール**：OBD 診断・CAN 解析などのソフトウェアと資料
@@ -33,18 +35,23 @@
 
 | サイト | 説明 | 対応メーカー | 料金 | 地域 |
 |---|---|---|---|---|
-| [BMW Driver's Guide](https://www.bmw.co.jp/ja/topics/service-and-accessory/owners-handbook/app.html) | 車台番号を入れると、自分の BMW の仕様に合わせた取扱説明書をアプリで閲覧 | BMW | 無料 | 国内 |
-| [Honda 取扱説明書ダウンロード（四輪）](https://www.honda.co.jp/manual/) | Honda 四輪の取扱説明書を車名や 50 音索引で探して HTML・PDF で閲覧 | ホンダ | 無料 | 国内 |
 | [TOYOTA Service Information](https://shop.gazoo.com/shop/g/gA630-toyota-service-info/) | トヨタ国内仕様車の修理書・配線図などを年単位のライセンスで閲覧（個人も購入可） | トヨタ | 有料 | 国内 |
-| [トヨタ 取扱説明書](https://manual.toyota.jp/) | トヨタ車の取扱説明書を車種別に Web で閲覧 | トヨタ | 無料 | 国内 |
-| [マツダ マニュアル・取扱説明書](https://www.mazda.co.jp/owner_support/manual/) | マツダ車の取扱説明書（電子版・PDF）を閲覧 | マツダ | 無料 | 国内 |
-| [メルセデス・ベンツ オーナーズマニュアル](https://www.mercedes-benz.co.jp/passengercars/services/manuals.html) | メルセデス・ベンツの取扱説明書をオンラインで閲覧、PDF でダウンロード | メルセデス・ベンツ | 無料 | 国内 |
 | [日産 サービス技術資料（整備要領書・配線図集）の購入案内](https://faq2.nissan.co.jp/faq/show/11265) | 整備要領書・配線図集・新型車解説書・サービスマニュアル DVD を日産販売店で注文する方法 | 日産 | 有料 | 国内 |
-| [日産 取扱説明書／点検整備方式](https://www2.nissan.co.jp/OPTIONAL-PARTS/NAVIOM/) | モデル名と年式から、取扱説明書と点検整備方式を HTML・PDF・動画で閲覧 | 日産 | 無料 | 国内 |
 | [点検整備の種類（国土交通省）](https://www.mlit.go.jp/jidosha/jidosha/tenkenseibi/tenken/t1/t1-2/index.html) | 日常点検・定期点検の内容とやり方（点検表の PDF 付き） | 全メーカー | 無料 | 国内 |
 | [自動車の点検及び整備に関する情報の提供義務（国土交通省）](https://www.mlit.go.jp/jidosha/jidosha_fr9_000008.html) | 各メーカーの整備要領書・診断機の提供方法と窓口の一覧 | 全メーカー | 無料 | 国内 |
 | [Haynes Manuals](https://us.haynes.com/) | DIY 向け修理マニュアル（紙・デジタル）の販売 | 全メーカー（主に欧米流通車） | 有料 | 海外 |
 | [Toyota TIS \(Technical Information System\)](https://techinfo.toyota.com/) | 北米仕様トヨタ車の修理書・配線図・技術情報を有料で閲覧 | トヨタ・レクサス・サイオン（北米仕様） | 有料 | 海外 |
+
+## 取扱説明書
+
+| サイト | 説明 | 対応メーカー | 料金 | 地域 |
+|---|---|---|---|---|
+| [BMW Driver's Guide](https://www.bmw.co.jp/ja/topics/service-and-accessory/owners-handbook/app.html) | 車台番号を入れると、自分の BMW の仕様に合わせた取扱説明書をアプリで閲覧 | BMW | 無料 | 国内 |
+| [Honda 取扱説明書ダウンロード（四輪）](https://www.honda.co.jp/manual/) | Honda 四輪の取扱説明書を車名や 50 音索引で探して HTML・PDF で閲覧 | ホンダ | 無料 | 国内 |
+| [トヨタ 取扱説明書](https://manual.toyota.jp/) | トヨタ車の取扱説明書を車種別に Web で閲覧 | トヨタ | 無料 | 国内 |
+| [マツダ マニュアル・取扱説明書](https://www.mazda.co.jp/owner_support/manual/) | マツダ車の取扱説明書（電子版・PDF）を閲覧 | マツダ | 無料 | 国内 |
+| [メルセデス・ベンツ オーナーズマニュアル](https://www.mercedes-benz.co.jp/passengercars/services/manuals.html) | メルセデス・ベンツの取扱説明書をオンラインで閲覧、PDF でダウンロード | メルセデス・ベンツ | 無料 | 国内 |
+| [日産 取扱説明書／点検整備方式](https://www2.nissan.co.jp/OPTIONAL-PARTS/NAVIOM/) | モデル名と年式から、取扱説明書と点検整備方式を HTML・PDF・動画で閲覧 | 日産 | 無料 | 国内 |
 
 ## 部品検索
 
