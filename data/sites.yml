@@ -213,6 +213,11 @@
   category: 部品販売
   description: テスラ Model 3・Model Y の事故修理用部品の通販。純正品番との対照表つき（発送はカナダ国内のみ）
   makers: テスラ（Model 3・Model Y）
+- name: Navi Expert Store
+  url: https://navi-expert.com/
+  category: 部品販売
+  description: ポルシェ・BMW・メルセデス・ベンツ向けのナビの地図データ（日本版もある）や、CarPlay・ステアリングのアダプターを販売
+  makers: ポルシェ・BMW・メルセデス・ベンツ
 - name: NENGUN
   url: https://www.nengun.com/
   category: 部品販売
