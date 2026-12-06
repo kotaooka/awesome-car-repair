@@ -14,7 +14,7 @@
 
 <p>
 <a href="https://github.com/kotaooka/awesome-car-repair/actions/workflows/ci.yml"><img src="https://github.com/kotaooka/awesome-car-repair/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-<img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89-22_%E4%BB%B6-b5472b?style=flat" alt="掲載 22 件">
+<img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89-37_%E4%BB%B6-b5472b?style=flat" alt="掲載 37 件">
 <a href="LICENSE"><img src="https://img.shields.io/github/license/kotaooka/awesome-car-repair?style=flat&color=b5472b" alt="License"></a>
 </p>
 
@@ -31,9 +31,14 @@
 
 | サイト | 説明 | 対応メーカー | 料金 | 地域 |
 |---|---|---|---|---|
+| [BMW Driver's Guide](https://www.bmw.co.jp/ja/topics/service-and-accessory/owners-handbook/app.html) | 車台番号を入れると、自分の BMW の仕様に合わせた取扱説明書をアプリで閲覧 | BMW | 無料 | 国内 |
+| [Honda 取扱説明書ダウンロード（四輪）](https://www.honda.co.jp/manual/) | Honda 四輪の取扱説明書を車名や 50 音索引で探して HTML・PDF で閲覧 | ホンダ | 無料 | 国内 |
 | [TOYOTA Service Information](https://shop.gazoo.com/shop/g/gA630-toyota-service-info/) | トヨタ国内仕様車の修理書・配線図などを年単位のライセンスで閲覧（個人も購入可） | トヨタ | 有料 | 国内 |
 | [トヨタ 取扱説明書](https://manual.toyota.jp/) | トヨタ車の取扱説明書を車種別に Web で閲覧 | トヨタ | 無料 | 国内 |
 | [マツダ マニュアル・取扱説明書](https://www.mazda.co.jp/owner_support/manual/) | マツダ車の取扱説明書（電子版・PDF）を閲覧 | マツダ | 無料 | 国内 |
+| [メルセデス・ベンツ オーナーズマニュアル](https://www.mercedes-benz.co.jp/passengercars/services/manuals.html) | メルセデス・ベンツの取扱説明書をオンラインで閲覧、PDF でダウンロード | メルセデス・ベンツ | 無料 | 国内 |
+| [日産 サービス技術資料（整備要領書・配線図集）の購入案内](https://faq2.nissan.co.jp/faq/show/11265) | 整備要領書・配線図集・新型車解説書・サービスマニュアル DVD を日産販売店で注文する方法 | 日産 | 有料 | 国内 |
+| [日産 取扱説明書／点検整備方式](https://www2.nissan.co.jp/OPTIONAL-PARTS/NAVIOM/) | モデル名と年式から、取扱説明書と点検整備方式を HTML・PDF・動画で閲覧 | 日産 | 無料 | 国内 |
 | [点検整備の種類（国土交通省）](https://www.mlit.go.jp/jidosha/jidosha/tenkenseibi/tenken/t1/t1-2/index.html) | 日常点検・定期点検の内容とやり方（点検表の PDF 付き） | 全メーカー | 無料 | 国内 |
 | [自動車の点検及び整備に関する情報の提供義務（国土交通省）](https://www.mlit.go.jp/jidosha/jidosha_fr9_000008.html) | 各メーカーの整備要領書・診断機の提供方法と窓口の一覧 | 全メーカー | 無料 | 国内 |
 | [Haynes Manuals](https://us.haynes.com/) | DIY 向け修理マニュアル（紙・デジタル）の販売 | 全メーカー（主に欧米流通車） | 有料 | 海外 |
@@ -43,11 +48,16 @@
 
 | サイト | 説明 | 対応メーカー | 料金 | 地域 |
 |---|---|---|---|---|
+| [Brembo Parts ブレーキカタログ](https://www.bremboparts.com/asiapacific/ja) | 車両・部品番号・寸法から、ブレンボのブレーキディスク・パッドを検索。取扱店の検索も | 全メーカー | 無料 | 国内 |
 | [GR HERITAGE PARTS（トヨタ復刻部品）](https://toyotagazooracing.com/jp/gr/heritage/) | 2000GT・スープラ・AE86 などの復刻純正部品を車種別に検索 | トヨタ（対象車種のみ） | 無料 | 国内 |
 | [Honda ヘリテージワークス NSX パーツカタログ](https://www.honda.co.jp/heritage-works/parts/nsx/parts-catalog/) | NSX の供給中部品番号リストとパーツカタログを閲覧 | ホンダ（NSX のみ） | 無料 | 国内 |
 | [NGK 適応品番検索](https://www.ngk-sparkplugs.jp/ngk/search/) | 車種からスパークプラグ・イグニッションコイル・コードの適合品番を検索 | 国産全般 | 無料 | 国内 |
+| [NISMO Heritage Parts](https://www.nismo.co.jp/heritage_parts/) | R32・R33・R34 スカイライン GT-R の復刻純正部品を、品番と税込価格つきで検索 | 日産（第 2 世代 GT-R） | 無料 | 国内 |
 | [パナソニック カーバッテリー適合検索](https://panasonic.jp/car/battery/fitting/) | 車種・型式・年式から適合するバッテリーを検索 | 国産全般 | 無料 | 国内 |
+| [ボッシュ e-カタログ](https://ap-ecat.boschaftermarket.com/jp/search/cars) | メーカー・車種・型式から、バッテリーやワイパーなどボッシュ製品の適合品番を検索 | 国産・輸入車全般 | 無料 | 国内 |
 | [7zap](https://7zap.com/ja/catalog/cars/) | VIN・車種から純正部品の分解図と部品番号を検索（VIN 検索は回数制限あり） | 全メーカー | 一部有料 | 海外 |
+| [BMW Group Classic Spare Parts](https://www.bmwgroup-classic.com/en/services/spare-parts/bmw.html) | E30・E3・Z1 など旧型 BMW の復刻純正部品を型式別に確認（購入は販売店経由） | BMW・MINI（クラシック） | 無料 | 海外 |
+| [Mercedes-Benz Classic 純正部品](https://www.mercedes-benz.com/en/vehicles/mercedes-benz-classic/classiccenter/classic-spare-parts/) | W123・W124・R107 などクラシックモデルの純正・復刻部品の案内と在庫検索 | メルセデス・ベンツ（クラシック） | 無料 | 海外 |
 | [PartSouq 純正部品カタログ](https://partsouq.com/en/catalog/genuine) | VIN・フレーム番号から純正部品カタログと部品番号を検索 | 国産全般・一部輸入車 | 無料 | 海外 |
 
 ## 部品販売
@@ -57,9 +67,14 @@
 | [Amazon 車＆バイク](https://www.amazon.co.jp/b?node=2017304051) | カー用品・パーツ・工具を幅広く購入 | 全メーカー | 無料 | 国内 |
 | [Yahoo\!オークション 自動車、オートバイ](https://auctions.yahoo.co.jp/category/list/26318/) | 中古・新品の車のパーツをオークション・定額で購入 | 全メーカー | 無料 | 国内 |
 | [アップガレージ](https://www.upgarage.com/) | 中古のカー・バイク用品の買取・販売（通販・店舗） | 全メーカー | 無料 | 国内 |
+| [パーツマーケット リビルト部品](https://www.car-parts-market.net/rebuilt.html) | 国産車用リビルトのドライブシャフト・オルタネーター・コンプレッサー・セルモーター。2 年保証、コア返却あり | 国産全般 | 無料 | 国内 |
+| [モノタロウ リビルト部品](https://www.monotaro.com/topic/rebuilt/) | AT・オルタネーターなどのリビルト部品を純正品番で注文。コア返却は 2 週間以内 | 国産全般 | 無料 | 国内 |
 | [モノタロウ 自動車純正部品](https://www.monotaro.com/s/c-108650/) | 国産 8 社の純正部品を品番指定で購入できる通販（一部は個人購入不可） | 国産全般 | 無料 | 国内 |
+| [太田美品通商（リビルト電装品）](https://www.oota-bihin.com/) | リビルトのオルタネーター・セルモーター・コンプレッサー・ターボを品番・車台番号で検索して購入。コア返却あり | 国産全般（トラック・建機を含む） | 無料 | 国内 |
 | [楽天市場 車用品・バイク用品](https://www.rakuten.co.jp/category/503190/) | 多数の店舗のカー用品・パーツを横断して購入 | 全メーカー | 無料 | 国内 |
+| [AliExpress 自動車・オートバイ](https://ja.aliexpress.com/category/34/automobiles-motorcycles.html) | 中国発の通販。カー用品・汎用部品が安い（品質は出品者によって差がある） | 全メーカー | 無料 | 海外 |
 | [Amayama](https://www.amayama.com/en) | 日本車などの純正部品をカタログや VIN・フレーム番号で探して買える通販（海外発送） | 国産全般・一部輸入車 | 無料 | 海外 |
+| [eBay Motors](https://www.ebay.com/b/Auto-Parts-and-Vehicles/6000/bn_1865334) | 世界中の出品者から新品・中古の部品を購入。My Garage に車種を登録すると適合品に絞り込める | 全メーカー | 無料 | 海外 |
 | [FCP Euro](https://www.fcpeuro.com/) | 欧州車の純正・OEM・社外部品の通販 | 輸入車全般（欧州車） | 無料 | 海外 |
 | [PartSouq](https://partsouq.com/) | 純正部品を部品番号や VIN・フレーム番号で探して買える通販（190 か国に発送） | 国産全般・一部輸入車 | 無料 | 海外 |
 | [RockAuto](https://www.rockauto.com/) | 年式・車種から補修部品を選んで買える米国の通販 | 全メーカー（主に北米仕様） | 無料 | 海外 |
