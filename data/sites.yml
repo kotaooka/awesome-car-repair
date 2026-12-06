@@ -257,3 +257,59 @@
   makers: 全メーカー（主に北米仕様）
   price: 無料
   region: 海外
+- name: AndrOBD
+  url: https://github.com/fr3ts0n/AndrOBD
+  category: 診断・ツール
+  description: Android と ELM327 アダプターで故障コードの読み取り・消去や、センサー値を表示できる OBD 診断アプリ
+  makers: OBD-II 対応車全般
+  price: 無料
+  region: 海外
+- name: awesome-automotive-can-id
+  url: https://github.com/iDoka/awesome-automotive-can-id
+  category: 診断・ツール
+  description: メーカー・車種ごとの CAN ID とその中身（ペイロード）の解析資料をまとめたリンク集（英語）
+  makers: 全メーカー
+  price: 無料
+  region: 海外
+- name: awesome-canbus
+  url: https://github.com/iDoka/awesome-canbus
+  category: 診断・ツール
+  description: CAN バスのツール・ハードウェア・資料をまとめたリンク集（英語）
+  makers: 全メーカー
+  price: 無料
+  region: 海外
+- name: awesome-vehicle-security
+  url: https://github.com/jaredthecoder/awesome-vehicle-security
+  category: 診断・ツール
+  description: 車のセキュリティと解析（カーハッキング）の資料・ツールをまとめたリンク集（英語）
+  makers: 全メーカー
+  price: 無料
+  region: 海外
+- name: CAN Commander
+  url: https://github.com/MatthewKuKanich/CAN_Commander
+  category: 診断・ツール
+  description: ESP32 ボードを Flipper Zero や USB・Wi-Fi で操作し、CAN の読み取り・解析・送信ができるツールキット（ボードは自作か購入）
+  makers: 全メーカー
+  price: 一部有料
+  region: 海外
+- name: cantools
+  url: https://github.com/cantools/cantools
+  category: 診断・ツール
+  description: DBC などの CAN 定義ファイルを読み、CAN メッセージのデコード・エンコード・モニターができる Python ツール
+  makers: 全メーカー
+  price: 無料
+  region: 海外
+- name: opendbc
+  url: https://github.com/commaai/opendbc
+  category: 診断・ツール
+  description: 多くの車種の CAN メッセージ定義（DBC）と、車の状態の読み取り・操作ができる Python API
+  makers: 対応車種のみ（トヨタ・ホンダ・ヒュンダイなど）
+  price: 無料
+  region: 海外
+- name: openpilot
+  url: https://github.com/commaai/openpilot
+  category: 診断・ツール
+  description: comma.ai のオープンソースの運転支援ソフト。対応車の運転支援を置き換える（修理用ではない）
+  makers: 対応車種のみ（300 車種以上）
+  price: 無料
+  region: 海外

@@ -68,3 +68,10 @@ def test_update_count_badge_rewrites_number():
     assert "%E6%8E%B2%E8%BC%89-22_%E4%BB%B6-b5472b" in out
     assert 'alt="掲載 22 件"' in out
     assert update_count_badge(out, 22) == out
+
+
+def test_diagnostic_tools_section_comes_last():
+    tool = {**A, "name": "ツール", "url": "https://tool.example.com/", "category": "診断・ツール"}
+    text = render_list([A, C, tool])
+    assert text.index("## 部品販売") < text.index("## 診断・ツール")
+    assert "[ツール](https://tool.example.com/)" in text.split("## 診断・ツール")[1]

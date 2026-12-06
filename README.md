@@ -3,18 +3,19 @@
 <h1>awesome-car-repair</h1>
 
 <p><b>自動車を自分で整備・修理するときに役立つサイトの一覧です。</b><br>
-修理書・部品検索・部品販売に分けて載せています。Issue フォームから誰でも追加を提案できます。</p>
+修理書・部品検索・部品販売・診断ツールに分けて載せています。Issue フォームから誰でも追加を提案できます。</p>
 
 <p>
 <a href="https://github.com/kotaooka/awesome-car-repair/issues/new?template=add-site.yml"><b>サイトを追加する</b></a> ·
 <a href="#修理書"><b>修理書</b></a> ·
 <a href="#部品検索"><b>部品検索</b></a> ·
-<a href="#部品販売"><b>部品販売</b></a>
+<a href="#部品販売"><b>部品販売</b></a> ·
+<a href="#診断ツール"><b>診断・ツール</b></a>
 </p>
 
 <p>
 <a href="https://github.com/kotaooka/awesome-car-repair/actions/workflows/ci.yml"><img src="https://github.com/kotaooka/awesome-car-repair/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-<img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89-37_%E4%BB%B6-b5472b?style=flat" alt="掲載 37 件">
+<img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89-45_%E4%BB%B6-b5472b?style=flat" alt="掲載 45 件">
 <a href="LICENSE"><img src="https://img.shields.io/github/license/kotaooka/awesome-car-repair?style=flat&color=b5472b" alt="License"></a>
 </p>
 
@@ -23,8 +24,9 @@
 - **修理書**：整備マニュアル・整備情報・取扱説明書
 - **部品検索**：部品番号・純正部品・適合の検索
 - **部品販売**：部品の通販
+- **診断・ツール**：OBD 診断・CAN 解析などのソフトウェアと資料
 
-料金は、サイトの閲覧・検索に料金がかかるかどうかです（通販は、買う前の閲覧が無料なら「無料」）。
+料金は、サイトの閲覧・検索に料金がかかるかどうかです（通販は、買う前の閲覧が無料なら「無料」、ツールはオープンソースなど無料で使えるなら「無料」）。
 
 <!-- LIST:START -->
 ## 修理書
@@ -78,6 +80,19 @@
 | [FCP Euro](https://www.fcpeuro.com/) | 欧州車の純正・OEM・社外部品の通販 | 輸入車全般（欧州車） | 無料 | 海外 |
 | [PartSouq](https://partsouq.com/) | 純正部品を部品番号や VIN・フレーム番号で探して買える通販（190 か国に発送） | 国産全般・一部輸入車 | 無料 | 海外 |
 | [RockAuto](https://www.rockauto.com/) | 年式・車種から補修部品を選んで買える米国の通販 | 全メーカー（主に北米仕様） | 無料 | 海外 |
+
+## 診断・ツール
+
+| サイト | 説明 | 対応メーカー | 料金 | 地域 |
+|---|---|---|---|---|
+| [AndrOBD](https://github.com/fr3ts0n/AndrOBD) | Android と ELM327 アダプターで故障コードの読み取り・消去や、センサー値を表示できる OBD 診断アプリ | OBD-II 対応車全般 | 無料 | 海外 |
+| [awesome-automotive-can-id](https://github.com/iDoka/awesome-automotive-can-id) | メーカー・車種ごとの CAN ID とその中身（ペイロード）の解析資料をまとめたリンク集（英語） | 全メーカー | 無料 | 海外 |
+| [awesome-canbus](https://github.com/iDoka/awesome-canbus) | CAN バスのツール・ハードウェア・資料をまとめたリンク集（英語） | 全メーカー | 無料 | 海外 |
+| [awesome-vehicle-security](https://github.com/jaredthecoder/awesome-vehicle-security) | 車のセキュリティと解析（カーハッキング）の資料・ツールをまとめたリンク集（英語） | 全メーカー | 無料 | 海外 |
+| [CAN Commander](https://github.com/MatthewKuKanich/CAN_Commander) | ESP32 ボードを Flipper Zero や USB・Wi-Fi で操作し、CAN の読み取り・解析・送信ができるツールキット（ボードは自作か購入） | 全メーカー | 一部有料 | 海外 |
+| [cantools](https://github.com/cantools/cantools) | DBC などの CAN 定義ファイルを読み、CAN メッセージのデコード・エンコード・モニターができる Python ツール | 全メーカー | 無料 | 海外 |
+| [opendbc](https://github.com/commaai/opendbc) | 多くの車種の CAN メッセージ定義（DBC）と、車の状態の読み取り・操作ができる Python API | 対応車種のみ（トヨタ・ホンダ・ヒュンダイなど） | 無料 | 海外 |
+| [openpilot](https://github.com/commaai/openpilot) | comma.ai のオープンソースの運転支援ソフト。対応車の運転支援を置き換える（修理用ではない） | 対応車種のみ（300 車種以上） | 無料 | 海外 |
 <!-- LIST:END -->
 
 ## 追加のしかた
