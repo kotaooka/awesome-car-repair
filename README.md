@@ -3,7 +3,7 @@
 <h1>awesome-car-repair</h1>
 
 <p><b>自動車の整備・修理に役立つサイトの一覧です。</b><br>
-診断ツール・修理事例・修理書・部品検索・部品販売・取扱説明書・リコールに分けて載せています。Issue フォームから誰でも追加を提案できます。</p>
+診断ツール・修理事例・修理書・部品検索・部品販売・リコールに分けて載せています。Issue フォームから誰でも追加を提案できます。</p>
 
 <p>
 <a href="https://github.com/kotaooka/awesome-car-repair/issues/new?template=add-site.yml"><b>サイトを追加する</b></a> ·
@@ -12,13 +12,12 @@
 <a href="#修理書"><b>修理書</b></a> ·
 <a href="#部品検索"><b>部品検索</b></a> ·
 <a href="#部品販売"><b>部品販売</b></a> ·
-<a href="#取扱説明書"><b>取扱説明書</b></a> ·
 <a href="#リコール"><b>リコール</b></a>
 </p>
 
 <p>
 <a href="https://github.com/kotaooka/awesome-car-repair/actions/workflows/ci.yml"><img src="https://github.com/kotaooka/awesome-car-repair/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-<img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89-77_%E4%BB%B6-b5472b?style=flat" alt="掲載 77 件">
+<img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89-71_%E4%BB%B6-b5472b?style=flat" alt="掲載 71 件">
 <a href="LICENSE"><img src="https://img.shields.io/github/license/kotaooka/awesome-car-repair?style=flat&color=b5472b" alt="License"></a>
 </p>
 
@@ -29,7 +28,6 @@
 - **修理書**：整備マニュアル・整備情報
 - **部品検索**：部品番号・純正部品・適合の検索
 - **部品販売**：部品の通販
-- **取扱説明書**：メーカー公式の取扱説明書（オーナーズマニュアル）
 - **リコール**：リコール・改善対策・サービスキャンペーンの対象車両の検索
 
 料金は、サイトの閲覧・検索に料金がかかるかどうかです（通販は、買う前の閲覧が無料なら「無料」、ツールはオープンソースなど無料で使えるなら「無料」）。
@@ -116,17 +114,6 @@
 | [NENGUN](https://www.nengun.com/) | 福岡の店から海外向けに、HKS・Nismo・RAYS など日本のチューニングパーツを販売（英語のサイト） | 日本車 | 無料 | 海外 |
 | [PartSouq](https://partsouq.com/) | 純正部品を部品番号や VIN・フレーム番号で探して買える通販（190 か国に発送） | 国産全般・一部輸入車 | 無料 | 海外 |
 | [RockAuto](https://www.rockauto.com/) | 年式・車種から補修部品を選んで買える米国の通販 | 全メーカー（主に北米仕様） | 無料 | 海外 |
-
-## 取扱説明書
-
-| サイト | 説明 | 対応メーカー | 料金 | 地域 |
-|---|---|---|---|---|
-| [BMW Driver's Guide](https://www.bmw.co.jp/ja/topics/service-and-accessory/owners-handbook/app.html) | 車台番号を入れると、自分の BMW の仕様に合わせた取扱説明書をアプリで閲覧 | BMW | 無料 | 国内 |
-| [Honda 取扱説明書ダウンロード（四輪）](https://www.honda.co.jp/manual/) | Honda 四輪の取扱説明書を車名や 50 音索引で探して HTML・PDF で閲覧 | ホンダ | 無料 | 国内 |
-| [トヨタ 取扱説明書](https://manual.toyota.jp/) | トヨタ車の取扱説明書を車種別に Web で閲覧 | トヨタ | 無料 | 国内 |
-| [マツダ マニュアル・取扱説明書](https://www.mazda.co.jp/owner_support/manual/) | マツダ車の取扱説明書（電子版・PDF）を閲覧 | マツダ | 無料 | 国内 |
-| [メルセデス・ベンツ オーナーズマニュアル](https://www.mercedes-benz.co.jp/passengercars/services/manuals.html) | メルセデス・ベンツの取扱説明書をオンラインで閲覧、PDF でダウンロード | メルセデス・ベンツ | 無料 | 国内 |
-| [日産 取扱説明書／点検整備方式](https://www2.nissan.co.jp/OPTIONAL-PARTS/NAVIOM/) | モデル名と年式から、取扱説明書と点検整備方式を HTML・PDF・動画で閲覧 | 日産 | 無料 | 国内 |
 
 ## リコール
 

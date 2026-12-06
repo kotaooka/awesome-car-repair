@@ -34,7 +34,6 @@ body:
         - 修理書
         - 部品検索
         - 部品販売
-        - 取扱説明書
         - リコール
     validations:
       required: true
