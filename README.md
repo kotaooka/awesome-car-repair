@@ -18,7 +18,7 @@
 
 <p>
 <a href="https://github.com/kotaooka/awesome-car-repair/actions/workflows/ci.yml"><img src="https://github.com/kotaooka/awesome-car-repair/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-<img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89-64_%E4%BB%B6-b5472b?style=flat" alt="掲載 64 件">
+<img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89-58_%E4%BB%B6-b5472b?style=flat" alt="掲載 58 件">
 <a href="LICENSE"><img src="https://img.shields.io/github/license/kotaooka/awesome-car-repair?style=flat&color=b5472b" alt="License"></a>
 </p>
 
@@ -82,14 +82,11 @@
 
 | サイト | 説明 | 対応メーカー |
 |---|---|---|
-| [BMW Group Classic Spare Parts](https://www.bmwgroup-classic.com/en/services/spare-parts/bmw.html) | E30・E3・Z1 など旧型 BMW の復刻純正部品を型式別に確認（購入は販売店経由） | BMW・MINI（クラシック） |
+| [Amayama](https://www.amayama.com/en) | 日本車などの純正部品の図と品番を、カタログや VIN・フレーム番号で調べられる。そのまま購入も可（海外発送） | 国産全般・一部輸入車 |
 | [Brembo Parts ブレーキカタログ](https://www.bremboparts.com/asiapacific/ja) | 車両・部品番号・寸法から、ブレンボのブレーキディスク・パッドを検索。取扱店の検索も | 全メーカー |
-| [GR HERITAGE PARTS（トヨタ復刻部品）](https://toyotagazooracing.com/jp/gr/heritage/) | 2000GT・スープラ・AE86 などの復刻純正部品を車種別に検索 | トヨタ（対象車種のみ） |
-| [Honda ヘリテージワークス NSX パーツカタログ](https://www.honda.co.jp/heritage-works/parts/nsx/parts-catalog/) | NSX の供給中部品番号リストとパーツカタログを閲覧 | ホンダ（NSX のみ） |
-| [Mercedes-Benz Classic 純正部品](https://www.mercedes-benz.com/en/vehicles/mercedes-benz-classic/classiccenter/classic-spare-parts/) | W123・W124・R107 などクラシックモデルの純正・復刻部品の案内と在庫検索 | メルセデス・ベンツ（クラシック） |
+| [Megazip](https://www.megazip.net/) | 日本車の純正部品の図と品番をカタログで調べられる。そのまま購入も可（日本から海外へ発送） | 日本車・韓国車ほか（二輪も） |
 | [NGK 適応品番検索](https://www.ngk-sparkplugs.jp/ngk/search/) | 車種からスパークプラグ・イグニッションコイル・コードの適合品番を検索 | 国産全般 |
-| [NISMO Heritage Parts](https://www.nismo.co.jp/heritage_parts/) | R32・R33・R34 スカイライン GT-R の復刻純正部品を、品番と税込価格つきで検索 | 日産（第 2 世代 GT-R） |
-| [PartSouq 純正部品カタログ](https://partsouq.com/en/catalog/genuine) | VIN・フレーム番号から純正部品カタログと部品番号を検索 | 国産全般・一部輸入車 |
+| [PartSouq](https://partsouq.com/en/catalog/genuine) | VIN・フレーム番号から純正部品の図と品番を調べられる。そのまま購入も可（190 か国に発送） | 国産全般・一部輸入車 |
 | [Tyre Reviews](https://www.tyrereviews.com/) | 英国のタイヤ比較サイト。自前の比較試験と、欧米の雑誌・試験機関の結果、オーナーのレビューをまとめて読める | 全メーカー |
 | [パナソニック カーバッテリー適合検索](https://panasonic.jp/car/battery/fitting/) | 車種・型式・年式から適合するバッテリーを検索 | 国産全般 |
 | [ボッシュ e-カタログ](https://ap-ecat.boschaftermarket.com/jp/search/cars) | メーカー・車種・型式から、バッテリーやワイパーなどボッシュ製品の適合品番を検索 | 国産・輸入車全般 |
@@ -99,14 +96,11 @@
 | サイト | 説明 | 対応メーカー |
 |---|---|---|
 | [AliExpress 自動車・オートバイ](https://ja.aliexpress.com/category/34/automobiles-motorcycles.html) | 中国発の通販。カー用品・汎用部品が安い（品質は出品者によって差がある） | 全メーカー |
-| [Amayama](https://www.amayama.com/en) | 日本車などの純正部品をカタログや VIN・フレーム番号で探して買える通販（海外発送） | 国産全般・一部輸入車 |
 | [eBay Motors](https://www.ebay.com/b/Auto-Parts-and-Vehicles/6000/bn_1865334) | 世界中の出品者から新品・中古の部品を購入。My Garage に車種を登録すると適合品に絞り込める | 全メーカー |
 | [FCP Euro](https://www.fcpeuro.com/) | 欧州車の純正・OEM・社外部品の通販 | 輸入車全般（欧州車） |
 | [JDMuscle](https://jdmuscleusa.com/) | 米国の通販。WRX・GR86/BRZ・シビック タイプR・GT-R など日本のスポーツカー向けの社外パーツ | スバル・トヨタ・ホンダ・日産ほか |
 | [MapleV](https://maplev.ca/) | テスラ Model 3・Model Y の事故修理用部品の通販。純正品番との対照表つき（発送はカナダ国内のみ） | テスラ（Model 3・Model Y） |
-| [Megazip](https://www.megazip.net/) | 日本車の純正部品を図つきのカタログで探して、日本から海外へ発送する通販 | 日本車・韓国車ほか（二輪も） |
 | [NENGUN](https://www.nengun.com/) | 福岡の店から海外向けに、HKS・Nismo・RAYS など日本のチューニングパーツを販売（英語のサイト） | 日本車 |
-| [PartSouq](https://partsouq.com/) | 純正部品を部品番号や VIN・フレーム番号で探して買える通販（190 か国に発送） | 国産全般・一部輸入車 |
 | [RockAuto](https://www.rockauto.com/) | 年式・車種から補修部品を選んで買える米国の通販 | 全メーカー（主に北米仕様） |
 | [Tire Rack](https://www.tirerack.com/) | 米国のタイヤ・ホイール通販。自社のコースで行ったタイヤの比較試験の結果や技術記事が充実（海外発送は個別見積もり） | 全メーカー |
 | [パーツマーケット リビルト部品](https://www.car-parts-market.net/rebuilt.html) | 国産車用リビルトのドライブシャフト・オルタネーター・コンプレッサー・セルモーター。2 年保証、コア返却あり | 国産全般 |
