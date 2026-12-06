@@ -3,7 +3,7 @@
 <h1>awesome-car-repair</h1>
 
 <p><b>自動車の整備・修理に役立つサイトの一覧です。</b><br>
-診断ツール・修理事例・修理書・部品検索・部品販売・リコールに分けて載せています。Issue フォームから誰でも追加を提案できます。</p>
+診断ツール・修理事例・修理書・部品検索・部品販売・工具・リコールに分けて載せています。Issue フォームから誰でも追加を提案できます。</p>
 
 <p>
 <a href="https://github.com/kotaooka/awesome-car-repair/issues/new?template=add-site.yml"><b>サイトを追加する</b></a> ·
@@ -12,22 +12,24 @@
 <a href="#修理書"><b>修理書</b></a> ·
 <a href="#部品検索"><b>部品検索</b></a> ·
 <a href="#部品販売"><b>部品販売</b></a> ·
+<a href="#工具"><b>工具</b></a> ·
 <a href="#リコール"><b>リコール</b></a>
 </p>
 
 <p>
 <a href="https://github.com/kotaooka/awesome-car-repair/actions/workflows/ci.yml"><img src="https://github.com/kotaooka/awesome-car-repair/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-<img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89-58_%E4%BB%B6-b5472b?style=flat" alt="掲載 58 件">
+<img src="https://img.shields.io/badge/%E6%8E%B2%E8%BC%89-74_%E4%BB%B6-b5472b?style=flat" alt="掲載 74 件">
 <a href="LICENSE"><img src="https://img.shields.io/github/license/kotaooka/awesome-car-repair?style=flat&color=b5472b" alt="License"></a>
 </p>
 
 </div>
 
-- **診断・ツール**：OBD 診断・CAN 解析などのソフトウェアと資料
+- **診断・ツール**：診断機（スキャンツール）・OBD 診断・CAN 解析などのソフトウェアと資料
 - **修理事例**：実際の故障をどう診断して直したかの記録や、整備士による解説（動画・事例集）
 - **修理書**：整備マニュアル・整備情報
 - **部品検索**：部品番号・純正部品・適合の検索
 - **部品販売**：部品の通販
+- **工具**：専用工具（SST）や整備用の工具のメーカーと通販
 - **リコール**：リコール・改善対策・サービスキャンペーンの対象車両の検索
 
 料金は、サイトの閲覧・検索に料金がかかるかどうかです（通販は、買う前の閲覧が無料なら「無料」、ツールはオープンソースなど無料で使えるなら「無料」）。
@@ -37,17 +39,24 @@
 
 | サイト | 説明 | 対応メーカー | 料金 | 地域 |
 |---|---|---|---|---|
+| [G-scan](https://g-scan.jp/) | インターサポートの高機能スキャンツール。OBD 検査に対応し、整備の技術相談窓口もある | 国産・輸入車全般 | 有料 | 国内 |
+| [ツールプラネット](https://www.toolplanet.jp/) | 国産のスキャンツールのメーカー。一体型・無線型の診断機と、対象車種の一覧 | 国産・輸入車全般 | 有料 | 国内 |
 | [AndrOBD](https://github.com/fr3ts0n/AndrOBD) | Android と ELM327 アダプターで故障コードの読み取り・消去や、センサー値を表示できる OBD 診断アプリ | OBD-II 対応車全般 | 無料 | 海外 |
+| [Autel](https://www.autel.com/) | プロ向けの診断機・ADAS キャリブレーション機器のメーカー | 全メーカー | 有料 | 海外 |
 | [awesome-automotive-can-id](https://github.com/iDoka/awesome-automotive-can-id) | メーカー・車種ごとの CAN ID とその中身（ペイロード）の解析資料をまとめたリンク集（英語） | 全メーカー | 無料 | 海外 |
 | [awesome-canbus](https://github.com/iDoka/awesome-canbus) | CAN バスのツール・ハードウェア・資料をまとめたリンク集（英語） | 全メーカー | 無料 | 海外 |
 | [awesome-vehicle-security](https://github.com/jaredthecoder/awesome-vehicle-security) | 車のセキュリティと解析（カーハッキング）の資料・ツールをまとめたリンク集（英語） | 全メーカー | 無料 | 海外 |
 | [CAN Commander](https://github.com/MatthewKuKanich/CAN_Commander) | ESP32 ボードを Flipper Zero や USB・Wi-Fi で操作し、CAN の読み取り・解析・送信ができるツールキット（ボードは自作か購入） | 全メーカー | 一部有料 | 海外 |
 | [cantools](https://github.com/cantools/cantools) | DBC などの CAN 定義ファイルを読み、CAN メッセージのデコード・エンコード・モニターができる Python ツール | 全メーカー | 無料 | 海外 |
+| [Car Scanner ELM OBD2](https://www.carscanner.info/) | ELM327 アダプターで使うスマホの診断アプリ。一部の車種のコーディングやサービス機能も | OBD-II 対応車全般 | 一部有料 | 海外 |
 | [FORScan](https://forscan.org/) | フォード・マツダ向けの診断ソフト。ELM327 で専用コードの読み消しや作業モード。設定変更は拡張ライセンス | フォード・マツダ・リンカーン | 一部有料 | 海外 |
+| [Launch Tech USA](https://launchtechusa.com/) | プロ向けの診断機・ADAS キャリブレーション・TPMS 機器のメーカー（米国法人） | 全メーカー | 有料 | 海外 |
+| [OBDeleven](https://obdeleven.com/) | 小型アダプターとスマホで故障診断とコーディング。VW・BMW・トヨタ・フォード・メルセデスの公式ライセンス | 全メーカー（コーディングは対応ブランドのみ） | 有料 | 海外 |
 | [opendbc](https://github.com/commaai/opendbc) | 多くの車種の CAN メッセージ定義（DBC）と、車の状態の読み取り・操作ができる Python API | 対応車種のみ（トヨタ・ホンダ・ヒュンダイなど） | 無料 | 海外 |
 | [openpilot](https://github.com/commaai/openpilot) | comma.ai のオープンソースの運転支援ソフト。対応車の運転支援を置き換える（修理用ではない） | 対応車種のみ（300 車種以上） | 無料 | 海外 |
 | [PicoScope ガイド付きテスト](https://www.picoauto.com/library/automotive-guided-tests) | センサーやアクチュエーターを検査する 160 以上の手順と、正常な波形・設定の例 | 全メーカー | 無料 | 海外 |
 | [Ross-Tech Wiki](https://wiki.ross-tech.com/) | VW・アウディ・セアト・シュコダの故障コードの意味や診断手順を、登録なしで閲覧できる資料集 | VW・アウディ・セアト・シュコダ | 無料 | 海外 |
+| [VCDS（Ross-Tech）](https://www.ross-tech.com/) | VW・アウディ系の診断ソフトとインターフェース。世界中へ発送（直販は英語版のみ） | VW・アウディ・セアト・シュコダ | 有料 | 海外 |
 
 ## 修理事例
 
@@ -112,6 +121,20 @@
 | [PartSouq](https://partsouq.com/) | 純正部品を部品番号や VIN・フレーム番号で探して買える通販（190 か国に発送） | 国産全般・一部輸入車 | 無料 | 海外 |
 | [RockAuto](https://www.rockauto.com/) | 年式・車種から補修部品を選んで買える米国の通販 | 全メーカー（主に北米仕様） | 無料 | 海外 |
 | [Tire Rack](https://www.tirerack.com/) | 米国のタイヤ・ホイール通販。自社のコースで行ったタイヤの比較試験の結果や技術記事が充実（海外発送は個別見積もり） | 全メーカー | 無料 | 海外 |
+
+## 工具
+
+| サイト | 説明 | 対応メーカー | 料金 | 地域 |
+|---|---|---|---|---|
+| [KTC 京都機械工具](https://ktc.jp/) | 国産の工具メーカー。自動車整備向けの工具の製品情報を検索できる | 全メーカー | 無料 | 国内 |
+| [TONE](https://www.tonetool.co.jp/) | ボルト締結・トルク管理機器の工具メーカー。Web カタログと販売店の一覧 | 全メーカー | 無料 | 国内 |
+| [アストロプロダクツ](https://www.astro-p.co.jp/) | 工具・整備用品の専門通販。全国に店舗もある | 全メーカー | 無料 | 国内 |
+| [ストレート](https://www.straight.co.jp/) | 工具メーカーが運営する整備工具の通販。世界中の工具や専用工具を扱う | 全メーカー | 無料 | 国内 |
+| [スナップオン・ツールズ](https://www.snapon.co.jp/) | 米国スナップオンの日本法人。製品情報とカタログ。購入は加盟店（移動販売）を通す | 全メーカー | 無料 | 国内 |
+| [AST（Assenmacher Specialty Tools）](https://www.asttool.com/) | VW・メルセデス・BMW・ボルボなど、欧州車を中心にした専用工具を車種別に探して買える | 輸入車全般（欧州車） | 無料 | 海外 |
+| [HAZET](https://www.hazet.de/en/) | ドイツの工具メーカー。製品カタログと販売店の検索 | 全メーカー | 無料 | 海外 |
+| [Lisle](https://www.lislecorp.com/) | 1903 年創業の米国の特殊工具メーカー。整備で使う専用工具を幅広く作る | 全メーカー | 無料 | 海外 |
+| [OTC Tools](https://www.otctools.com/) | 米国の整備用の特殊工具と工場設備（ミッションジャッキ・プレスなど）のメーカー | 全メーカー | 無料 | 海外 |
 
 ## リコール
 

@@ -1,9 +1,30 @@
+- name: G-scan
+  url: https://g-scan.jp/
+  category: 診断・ツール
+  description: インターサポートの高機能スキャンツール。OBD 検査に対応し、整備の技術相談窓口もある
+  makers: 国産・輸入車全般
+  price: 有料
+  region: 国内
+- name: ツールプラネット
+  url: https://www.toolplanet.jp/
+  category: 診断・ツール
+  description: 国産のスキャンツールのメーカー。一体型・無線型の診断機と、対象車種の一覧
+  makers: 国産・輸入車全般
+  price: 有料
+  region: 国内
 - name: AndrOBD
   url: https://github.com/fr3ts0n/AndrOBD
   category: 診断・ツール
   description: Android と ELM327 アダプターで故障コードの読み取り・消去や、センサー値を表示できる OBD 診断アプリ
   makers: OBD-II 対応車全般
   price: 無料
+  region: 海外
+- name: Autel
+  url: https://www.autel.com/
+  category: 診断・ツール
+  description: プロ向けの診断機・ADAS キャリブレーション機器のメーカー
+  makers: 全メーカー
+  price: 有料
   region: 海外
 - name: awesome-automotive-can-id
   url: https://github.com/iDoka/awesome-automotive-can-id
@@ -40,12 +61,33 @@
   makers: 全メーカー
   price: 無料
   region: 海外
+- name: Car Scanner ELM OBD2
+  url: https://www.carscanner.info/
+  category: 診断・ツール
+  description: ELM327 アダプターで使うスマホの診断アプリ。一部の車種のコーディングやサービス機能も
+  makers: OBD-II 対応車全般
+  price: 一部有料
+  region: 海外
 - name: FORScan
   url: https://forscan.org/
   category: 診断・ツール
   description: フォード・マツダ向けの診断ソフト。ELM327 で専用コードの読み消しや作業モード。設定変更は拡張ライセンス
   makers: フォード・マツダ・リンカーン
   price: 一部有料
+  region: 海外
+- name: Launch Tech USA
+  url: https://launchtechusa.com/
+  category: 診断・ツール
+  description: プロ向けの診断機・ADAS キャリブレーション・TPMS 機器のメーカー（米国法人）
+  makers: 全メーカー
+  price: 有料
+  region: 海外
+- name: OBDeleven
+  url: https://obdeleven.com/
+  category: 診断・ツール
+  description: 小型アダプターとスマホで故障診断とコーディング。VW・BMW・トヨタ・フォード・メルセデスの公式ライセンス
+  makers: 全メーカー（コーディングは対応ブランドのみ）
+  price: 有料
   region: 海外
 - name: opendbc
   url: https://github.com/commaai/opendbc
@@ -74,6 +116,13 @@
   description: VW・アウディ・セアト・シュコダの故障コードの意味や診断手順を、登録なしで閲覧できる資料集
   makers: VW・アウディ・セアト・シュコダ
   price: 無料
+  region: 海外
+- name: VCDS（Ross-Tech）
+  url: https://www.ross-tech.com/
+  category: 診断・ツール
+  description: VW・アウディ系の診断ソフトとインターフェース。世界中へ発送（直販は英語版のみ）
+  makers: VW・アウディ・セアト・シュコダ
+  price: 有料
   region: 海外
 - name: HumbleMechanic
   url: https://www.youtube.com/@HumbleMechanic
@@ -380,6 +429,69 @@
   url: https://www.tirerack.com/
   category: 部品販売
   description: 米国のタイヤ・ホイール通販。自社のコースで行ったタイヤの比較試験の結果や技術記事が充実（海外発送は個別見積もり）
+  makers: 全メーカー
+  price: 無料
+  region: 海外
+- name: KTC 京都機械工具
+  url: https://ktc.jp/
+  category: 工具
+  description: 国産の工具メーカー。自動車整備向けの工具の製品情報を検索できる
+  makers: 全メーカー
+  price: 無料
+  region: 国内
+- name: TONE
+  url: https://www.tonetool.co.jp/
+  category: 工具
+  description: ボルト締結・トルク管理機器の工具メーカー。Web カタログと販売店の一覧
+  makers: 全メーカー
+  price: 無料
+  region: 国内
+- name: アストロプロダクツ
+  url: https://www.astro-p.co.jp/
+  category: 工具
+  description: 工具・整備用品の専門通販。全国に店舗もある
+  makers: 全メーカー
+  price: 無料
+  region: 国内
+- name: ストレート
+  url: https://www.straight.co.jp/
+  category: 工具
+  description: 工具メーカーが運営する整備工具の通販。世界中の工具や専用工具を扱う
+  makers: 全メーカー
+  price: 無料
+  region: 国内
+- name: スナップオン・ツールズ
+  url: https://www.snapon.co.jp/
+  category: 工具
+  description: 米国スナップオンの日本法人。製品情報とカタログ。購入は加盟店（移動販売）を通す
+  makers: 全メーカー
+  price: 無料
+  region: 国内
+- name: AST（Assenmacher Specialty Tools）
+  url: https://www.asttool.com/
+  category: 工具
+  description: VW・メルセデス・BMW・ボルボなど、欧州車を中心にした専用工具を車種別に探して買える
+  makers: 輸入車全般（欧州車）
+  price: 無料
+  region: 海外
+- name: HAZET
+  url: https://www.hazet.de/en/
+  category: 工具
+  description: ドイツの工具メーカー。製品カタログと販売店の検索
+  makers: 全メーカー
+  price: 無料
+  region: 海外
+- name: Lisle
+  url: https://www.lislecorp.com/
+  category: 工具
+  description: 1903 年創業の米国の特殊工具メーカー。整備で使う専用工具を幅広く作る
+  makers: 全メーカー
+  price: 無料
+  region: 海外
+- name: OTC Tools
+  url: https://www.otctools.com/
+  category: 工具
+  description: 米国の整備用の特殊工具と工場設備（ミッションジャッキ・プレスなど）のメーカー
   makers: 全メーカー
   price: 無料
   region: 海外
