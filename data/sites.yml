@@ -1,3 +1,150 @@
+- name: AndrOBD
+  url: https://github.com/fr3ts0n/AndrOBD
+  category: 診断・ツール
+  description: Android と ELM327 アダプターで故障コードの読み取り・消去や、センサー値を表示できる OBD 診断アプリ
+  makers: OBD-II 対応車全般
+  price: 無料
+  region: 海外
+- name: awesome-automotive-can-id
+  url: https://github.com/iDoka/awesome-automotive-can-id
+  category: 診断・ツール
+  description: メーカー・車種ごとの CAN ID とその中身（ペイロード）の解析資料をまとめたリンク集（英語）
+  makers: 全メーカー
+  price: 無料
+  region: 海外
+- name: awesome-canbus
+  url: https://github.com/iDoka/awesome-canbus
+  category: 診断・ツール
+  description: CAN バスのツール・ハードウェア・資料をまとめたリンク集（英語）
+  makers: 全メーカー
+  price: 無料
+  region: 海外
+- name: awesome-vehicle-security
+  url: https://github.com/jaredthecoder/awesome-vehicle-security
+  category: 診断・ツール
+  description: 車のセキュリティと解析（カーハッキング）の資料・ツールをまとめたリンク集（英語）
+  makers: 全メーカー
+  price: 無料
+  region: 海外
+- name: CAN Commander
+  url: https://github.com/MatthewKuKanich/CAN_Commander
+  category: 診断・ツール
+  description: ESP32 ボードを Flipper Zero や USB・Wi-Fi で操作し、CAN の読み取り・解析・送信ができるツールキット（ボードは自作か購入）
+  makers: 全メーカー
+  price: 一部有料
+  region: 海外
+- name: cantools
+  url: https://github.com/cantools/cantools
+  category: 診断・ツール
+  description: DBC などの CAN 定義ファイルを読み、CAN メッセージのデコード・エンコード・モニターができる Python ツール
+  makers: 全メーカー
+  price: 無料
+  region: 海外
+- name: FORScan
+  url: https://forscan.org/
+  category: 診断・ツール
+  description: フォード・マツダ向けの診断ソフト。ELM327 で専用コードの読み消しや作業モード。設定変更は拡張ライセンス
+  makers: フォード・マツダ・リンカーン
+  price: 一部有料
+  region: 海外
+- name: opendbc
+  url: https://github.com/commaai/opendbc
+  category: 診断・ツール
+  description: 多くの車種の CAN メッセージ定義（DBC）と、車の状態の読み取り・操作ができる Python API
+  makers: 対応車種のみ（トヨタ・ホンダ・ヒュンダイなど）
+  price: 無料
+  region: 海外
+- name: openpilot
+  url: https://github.com/commaai/openpilot
+  category: 診断・ツール
+  description: comma.ai のオープンソースの運転支援ソフト。対応車の運転支援を置き換える（修理用ではない）
+  makers: 対応車種のみ（300 車種以上）
+  price: 無料
+  region: 海外
+- name: PicoScope ガイド付きテスト
+  url: https://www.picoauto.com/library/automotive-guided-tests
+  category: 診断・ツール
+  description: センサーやアクチュエーターを検査する 160 以上の手順と、正常な波形・設定の例
+  makers: 全メーカー
+  price: 無料
+  region: 海外
+- name: Ross-Tech Wiki
+  url: https://wiki.ross-tech.com/
+  category: 診断・ツール
+  description: VW・アウディ・セアト・シュコダの故障コードの意味や診断手順を、登録なしで閲覧できる資料集
+  makers: VW・アウディ・セアト・シュコダ
+  price: 無料
+  region: 海外
+- name: HumbleMechanic
+  url: https://www.youtube.com/@HumbleMechanic
+  category: 修理事例
+  description: VW のマスター認定技術者（経験 20 年以上）が、VW・アウディの故障と整備を解説する動画
+  makers: VW・アウディ
+  price: 無料
+  region: 海外
+- name: Just Call Me Eddie
+  url: https://www.youtube.com/@justcallmeeddie1
+  category: 修理事例
+  description: 壊れた車を引き取り、故障を突き止めて直し、また走れるようにするまでを記録した動画
+  makers: 全メーカー
+  price: 無料
+  region: 海外
+- name: Mechanic Mindset
+  url: https://www.youtube.com/@MechanicMindset
+  category: 修理事例
+  description: 現役の整備士が、車の仕組みや故障の原因と整備の考え方を解説する動画
+  makers: 全メーカー
+  price: 無料
+  region: 海外
+- name: PicoScope 診断事例集
+  url: https://www.picoauto.com/library/case-studies
+  category: 修理事例
+  description: オシロスコープで突き止めた故障の事例を、メーカー・燃料・症状で絞り込んで読める
+  makers: 全メーカー
+  price: 無料
+  region: 海外
+- name: Pine Hollow Auto Diagnostics
+  url: https://www.youtube.com/@PineHollowAutoDiagnostics
+  category: 修理事例
+  description: 米国の診断専門店が、理屈と計測で難しい故障を突き止める過程を解説する動画
+  makers: 全メーカー
+  price: 無料
+  region: 海外
+- name: Rainman Ray's Repairs
+  url: https://www.youtube.com/@rainmanraysrepairs
+  category: 修理事例
+  description: 経験 20 年以上の整備士が、日々の仕事で出会った面白い故障の診断と修理を紹介する動画
+  makers: 全メーカー
+  price: 無料
+  region: 海外
+- name: ScannerDanner
+  url: https://www.youtube.com/@scannerdanner
+  category: 修理事例
+  description: 18 年間エンジン制御の診断を教えた講師が、スキャンツールとオシロスコープで実車を診断する手順の動画
+  makers: 全メーカー
+  price: 無料
+  region: 海外
+- name: South Main Auto
+  url: https://www.youtube.com/@SouthMainAuto
+  category: 修理事例
+  description: 米国の小さな整備工場の店主が、持ち込まれた車の故障診断から修理までを記録した動画
+  makers: 全メーカー
+  price: 無料
+  region: 海外
+- name: The Car Care Nut
+  url: https://www.youtube.com/@TheCarCareNut
+  category: 修理事例
+  description: トヨタ・レクサスのマスター技術者が、故障しやすい箇所や整備のやり方・考え方を解説する動画
+  makers: トヨタ・レクサス
+  price: 無料
+  region: 海外
+- name: WeberAuto
+  url: https://www.youtube.com/@WeberAuto
+  category: 修理事例
+  description: 米国ウェーバー州立大学の自動車科の講義。エンジン・変速機・電動化の仕組みを詳しく解説
+  makers: 全メーカー
+  price: 無料
+  region: 海外
 - name: TOYOTA Service Information
   url: https://shop.gazoo.com/shop/g/gA630-toyota-service-info/
   category: 修理書
@@ -53,146 +200,6 @@
   description: 北米仕様トヨタ車の修理書・配線図・技術情報を有料で閲覧
   makers: トヨタ・レクサス・サイオン（北米仕様）
   price: 有料
-  region: 海外
-- name: BMW Driver's Guide
-  url: https://www.bmw.co.jp/ja/topics/service-and-accessory/owners-handbook/app.html
-  category: 取扱説明書
-  description: 車台番号を入れると、自分の BMW の仕様に合わせた取扱説明書をアプリで閲覧
-  makers: BMW
-  price: 無料
-  region: 国内
-- name: Honda 取扱説明書ダウンロード（四輪）
-  url: https://www.honda.co.jp/manual/
-  category: 取扱説明書
-  description: Honda 四輪の取扱説明書を車名や 50 音索引で探して HTML・PDF で閲覧
-  makers: ホンダ
-  price: 無料
-  region: 国内
-- name: トヨタ 取扱説明書
-  url: https://manual.toyota.jp/
-  category: 取扱説明書
-  description: トヨタ車の取扱説明書を車種別に Web で閲覧
-  makers: トヨタ
-  price: 無料
-  region: 国内
-- name: マツダ マニュアル・取扱説明書
-  url: https://www.mazda.co.jp/owner_support/manual/
-  category: 取扱説明書
-  description: マツダ車の取扱説明書（電子版・PDF）を閲覧
-  makers: マツダ
-  price: 無料
-  region: 国内
-- name: メルセデス・ベンツ オーナーズマニュアル
-  url: https://www.mercedes-benz.co.jp/passengercars/services/manuals.html
-  category: 取扱説明書
-  description: メルセデス・ベンツの取扱説明書をオンラインで閲覧、PDF でダウンロード
-  makers: メルセデス・ベンツ
-  price: 無料
-  region: 国内
-- name: 日産 取扱説明書／点検整備方式
-  url: https://www2.nissan.co.jp/OPTIONAL-PARTS/NAVIOM/
-  category: 取扱説明書
-  description: モデル名と年式から、取扱説明書と点検整備方式を HTML・PDF・動画で閲覧
-  makers: 日産
-  price: 無料
-  region: 国内
-- name: BMW リコール情報
-  url: https://www.bmw.co.jp/ja/topics/service-and-accessory/service/recall-info/overview.html
-  category: リコール
-  description: BMW ジャパンが届け出たリコール等の検索と一覧（MINI へのリンクも）
-  makers: BMW・MINI
-  price: 無料
-  region: 国内
-- name: Honda リコール等情報
-  url: https://www.honda.co.jp/recall/
-  category: リコール
-  description: 四輪・二輪・汎用製品のリコール等の一覧と、車台番号での対象車両検索
-  makers: ホンダ
-  price: 無料
-  region: 国内
-- name: LEXUS リコール等情報
-  url: https://lexus.jp/recall/
-  category: リコール
-  description: レクサスのリコール・改善対策・サービスキャンペーンの一覧と対象車両検索
-  makers: レクサス
-  price: 無料
-  region: 国内
-- name: SUBARU リコール・改善対策・その他の情報
-  url: https://www.subaru.co.jp/recall/
-  category: リコール
-  description: リコール・改善対策・サービスキャンペーンの一覧と、車台番号での対象車両検索
-  makers: スバル
-  price: 無料
-  region: 国内
-- name: スズキ リコール等情報
-  url: https://www.suzuki.co.jp/recall/
-  category: リコール
-  description: リコール・改善対策・サービスキャンペーンの一覧と、車台番号での対象車両検索
-  makers: スズキ
-  price: 無料
-  region: 国内
-- name: ダイハツ リコール等情報
-  url: https://www.daihatsu.co.jp/info/recall/
-  category: リコール
-  description: リコール・改善対策・サービスキャンペーンの一覧と対象車両検索
-  makers: ダイハツ
-  price: 無料
-  region: 国内
-- name: トヨタ リコール等情報
-  url: https://toyota.jp/recall/
-  category: リコール
-  description: リコール・改善対策・サービスキャンペーンの一覧と、車台番号での対象車両検索
-  makers: トヨタ
-  price: 無料
-  region: 国内
-- name: マツダ リコール・サービスキャンペーン等情報
-  url: https://www2.mazda.co.jp/service/recall/
-  category: リコール
-  description: リコール・改善対策・サービスキャンペーンの一覧と、車台番号での対象車両検索
-  makers: マツダ
-  price: 無料
-  region: 国内
-- name: メルセデス・ベンツ リコール関連情報
-  url: https://www.mercedes-benz.co.jp/passengercars/services/recall.html
-  category: リコール
-  description: 日本で販売されたメルセデス・ベンツのリコール検索とリコール等の一覧
-  makers: メルセデス・ベンツ
-  price: 無料
-  region: 国内
-- name: 三菱自動車 リコール情報
-  url: https://www.mitsubishi-motors.co.jp/support/recall/
-  category: リコール
-  description: リコール・改善対策・サービスキャンペーンの一覧と対象車両検索
-  makers: 三菱
-  price: 無料
-  region: 国内
-- name: 日産 リコール情報
-  url: https://www.nissan.co.jp/RECALL/
-  category: リコール
-  description: リコール・改善対策・サービスキャンペーンの一覧と、車台番号での対象車両検索
-  makers: 日産
-  price: 無料
-  region: 国内
-- name: 自動車のリコール・不具合情報（国土交通省）
-  url: https://renrakuda.mlit.go.jp/renrakuda/top.html
-  category: リコール
-  description: 全メーカーのリコール届出をメーカー・車名・型式・届出日で検索。不具合情報の検索・報告も
-  makers: 全メーカー
-  price: 無料
-  region: 国内
-- name: Check vehicle recalls (GOV.UK)
-  url: https://www.check-vehicle-recalls.service.gov.uk/
-  category: リコール
-  description: 英国政府（DVSA）の車両リコール検索。1992 年以降の全リコールの CSV も配布
-  makers: 全メーカー（英国仕様）
-  price: 無料
-  region: 海外
-- name: NHTSA Check for Recalls
-  url: https://www.nhtsa.gov/recalls
-  category: リコール
-  description: 米国運輸省の道路交通安全局。VIN や年式・車名で米国仕様車のリコールを検索
-  makers: 全メーカー（米国仕様）
-  price: 無料
   region: 海外
 - name: Brembo Parts ブレーキカタログ
   url: https://www.bremboparts.com/asiapacific/ja
@@ -390,150 +397,101 @@
   makers: 全メーカー（主に北米仕様）
   price: 無料
   region: 海外
-- name: AndrOBD
-  url: https://github.com/fr3ts0n/AndrOBD
-  category: 診断・ツール
-  description: Android と ELM327 アダプターで故障コードの読み取り・消去や、センサー値を表示できる OBD 診断アプリ
-  makers: OBD-II 対応車全般
+- name: BMW リコール情報
+  url: https://www.bmw.co.jp/ja/topics/service-and-accessory/service/recall-info/overview.html
+  category: リコール
+  description: BMW ジャパンが届け出たリコール等の検索と一覧（MINI へのリンクも）
+  makers: BMW・MINI
   price: 無料
-  region: 海外
-- name: awesome-automotive-can-id
-  url: https://github.com/iDoka/awesome-automotive-can-id
-  category: 診断・ツール
-  description: メーカー・車種ごとの CAN ID とその中身（ペイロード）の解析資料をまとめたリンク集（英語）
+  region: 国内
+- name: Honda リコール等情報
+  url: https://www.honda.co.jp/recall/
+  category: リコール
+  description: 四輪・二輪・汎用製品のリコール等の一覧と、車台番号での対象車両検索
+  makers: ホンダ
+  price: 無料
+  region: 国内
+- name: LEXUS リコール等情報
+  url: https://lexus.jp/recall/
+  category: リコール
+  description: レクサスのリコール・改善対策・サービスキャンペーンの一覧と対象車両検索
+  makers: レクサス
+  price: 無料
+  region: 国内
+- name: SUBARU リコール・改善対策・その他の情報
+  url: https://www.subaru.co.jp/recall/
+  category: リコール
+  description: リコール・改善対策・サービスキャンペーンの一覧と、車台番号での対象車両検索
+  makers: スバル
+  price: 無料
+  region: 国内
+- name: スズキ リコール等情報
+  url: https://www.suzuki.co.jp/recall/
+  category: リコール
+  description: リコール・改善対策・サービスキャンペーンの一覧と、車台番号での対象車両検索
+  makers: スズキ
+  price: 無料
+  region: 国内
+- name: ダイハツ リコール等情報
+  url: https://www.daihatsu.co.jp/info/recall/
+  category: リコール
+  description: リコール・改善対策・サービスキャンペーンの一覧と対象車両検索
+  makers: ダイハツ
+  price: 無料
+  region: 国内
+- name: トヨタ リコール等情報
+  url: https://toyota.jp/recall/
+  category: リコール
+  description: リコール・改善対策・サービスキャンペーンの一覧と、車台番号での対象車両検索
+  makers: トヨタ
+  price: 無料
+  region: 国内
+- name: マツダ リコール・サービスキャンペーン等情報
+  url: https://www2.mazda.co.jp/service/recall/
+  category: リコール
+  description: リコール・改善対策・サービスキャンペーンの一覧と、車台番号での対象車両検索
+  makers: マツダ
+  price: 無料
+  region: 国内
+- name: メルセデス・ベンツ リコール関連情報
+  url: https://www.mercedes-benz.co.jp/passengercars/services/recall.html
+  category: リコール
+  description: 日本で販売されたメルセデス・ベンツのリコール検索とリコール等の一覧
+  makers: メルセデス・ベンツ
+  price: 無料
+  region: 国内
+- name: 三菱自動車 リコール情報
+  url: https://www.mitsubishi-motors.co.jp/support/recall/
+  category: リコール
+  description: リコール・改善対策・サービスキャンペーンの一覧と対象車両検索
+  makers: 三菱
+  price: 無料
+  region: 国内
+- name: 日産 リコール情報
+  url: https://www.nissan.co.jp/RECALL/
+  category: リコール
+  description: リコール・改善対策・サービスキャンペーンの一覧と、車台番号での対象車両検索
+  makers: 日産
+  price: 無料
+  region: 国内
+- name: 自動車のリコール・不具合情報（国土交通省）
+  url: https://renrakuda.mlit.go.jp/renrakuda/top.html
+  category: リコール
+  description: 全メーカーのリコール届出をメーカー・車名・型式・届出日で検索。不具合情報の検索・報告も
   makers: 全メーカー
   price: 無料
-  region: 海外
-- name: awesome-canbus
-  url: https://github.com/iDoka/awesome-canbus
-  category: 診断・ツール
-  description: CAN バスのツール・ハードウェア・資料をまとめたリンク集（英語）
-  makers: 全メーカー
+  region: 国内
+- name: Check vehicle recalls (GOV.UK)
+  url: https://www.check-vehicle-recalls.service.gov.uk/
+  category: リコール
+  description: 英国政府（DVSA）の車両リコール検索。1992 年以降の全リコールの CSV も配布
+  makers: 全メーカー（英国仕様）
   price: 無料
   region: 海外
-- name: awesome-vehicle-security
-  url: https://github.com/jaredthecoder/awesome-vehicle-security
-  category: 診断・ツール
-  description: 車のセキュリティと解析（カーハッキング）の資料・ツールをまとめたリンク集（英語）
-  makers: 全メーカー
-  price: 無料
-  region: 海外
-- name: CAN Commander
-  url: https://github.com/MatthewKuKanich/CAN_Commander
-  category: 診断・ツール
-  description: ESP32 ボードを Flipper Zero や USB・Wi-Fi で操作し、CAN の読み取り・解析・送信ができるツールキット（ボードは自作か購入）
-  makers: 全メーカー
-  price: 一部有料
-  region: 海外
-- name: cantools
-  url: https://github.com/cantools/cantools
-  category: 診断・ツール
-  description: DBC などの CAN 定義ファイルを読み、CAN メッセージのデコード・エンコード・モニターができる Python ツール
-  makers: 全メーカー
-  price: 無料
-  region: 海外
-- name: FORScan
-  url: https://forscan.org/
-  category: 診断・ツール
-  description: フォード・マツダ向けの診断ソフト。ELM327 で専用コードの読み消しや作業モード。設定変更は拡張ライセンス
-  makers: フォード・マツダ・リンカーン
-  price: 一部有料
-  region: 海外
-- name: opendbc
-  url: https://github.com/commaai/opendbc
-  category: 診断・ツール
-  description: 多くの車種の CAN メッセージ定義（DBC）と、車の状態の読み取り・操作ができる Python API
-  makers: 対応車種のみ（トヨタ・ホンダ・ヒュンダイなど）
-  price: 無料
-  region: 海外
-- name: openpilot
-  url: https://github.com/commaai/openpilot
-  category: 診断・ツール
-  description: comma.ai のオープンソースの運転支援ソフト。対応車の運転支援を置き換える（修理用ではない）
-  makers: 対応車種のみ（300 車種以上）
-  price: 無料
-  region: 海外
-- name: PicoScope ガイド付きテスト
-  url: https://www.picoauto.com/library/automotive-guided-tests
-  category: 診断・ツール
-  description: センサーやアクチュエーターを検査する 160 以上の手順と、正常な波形・設定の例
-  makers: 全メーカー
-  price: 無料
-  region: 海外
-- name: Ross-Tech Wiki
-  url: https://wiki.ross-tech.com/
-  category: 診断・ツール
-  description: VW・アウディ・セアト・シュコダの故障コードの意味や診断手順を、登録なしで閲覧できる資料集
-  makers: VW・アウディ・セアト・シュコダ
-  price: 無料
-  region: 海外
-- name: HumbleMechanic
-  url: https://www.youtube.com/@HumbleMechanic
-  category: 修理事例
-  description: VW のマスター認定技術者（経験 20 年以上）が、VW・アウディの故障と整備を解説する動画
-  makers: VW・アウディ
-  price: 無料
-  region: 海外
-- name: Just Call Me Eddie
-  url: https://www.youtube.com/@justcallmeeddie1
-  category: 修理事例
-  description: 壊れた車を引き取り、故障を突き止めて直し、また走れるようにするまでを記録した動画
-  makers: 全メーカー
-  price: 無料
-  region: 海外
-- name: Mechanic Mindset
-  url: https://www.youtube.com/@MechanicMindset
-  category: 修理事例
-  description: 現役の整備士が、車の仕組みや故障の原因と整備の考え方を解説する動画
-  makers: 全メーカー
-  price: 無料
-  region: 海外
-- name: PicoScope 診断事例集
-  url: https://www.picoauto.com/library/case-studies
-  category: 修理事例
-  description: オシロスコープで突き止めた故障の事例を、メーカー・燃料・症状で絞り込んで読める
-  makers: 全メーカー
-  price: 無料
-  region: 海外
-- name: Pine Hollow Auto Diagnostics
-  url: https://www.youtube.com/@PineHollowAutoDiagnostics
-  category: 修理事例
-  description: 米国の診断専門店が、理屈と計測で難しい故障を突き止める過程を解説する動画
-  makers: 全メーカー
-  price: 無料
-  region: 海外
-- name: Rainman Ray's Repairs
-  url: https://www.youtube.com/@rainmanraysrepairs
-  category: 修理事例
-  description: 経験 20 年以上の整備士が、日々の仕事で出会った面白い故障の診断と修理を紹介する動画
-  makers: 全メーカー
-  price: 無料
-  region: 海外
-- name: ScannerDanner
-  url: https://www.youtube.com/@scannerdanner
-  category: 修理事例
-  description: 18 年間エンジン制御の診断を教えた講師が、スキャンツールとオシロスコープで実車を診断する手順の動画
-  makers: 全メーカー
-  price: 無料
-  region: 海外
-- name: South Main Auto
-  url: https://www.youtube.com/@SouthMainAuto
-  category: 修理事例
-  description: 米国の小さな整備工場の店主が、持ち込まれた車の故障診断から修理までを記録した動画
-  makers: 全メーカー
-  price: 無料
-  region: 海外
-- name: The Car Care Nut
-  url: https://www.youtube.com/@TheCarCareNut
-  category: 修理事例
-  description: トヨタ・レクサスのマスター技術者が、故障しやすい箇所や整備のやり方・考え方を解説する動画
-  makers: トヨタ・レクサス
-  price: 無料
-  region: 海外
-- name: WeberAuto
-  url: https://www.youtube.com/@WeberAuto
-  category: 修理事例
-  description: 米国ウェーバー州立大学の自動車科の講義。エンジン・変速機・電動化の仕組みを詳しく解説
-  makers: 全メーカー
+- name: NHTSA Check for Recalls
+  url: https://www.nhtsa.gov/recalls
+  category: リコール
+  description: 米国運輸省の道路交通安全局。VIN や年式・車名で米国仕様車のリコールを検索
+  makers: 全メーカー（米国仕様）
   price: 無料
   region: 海外

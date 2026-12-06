@@ -70,8 +70,9 @@ def test_update_count_badge_rewrites_number():
     assert update_count_badge(out, 22) == out
 
 
-def test_manuals_and_recall_come_after_parts():
+def test_recall_comes_last_and_no_manual_section():
     tool = {**A, "name": "ツール", "url": "https://tool.example.com/", "category": "診断・ツール"}
     text = render_list([A, C, tool])
-    assert text.index("## 部品販売") < text.index("## 取扱説明書") < text.index("## リコール")
+    assert text.index("## 部品販売") < text.index("## リコール")
+    assert "## 取扱説明書" not in text
     assert "[ツール](https://tool.example.com/)" in text.split("## 診断・ツール")[1]
