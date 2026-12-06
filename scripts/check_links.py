@@ -1,4 +1,6 @@
+import http.client
 import os
+import ssl
 import sys
 import time
 import urllib.error
@@ -28,9 +30,18 @@ def fetch(url, timeout=30):
         return e
 
 
+UNREACHABLE_BY_BOT = (TimeoutError, ConnectionResetError, ConnectionAbortedError, http.client.RemoteDisconnected, ssl.SSLError)
+
+
+def root_cause(error):
+    if isinstance(error, urllib.error.URLError) and isinstance(error.reason, BaseException):
+        return error.reason
+    return error
+
+
 def classify(result):
     if isinstance(result, BaseException):
-        return "broken"
+        return "blocked" if isinstance(root_cause(result), UNREACHABLE_BY_BOT) else "broken"
     if result < 400:
         return "ok"
     if result in BLOCKED:
@@ -53,7 +64,9 @@ def check_all(entries, fetch, workers=8, retry_wait=0):
 
 def reason(result):
     if isinstance(result, BaseException):
-        return f"接続できない（{type(result).__name__}）"
+        cause = root_cause(result)
+        detail = " ".join(str(cause).split())[:120]
+        return f"接続できない（{type(cause).__name__}: {detail}）" if detail else f"接続できない（{type(cause).__name__}）"
     return f"HTTP {result}"
 
 

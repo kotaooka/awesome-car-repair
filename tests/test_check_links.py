@@ -1,4 +1,6 @@
+import http.client
 import socket
+import ssl
 import urllib.error
 
 from check_links import check_all, classify, report
@@ -23,9 +25,18 @@ def test_classify_missing_and_server_errors_are_broken():
         assert classify(status) == "broken", status
 
 
-def test_classify_network_errors_are_broken():
-    assert classify(urllib.error.URLError("name not resolved")) == "broken"
-    assert classify(socket.timeout()) == "broken"
+def test_classify_unresolvable_or_refused_hosts_are_broken():
+    assert classify(urllib.error.URLError(socket.gaierror(-2, "Name or service not known"))) == "broken"
+    assert classify(urllib.error.URLError(ConnectionRefusedError(111, "refused"))) == "broken"
+
+
+def test_classify_timeouts_resets_and_tls_errors_are_blocked():
+    assert classify(socket.timeout()) == "blocked"
+    assert classify(TimeoutError()) == "blocked"
+    assert classify(urllib.error.URLError(TimeoutError())) == "blocked"
+    assert classify(urllib.error.URLError(ConnectionResetError(104, "reset"))) == "blocked"
+    assert classify(http.client.RemoteDisconnected("closed")) == "blocked"
+    assert classify(urllib.error.URLError(ssl.SSLError("handshake"))) == "blocked"
 
 
 def test_check_all_retries_once_before_calling_broken():
@@ -57,9 +68,11 @@ def test_report_lists_only_broken_links_with_reason():
     assert "1 件" in text
 
 
-def test_report_names_exception_type_for_network_errors():
-    text = report([(B, urllib.error.URLError("x"), "broken")])
-    assert "URLError" in text
+def test_report_names_the_underlying_network_error():
+    error = urllib.error.URLError(socket.gaierror(-2, "Name or service not known"))
+    text = report([(B, error, "broken")])
+    assert "gaierror" in text
+    assert "Name or service not known" in text
 
 
 def test_report_is_empty_when_nothing_is_broken():
