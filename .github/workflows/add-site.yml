@@ -25,7 +25,6 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       NUMBER: ${{ github.event.issue.number }}
       ACTION: ${{ github.event.action }}
-      ERROR_FILE: ${{ runner.temp }}/errors.md
     steps:
       - id: existing
         name: すでに PR があれば、Issue の編集は反映しない
@@ -53,6 +52,7 @@ jobs:
         name: Issue の内容を data/sites.yml に追加
         env:
           ISSUE_BODY: ${{ github.event.issue.body }}
+          ERROR_FILE: ${{ runner.temp }}/errors.md
         run: python scripts/add_from_issue.py
 
       - if: steps.existing.outputs.skip != 'true'
@@ -89,6 +89,7 @@ jobs:
         if: failure()
         env:
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          ERROR_FILE: ${{ runner.temp }}/errors.md
         run: |
           {
             if [ -s "$ERROR_FILE" ]; then
