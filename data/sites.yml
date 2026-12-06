@@ -278,20 +278,6 @@
   makers: 全メーカー
   price: 無料
   region: 海外
-- name: Amazon 車＆バイク
-  url: https://www.amazon.co.jp/b?node=2017304051
-  category: 部品販売
-  description: カー用品・パーツ・工具を幅広く購入
-  makers: 全メーカー
-  price: 無料
-  region: 国内
-- name: Yahoo!オークション 自動車、オートバイ
-  url: https://auctions.yahoo.co.jp/category/list/26318/
-  category: 部品販売
-  description: 中古・新品の車のパーツをオークション・定額で購入
-  makers: 全メーカー
-  price: 無料
-  region: 国内
 - name: アップガレージ
   url: https://www.upgarage.com/
   category: 部品販売
@@ -325,13 +311,6 @@
   category: 部品販売
   description: リビルトのオルタネーター・セルモーター・コンプレッサー・ターボを品番・車台番号で検索して購入。コア返却あり
   makers: 国産全般（トラック・建機を含む）
-  price: 無料
-  region: 国内
-- name: 楽天市場 車用品・バイク用品
-  url: https://www.rakuten.co.jp/category/503190/
-  category: 部品販売
-  description: 多数の店舗のカー用品・パーツを横断して購入
-  makers: 全メーカー
   price: 無料
   region: 国内
 - name: AliExpress 自動車・オートバイ
