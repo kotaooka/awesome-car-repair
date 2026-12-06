@@ -1,0 +1,105 @@
+name: サイト追加の PR を作る
+
+on:
+  issues:
+    types: [opened, edited, labeled]
+
+permissions: {}
+
+concurrency:
+  group: add-site-${{ github.event.issue.number }}
+  cancel-in-progress: true
+
+jobs:
+  add:
+    if: >-
+      github.event.issue.state == 'open'
+      && contains(github.event.issue.labels.*.name, 'サイト追加')
+      && (github.event.action != 'labeled' || github.event.label.name == 'サイト追加')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      NUMBER: ${{ github.event.issue.number }}
+      ACTION: ${{ github.event.action }}
+    steps:
+      - id: existing
+        name: すでに PR があれば、Issue の編集は反映しない
+        run: |
+          count=$(gh pr list --repo "$GITHUB_REPOSITORY" --head "add-site/issue-$NUMBER" --state open --json number --jq length)
+          if [ "$count" != "0" ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            if [ "$ACTION" = "edited" ]; then
+              gh issue comment "$NUMBER" --repo "$GITHUB_REPOSITORY" --body "PR を作ったあとの Issue の編集は反映しません。直したいときは PR にコメントするか、この Issue を閉じて新しく投稿してください。"
+            fi
+          fi
+
+      - if: steps.existing.outputs.skip != 'true'
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - if: steps.existing.outputs.skip != 'true'
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - if: steps.existing.outputs.skip != 'true'
+        run: pip install -r requirements.txt
+
+      - if: steps.existing.outputs.skip != 'true'
+        name: Issue の内容を data/sites.yml に追加
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ERROR_FILE: ${{ runner.temp }}/errors.md
+        run: python scripts/add_from_issue.py
+
+      - if: steps.existing.outputs.skip != 'true'
+        name: README を作り直して確かめる
+        run: |
+          python scripts/build_readme.py
+          python scripts/validate.py
+
+      - id: pr
+        if: steps.existing.outputs.skip != 'true'
+        uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8.1.3
+        with:
+          branch: add-site/issue-${{ github.event.issue.number }}
+          delete-branch: true
+          add-paths: |
+            data/sites.yml
+            README.md
+          commit-message: "サイトを追加（#${{ github.event.issue.number }}）"
+          title: "サイトを追加（#${{ github.event.issue.number }}）"
+          body: |
+            Issue #${{ github.event.issue.number }} の投稿から自動で作った PR です。
+            内容を確かめてマージしてください。
+
+            Closes #${{ github.event.issue.number }}
+          labels: サイト追加
+
+      - name: PR を作ったことを知らせる
+        if: steps.pr.outputs.pull-request-operation == 'created'
+        env:
+          PR_URL: ${{ steps.pr.outputs.pull-request-url }}
+        run: gh issue comment "$NUMBER" --repo "$GITHUB_REPOSITORY" --body "追加の PR を作りました：$PR_URL"
+
+      - name: 問題を知らせる
+        if: failure()
+        env:
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          ERROR_FILE: ${{ runner.temp }}/errors.md
+        run: |
+          {
+            if [ -s "$ERROR_FILE" ]; then
+              echo "内容に次の問題があったため、PR を作れませんでした。Issue を編集して直すと、もう一度確かめます。"
+              echo
+              cat "$ERROR_FILE"
+            else
+              echo "PR を作る途中で失敗しました。管理者が確かめます。"
+              echo
+              echo "$RUN_URL"
+            fi
+          } > "$RUNNER_TEMP/comment.md"
+          gh issue comment "$NUMBER" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/comment.md"

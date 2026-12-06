@@ -1,0 +1,71 @@
+name: サイトを追加
+description: 自動車の修理に役立つサイトを一覧に追加する提案です。送信すると自動で PR が作られます。
+title: "サイトを追加："
+labels: ["サイト追加"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        送信すると GitHub Actions が内容を確かめ、一覧に追加する PR を自動で作ります。
+        内容に問題があるときはこの Issue に理由がコメントされるので、Issue を編集して直してください。
+  - type: input
+    id: name
+    attributes:
+      label: サイト名
+      description: 60 字以内
+      placeholder: 例）モノタロウ
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: URL
+      description: https:// で始まる URL
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: カテゴリ
+      options:
+        - 修理書
+        - 部品検索
+        - 部品販売
+    validations:
+      required: true
+  - type: input
+    id: description
+    attributes:
+      label: 説明
+      description: 何ができるサイトか（80 字以内）
+      placeholder: 例）工具・消耗品・汎用部品を扱う通販
+    validations:
+      required: true
+  - type: input
+    id: makers
+    attributes:
+      label: 対応メーカー
+      placeholder: 例）トヨタ・レクサス／国産全般／輸入車全般／全メーカー
+    validations:
+      required: true
+  - type: dropdown
+    id: price
+    attributes:
+      label: 料金
+      description: 閲覧・検索に料金がかかるか（通販は、買う前の閲覧が無料なら「無料」）
+      options:
+        - 無料
+        - 一部有料
+        - 有料
+    validations:
+      required: true
+  - type: dropdown
+    id: region
+    attributes:
+      label: 地域
+      options:
+        - 国内
+        - 海外
+    validations:
+      required: true
