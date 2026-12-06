@@ -1,0 +1,65 @@
+name: リンク切れの検査
+
+on:
+  schedule:
+    - cron: "0 0 * * 1"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: link-check
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TITLE: リンク切れの報告
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - id: check
+        continue-on-error: true
+        env:
+          REPORT_FILE: ${{ runner.temp }}/links.md
+        run: python scripts/check_links.py
+      - name: Issue に報告する
+        env:
+          OUTCOME: ${{ steps.check.outcome }}
+          REPORT_FILE: ${{ runner.temp }}/links.md
+        run: |
+          number=$(gh issue list --state open --label 要確認 --search "\"$TITLE\" in:title" --json number,title --jq "map(select(.title == env.TITLE)) | .[0].number // empty")
+          if [ "$OUTCOME" = "success" ]; then
+            if [ -n "$number" ]; then
+              gh issue comment "$number" --body "リンク切れは無くなりました（[実行結果]($RUN_URL)）。"
+              gh issue close "$number" --reason completed
+            fi
+            exit 0
+          fi
+          if [ ! -s "$REPORT_FILE" ]; then
+            echo "検査が途中で失敗しました: $RUN_URL"
+            exit 1
+          fi
+          {
+            cat "$REPORT_FILE"
+            echo
+            echo "ボット対策などで確かめられなかったサイトは数えていません。[実行結果]($RUN_URL)"
+          } > body.md
+          if [ -n "$number" ]; then
+            gh issue comment "$number" --body-file body.md
+          else
+            gh issue create --title "$TITLE" --label 要確認 --body-file body.md
+          fi
+          exit 1

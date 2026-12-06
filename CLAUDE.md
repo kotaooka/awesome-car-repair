@@ -4,7 +4,7 @@
 
 ## 作業ルール
 - 作業の進め方・確かめ方・Issue・コミットの規則は app-dev-workflow スキルに従う。ここにはこのリポジトリ固有のことだけを書く。
-- 確かめ方：`python -m pytest -q`、`python scripts/validate.py`、`python scripts/check-leaks.py .`。Issue から PR ができる流れは、実リポジトリで Issue を投稿して確かめる。
+- 確かめ方：`python -m pytest -q`、`python scripts/validate.py`、`python scripts/check-leaks.py .`。リンク切れは `python scripts/check_links.py`（毎週 Actions でも動く）。Issue から PR ができる流れは、実リポジトリで Issue を投稿して確かめる。
 - README は使う人向け、開発の手順は `docs/development.md`。
 - 元データは `data/sites.yml`。README の `<!-- LIST:START -->`〜`<!-- LIST:END -->` と掲載数のバッジは `python scripts/build_readme.py` で作る（手で書かない）。
 - 初期データやサイトを手で足すときは、公式ページを開いて確かめたものだけを載せる。メーカーの修理書を無断で公開しているおそれのあるサイトは載せない。
