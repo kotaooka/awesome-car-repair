@@ -390,6 +390,27 @@
   makers: 全メーカー
   price: 無料
   region: 海外
+- name: WIT（ワールドインポートツールズ）
+  url: https://www.worldimporttools.co.jp/
+  category: 工具
+  description: 輸入工具の専門店。クニペックス・スタビレー・HAZET など海外ブランドの工具を通販と店舗で販売
+  makers: 全メーカー
+  price: 無料
+  region: 国内
+- name: アストロプロダクツ
+  url: https://www.astro-p.co.jp/
+  category: 工具
+  description: 工具・整備用品の専門通販。自社ブランドの工具が中心で、全国に店舗もある
+  makers: 全メーカー
+  price: 無料
+  region: 国内
+- name: エヒメマシン
+  url: https://ems-tools.jp/
+  category: 工具
+  description: KTC・Wera など国内外のブランドのハンドツールや電動工具を、ブランド別・種類別に探せる通販
+  makers: 全メーカー
+  price: 無料
+  region: 国内
 - name: ストレート
   url: https://www.straight.co.jp/
   category: 工具
